@@ -1,0 +1,256 @@
+{
+ "note": "Each scene can be opened on its own. Opening a scene sets the clock and every flag in \"preset\". Actions in the app then change the flags.",
+ "flagValues": {
+  "planStatus": [
+   "none",
+   "draft",
+   "published"
+  ],
+  "planVersion": [
+   "v1",
+   "v2",
+   "v3"
+  ],
+  "mathsClass": [
+   "planned",
+   "live",
+   "done"
+  ],
+  "catchupStatus": [
+   "none",
+   "needsChoice",
+   "waitingApproval",
+   "approved"
+  ],
+  "catchupChoice": [
+   null,
+   "A",
+   "B",
+   "C"
+  ],
+  "paperStatus": [
+   "draft",
+   "waitingApproval",
+   "approved"
+  ],
+  "examStatus": [
+   "notStarted",
+   "inProgress",
+   "submitted"
+  ],
+  "marksStatus": [
+   "none",
+   "waiting",
+   "waitingApproval",
+   "published"
+  ],
+  "closureStatus": [
+   "none",
+   "found",
+   "draft",
+   "published"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "plan",
+   "number": 1,
+   "title": "Plan the year",
+   "now": "2026-12-27T10:00",
+   "startAs": "coordinator",
+   "startRoute": "/office/sources",
+   "about": "The system finds new official files. The coordinator checks them and approves the year plan.",
+   "preset": {
+    "extractionApproved": false,
+    "calendarApproved": false,
+    "planStatus": "none",
+    "planVersion": "v1",
+    "mathsClass": "planned",
+    "homeworkDone": false,
+    "absenceReported": false,
+    "catchupStatus": "none",
+    "catchupChoice": null,
+    "questionsApproved": false,
+    "paperStatus": "draft",
+    "examStatus": "notStarted",
+    "marksStatus": "none",
+    "closureStatus": "none"
+   }
+  },
+  {
+   "id": "day",
+   "number": 2,
+   "title": "A normal school day",
+   "now": "2027-04-12T09:40",
+   "startAs": "student",
+   "startRoute": "/student",
+   "about": "Tuli joins Mathematics. Farhana teaches and marks the lesson as done.",
+   "preset": {
+    "extractionApproved": true,
+    "calendarApproved": true,
+    "planStatus": "published",
+    "planVersion": "v1",
+    "mathsClass": "planned",
+    "homeworkDone": false,
+    "absenceReported": false,
+    "catchupStatus": "none",
+    "catchupChoice": null,
+    "questionsApproved": false,
+    "paperStatus": "draft",
+    "examStatus": "notStarted",
+    "marksStatus": "none",
+    "closureStatus": "none"
+   }
+  },
+  {
+   "id": "absent",
+   "number": 3,
+   "title": "The teacher is sick",
+   "now": "2027-04-15T07:20",
+   "startAs": "teacher",
+   "startRoute": "/teacher/absence",
+   "about": "Farhana reports two days away. Four classes get a substitute. Class 5 misses two lessons.",
+   "preset": {
+    "extractionApproved": true,
+    "calendarApproved": true,
+    "planStatus": "published",
+    "planVersion": "v1",
+    "mathsClass": "done",
+    "homeworkDone": true,
+    "absenceReported": false,
+    "catchupStatus": "none",
+    "catchupChoice": null,
+    "questionsApproved": false,
+    "paperStatus": "draft",
+    "examStatus": "notStarted",
+    "marksStatus": "none",
+    "closureStatus": "none"
+   }
+  },
+  {
+   "id": "catchup",
+   "number": 4,
+   "title": "Three lessons left, one period",
+   "now": "2027-04-19T08:15",
+   "startAs": "teacher",
+   "startRoute": "/teacher",
+   "about": "The system offers three plans. The teacher picks one and the coordinator approves it.",
+   "preset": {
+    "extractionApproved": true,
+    "calendarApproved": true,
+    "planStatus": "published",
+    "planVersion": "v1",
+    "mathsClass": "done",
+    "homeworkDone": true,
+    "absenceReported": true,
+    "catchupStatus": "needsChoice",
+    "catchupChoice": null,
+    "questionsApproved": false,
+    "paperStatus": "draft",
+    "examStatus": "notStarted",
+    "marksStatus": "none",
+    "closureStatus": "none"
+   }
+  },
+  {
+   "id": "paper",
+   "number": 5,
+   "title": "Prepare the test",
+   "now": "2027-04-21T14:30",
+   "startAs": "teacher",
+   "startRoute": "/teacher/questions",
+   "about": "The teacher corrects the drafted questions. The exam controller approves the paper.",
+   "preset": {
+    "extractionApproved": true,
+    "calendarApproved": true,
+    "planStatus": "published",
+    "planVersion": "v2",
+    "mathsClass": "done",
+    "homeworkDone": true,
+    "absenceReported": true,
+    "catchupStatus": "approved",
+    "catchupChoice": "A",
+    "questionsApproved": false,
+    "paperStatus": "draft",
+    "examStatus": "notStarted",
+    "marksStatus": "none",
+    "closureStatus": "none"
+   }
+  },
+  {
+   "id": "exam",
+   "number": 6,
+   "title": "Take the test",
+   "now": "2027-04-22T10:28",
+   "startAs": "student",
+   "startRoute": "/student",
+   "about": "Tuli answers her own paper. The internet drops for a moment and nothing is lost.",
+   "preset": {
+    "extractionApproved": true,
+    "calendarApproved": true,
+    "planStatus": "published",
+    "planVersion": "v2",
+    "mathsClass": "done",
+    "homeworkDone": true,
+    "absenceReported": true,
+    "catchupStatus": "approved",
+    "catchupChoice": "A",
+    "questionsApproved": true,
+    "paperStatus": "approved",
+    "examStatus": "notStarted",
+    "marksStatus": "none",
+    "closureStatus": "none"
+   }
+  },
+  {
+   "id": "results",
+   "number": 7,
+   "title": "Mark and publish",
+   "now": "2027-04-25T15:00",
+   "startAs": "teacher",
+   "startRoute": "/teacher/marking",
+   "about": "The teacher checks written answers. After approval, Tuli and her mother see the result.",
+   "preset": {
+    "extractionApproved": true,
+    "calendarApproved": true,
+    "planStatus": "published",
+    "planVersion": "v2",
+    "mathsClass": "done",
+    "homeworkDone": true,
+    "absenceReported": true,
+    "catchupStatus": "approved",
+    "catchupChoice": "A",
+    "questionsApproved": true,
+    "paperStatus": "approved",
+    "examStatus": "submitted",
+    "marksStatus": "waiting",
+    "closureStatus": "none"
+   }
+  },
+  {
+   "id": "closure",
+   "number": 8,
+   "title": "A sudden closure",
+   "now": "2027-04-26T20:15",
+   "startAs": "coordinator",
+   "startRoute": "/office/closure",
+   "about": "A heat closure is announced in the evening. The system redraws the plan for all ten classes.",
+   "preset": {
+    "extractionApproved": true,
+    "calendarApproved": true,
+    "planStatus": "published",
+    "planVersion": "v2",
+    "mathsClass": "done",
+    "homeworkDone": true,
+    "absenceReported": true,
+    "catchupStatus": "approved",
+    "catchupChoice": "A",
+    "questionsApproved": true,
+    "paperStatus": "approved",
+    "examStatus": "submitted",
+    "marksStatus": "published",
+    "closureStatus": "found"
+   }
+  }
+ ]
+}

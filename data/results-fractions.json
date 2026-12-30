@@ -1,0 +1,240 @@
+{
+ "examId": "exam-fractions",
+ "totalMarks": 20,
+ "classAverage": 13.1,
+ "students": [
+  {
+   "studentId": "s01",
+   "objective": 6,
+   "written": 7,
+   "total": 13
+  },
+  {
+   "studentId": "s02",
+   "objective": 10,
+   "written": 5,
+   "total": 15
+  },
+  {
+   "studentId": "s03",
+   "objective": 8,
+   "written": 2,
+   "total": 10
+  },
+  {
+   "studentId": "s04",
+   "objective": 6,
+   "written": 3,
+   "total": 9
+  },
+  {
+   "studentId": "s05",
+   "objective": 6,
+   "written": 5,
+   "total": 11
+  },
+  {
+   "studentId": "s06",
+   "objective": 6,
+   "written": 5,
+   "total": 11
+  },
+  {
+   "studentId": "s07",
+   "objective": 10,
+   "written": 7,
+   "total": 17
+  },
+  {
+   "studentId": "s08",
+   "objective": 10,
+   "written": 4,
+   "total": 14
+  },
+  {
+   "studentId": "s09",
+   "objective": 8,
+   "written": 2,
+   "total": 10
+  },
+  {
+   "studentId": "s10",
+   "objective": 8,
+   "written": 4,
+   "total": 12
+  },
+  {
+   "studentId": "s11",
+   "objective": 8,
+   "written": 4,
+   "total": 12
+  },
+  {
+   "studentId": "s12",
+   "objective": 6,
+   "written": 5,
+   "total": 11
+  },
+  {
+   "studentId": "s13",
+   "objective": 10,
+   "written": 4,
+   "total": 14
+  },
+  {
+   "studentId": "s14",
+   "objective": 8,
+   "written": 4,
+   "total": 12
+  },
+  {
+   "studentId": "s15",
+   "objective": 10,
+   "written": 2,
+   "total": 12
+  },
+  {
+   "studentId": "s16",
+   "objective": 6,
+   "written": 8,
+   "total": 14
+  },
+  {
+   "studentId": "s17",
+   "objective": 10,
+   "written": 7,
+   "total": 17
+  },
+  {
+   "studentId": "s18",
+   "objective": 10,
+   "written": 8,
+   "total": 18
+  },
+  {
+   "studentId": "s19",
+   "objective": 10,
+   "written": 6,
+   "total": 16
+  },
+  {
+   "studentId": "s20",
+   "objective": 10,
+   "written": 4,
+   "total": 14
+  },
+  {
+   "studentId": "s21",
+   "objective": 8,
+   "written": 4,
+   "total": 12
+  },
+  {
+   "studentId": "s22",
+   "objective": 6,
+   "written": 7,
+   "total": 13
+  },
+  {
+   "studentId": "s23",
+   "objective": 12,
+   "written": 6,
+   "total": 18
+  },
+  {
+   "studentId": "s24",
+   "objective": 8,
+   "written": 2,
+   "total": 10
+  }
+ ],
+ "skillPercent": [
+  {
+   "skill": "Adding fractions",
+   "percentCorrect": 88
+  },
+  {
+   "skill": "Equivalent fractions",
+   "percentCorrect": 79
+  },
+  {
+   "skill": "Fraction of a number",
+   "percentCorrect": 71
+  },
+  {
+   "skill": "Comparing fractions",
+   "percentCorrect": 83
+  },
+  {
+   "skill": "Simplest form",
+   "percentCorrect": 75
+  },
+  {
+   "skill": "Mixed numbers",
+   "percentCorrect": 46
+  },
+  {
+   "skill": "Fraction word problems",
+   "percentCorrect": 58
+  }
+ ],
+ "classWeakSkill": "Mixed numbers",
+ "tuli": {
+  "studentId": "s07",
+  "objective": 10,
+  "written": 7,
+  "total": 17,
+  "weakSkill": "Mixed numbers",
+  "teacherComment": "Good clear working. Practise turning mixed numbers into improper fractions.",
+  "practice": [
+   {
+    "text": "Write 1 1/2 as an improper fraction.",
+    "answer": "3/2",
+    "explain": "1 is 2 halves. 2 halves and 1 half make 3 halves."
+   },
+   {
+    "text": "Write 2 1/3 as an improper fraction.",
+    "answer": "7/3",
+    "explain": "2 is 6 thirds. 6 thirds and 1 third make 7 thirds."
+   },
+   {
+    "text": "Write 3 3/4 as an improper fraction.",
+    "answer": "15/4",
+    "explain": "3 is 12 quarters. 12 quarters and 3 quarters make 15 quarters."
+   }
+  ]
+ },
+ "termSoFar": [
+  {
+   "subjectId": "bangla",
+   "continuous": 26,
+   "tests": 58
+  },
+  {
+   "subjectId": "english",
+   "continuous": 24,
+   "tests": 52
+  },
+  {
+   "subjectId": "maths",
+   "continuous": 25,
+   "tests": 59
+  },
+  {
+   "subjectId": "science",
+   "continuous": 27,
+   "tests": 55
+  },
+  {
+   "subjectId": "bgs",
+   "continuous": 26,
+   "tests": 57
+  },
+  {
+   "subjectId": "religion",
+   "continuous": 28,
+   "tests": 61
+  }
+ ],
+ "termNote": "Continuous is out of 30 and tests are out of 70."
+}

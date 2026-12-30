@@ -1,0 +1,739 @@
+{
+ "id": "exam-fractions",
+ "title": "Fractions: topic test",
+ "classId": "c5",
+ "subjectId": "maths",
+ "minutes": 30,
+ "totalMarks": 20,
+ "objectiveMarks": 12,
+ "writtenMarks": 8,
+ "plannedDate": {
+  "date": "2027-04-20",
+  "period": 4
+ },
+ "movedDate": {
+  "date": "2027-04-22",
+  "period": 3
+ },
+ "blueprint": [
+  {
+   "slot": 1,
+   "skill": "Adding fractions",
+   "type": "Multiple choice",
+   "marks": 2,
+   "difficulty": "Easy",
+   "fromTextbookExercise": true
+  },
+  {
+   "slot": 2,
+   "skill": "Equivalent fractions",
+   "type": "Multiple choice",
+   "marks": 2,
+   "difficulty": "Easy",
+   "fromTextbookExercise": false
+  },
+  {
+   "slot": 3,
+   "skill": "Fraction of a number",
+   "type": "Number",
+   "marks": 2,
+   "difficulty": "Medium",
+   "fromTextbookExercise": true
+  },
+  {
+   "slot": 4,
+   "skill": "Comparing fractions",
+   "type": "True or false",
+   "marks": 2,
+   "difficulty": "Medium",
+   "fromTextbookExercise": false
+  },
+  {
+   "slot": 5,
+   "skill": "Simplest form",
+   "type": "Multiple choice",
+   "marks": 2,
+   "difficulty": "Medium",
+   "fromTextbookExercise": true
+  },
+  {
+   "slot": 6,
+   "skill": "Mixed numbers",
+   "type": "Short answer",
+   "marks": 2,
+   "difficulty": "Medium",
+   "fromTextbookExercise": false
+  },
+  {
+   "slot": 7,
+   "skill": "Fraction word problems",
+   "type": "Written",
+   "marks": 4,
+   "difficulty": "Hard",
+   "fromTextbookExercise": false
+  },
+  {
+   "slot": 8,
+   "skill": "Equivalent fractions",
+   "type": "Written",
+   "marks": 4,
+   "difficulty": "Hard",
+   "fromTextbookExercise": false
+  }
+ ],
+ "bankTarget": 5,
+ "note": "The real target is five approved questions for each place. The demo has three.",
+ "questions": [
+  {
+   "id": "q1a",
+   "slot": 1,
+   "variant": "A",
+   "type": "choice",
+   "skill": "Adding fractions",
+   "marks": 2,
+   "text": "What is 1/2 + 1/4?",
+   "options": [
+    "1/4",
+    "2/6",
+    "1/8",
+    "3/4"
+   ],
+   "answer": "3/4"
+  },
+  {
+   "id": "q1b",
+   "slot": 1,
+   "variant": "B",
+   "type": "choice",
+   "skill": "Adding fractions",
+   "marks": 2,
+   "text": "What is 1/3 + 1/6?",
+   "options": [
+    "1/2",
+    "1/18",
+    "2/9",
+    "1/6"
+   ],
+   "answer": "1/2"
+  },
+  {
+   "id": "q1c",
+   "slot": 1,
+   "variant": "C",
+   "type": "choice",
+   "skill": "Adding fractions",
+   "marks": 2,
+   "text": "What is 2/5 + 1/10?",
+   "options": [
+    "3/15",
+    "3/10",
+    "1/25",
+    "1/2"
+   ],
+   "answer": "1/2"
+  },
+  {
+   "id": "q2a",
+   "slot": 2,
+   "variant": "A",
+   "type": "choice",
+   "skill": "Equivalent fractions",
+   "marks": 2,
+   "text": "Which fraction is equal to 2/3?",
+   "options": [
+    "6/7",
+    "8/12",
+    "2/12",
+    "8/3"
+   ],
+   "answer": "8/12"
+  },
+  {
+   "id": "q2b",
+   "slot": 2,
+   "variant": "B",
+   "type": "choice",
+   "skill": "Equivalent fractions",
+   "marks": 2,
+   "text": "Which fraction is equal to 3/4?",
+   "options": [
+    "3/12",
+    "6/7",
+    "9/4",
+    "9/12"
+   ],
+   "answer": "9/12"
+  },
+  {
+   "id": "q2c",
+   "slot": 2,
+   "variant": "C",
+   "type": "choice",
+   "skill": "Equivalent fractions",
+   "marks": 2,
+   "text": "Which fraction is equal to 2/5?",
+   "options": [
+    "6/5",
+    "6/15",
+    "5/8",
+    "2/15"
+   ],
+   "answer": "6/15"
+  },
+  {
+   "id": "q3a",
+   "slot": 3,
+   "variant": "A",
+   "type": "number",
+   "skill": "Fraction of a number",
+   "marks": 2,
+   "text": "What is 3/4 of 20?",
+   "answer": "15"
+  },
+  {
+   "id": "q3b",
+   "slot": 3,
+   "variant": "B",
+   "type": "number",
+   "skill": "Fraction of a number",
+   "marks": 2,
+   "text": "What is 2/3 of 24?",
+   "answer": "16"
+  },
+  {
+   "id": "q3c",
+   "slot": 3,
+   "variant": "C",
+   "type": "number",
+   "skill": "Fraction of a number",
+   "marks": 2,
+   "text": "What is 3/5 of 25?",
+   "answer": "15"
+  },
+  {
+   "id": "q4a",
+   "slot": 4,
+   "variant": "A",
+   "type": "truefalse",
+   "skill": "Comparing fractions",
+   "marks": 2,
+   "text": "3/5 is greater than 1/2.",
+   "answer": "True"
+  },
+  {
+   "id": "q4b",
+   "slot": 4,
+   "variant": "B",
+   "type": "truefalse",
+   "skill": "Comparing fractions",
+   "marks": 2,
+   "text": "2/7 is greater than 1/3.",
+   "answer": "False"
+  },
+  {
+   "id": "q4c",
+   "slot": 4,
+   "variant": "C",
+   "type": "truefalse",
+   "skill": "Comparing fractions",
+   "marks": 2,
+   "text": "5/8 is greater than 3/4.",
+   "answer": "False"
+  },
+  {
+   "id": "q5a",
+   "slot": 5,
+   "variant": "A",
+   "type": "choice",
+   "skill": "Simplest form",
+   "marks": 2,
+   "text": "What is 12/18 in its simplest form?",
+   "options": [
+    "2/3",
+    "6/9",
+    "2/8",
+    "12/18"
+   ],
+   "answer": "2/3",
+   "note": "Other options may be equal in value; only one is in simplest form."
+  },
+  {
+   "id": "q5b",
+   "slot": 5,
+   "variant": "B",
+   "type": "choice",
+   "skill": "Simplest form",
+   "marks": 2,
+   "text": "What is 15/20 in its simplest form?",
+   "options": [
+    "3/4",
+    "11/15",
+    "5/10",
+    "15/20"
+   ],
+   "answer": "3/4",
+   "note": "Other options may be equal in value; only one is in simplest form."
+  },
+  {
+   "id": "q5c",
+   "slot": 5,
+   "variant": "C",
+   "type": "choice",
+   "skill": "Simplest form",
+   "marks": 2,
+   "text": "What is 14/21 in its simplest form?",
+   "options": [
+    "10/16",
+    "2/3",
+    "14/21",
+    "4/11"
+   ],
+   "answer": "2/3",
+   "note": "Other options may be equal in value; only one is in simplest form."
+  },
+  {
+   "id": "q6a",
+   "slot": 6,
+   "variant": "A",
+   "type": "text",
+   "skill": "Mixed numbers",
+   "marks": 2,
+   "text": "Write 2 3/4 as an improper fraction.",
+   "answer": "11/4",
+   "hint": "Write it like 7/2"
+  },
+  {
+   "id": "q6b",
+   "slot": 6,
+   "variant": "B",
+   "type": "text",
+   "skill": "Mixed numbers",
+   "marks": 2,
+   "text": "Write 3 2/5 as an improper fraction.",
+   "answer": "17/5",
+   "hint": "Write it like 7/2"
+  },
+  {
+   "id": "q6c",
+   "slot": 6,
+   "variant": "C",
+   "type": "text",
+   "skill": "Mixed numbers",
+   "marks": 2,
+   "text": "Write 1 5/6 as an improper fraction.",
+   "answer": "11/6",
+   "hint": "Write it like 7/2"
+  },
+  {
+   "id": "q7a",
+   "slot": 7,
+   "variant": "A",
+   "type": "written",
+   "skill": "Fraction word problems",
+   "marks": 4,
+   "text": "Rina has 3/4 metre of ribbon. She uses 1/4 metre. How much ribbon is left? Show your working.",
+   "answer": "1/2 metre",
+   "guide": [
+    "Writes the correct subtraction: 2 marks",
+    "Gets the correct answer in simplest form: 2 marks"
+   ]
+  },
+  {
+   "id": "q7b",
+   "slot": 7,
+   "variant": "B",
+   "type": "written",
+   "skill": "Fraction word problems",
+   "marks": 4,
+   "text": "A jug holds 5/6 litre of water. Karim drinks 1/6 litre. How much water is left? Show your working.",
+   "answer": "2/3 litre",
+   "guide": [
+    "Writes the correct subtraction: 2 marks",
+    "Gets the correct answer in simplest form: 2 marks"
+   ]
+  },
+  {
+   "id": "q7c",
+   "slot": 7,
+   "variant": "C",
+   "type": "written",
+   "skill": "Fraction word problems",
+   "marks": 4,
+   "text": "Mitu walks 7/8 kilometre. She has already walked 3/8 kilometre. How far is left? Show your working.",
+   "answer": "1/2 kilometre",
+   "guide": [
+    "Writes the correct subtraction: 2 marks",
+    "Gets the correct answer in simplest form: 2 marks"
+   ]
+  },
+  {
+   "id": "q8a",
+   "slot": 8,
+   "variant": "A",
+   "type": "written",
+   "skill": "Equivalent fractions",
+   "marks": 4,
+   "text": "Explain why 1/2 and 2/4 are the same amount. You may describe a drawing.",
+   "answer": "Shows that both cover the same part of an equal whole",
+   "guide": [
+    "Uses the same-sized whole for both: 2 marks",
+    "Explains that the parts cover the same amount: 2 marks"
+   ]
+  },
+  {
+   "id": "q8b",
+   "slot": 8,
+   "variant": "B",
+   "type": "written",
+   "skill": "Equivalent fractions",
+   "marks": 4,
+   "text": "Explain why 1/3 and 2/6 are the same amount. You may describe a drawing.",
+   "answer": "Shows that both cover the same part of an equal whole",
+   "guide": [
+    "Uses the same-sized whole for both: 2 marks",
+    "Explains that the parts cover the same amount: 2 marks"
+   ]
+  },
+  {
+   "id": "q8c",
+   "slot": 8,
+   "variant": "C",
+   "type": "written",
+   "skill": "Equivalent fractions",
+   "marks": 4,
+   "text": "Explain why 3/4 and 6/8 are the same amount. You may describe a drawing.",
+   "answer": "Shows that both cover the same part of an equal whole",
+   "guide": [
+    "Uses the same-sized whole for both: 2 marks",
+    "Explains that the parts cover the same amount: 2 marks"
+   ]
+  }
+ ],
+ "studentSets": [
+  {
+   "studentId": "s01",
+   "questionIds": [
+    "q1a",
+    "q4c",
+    "q2a",
+    "q5a",
+    "q6a",
+    "q3b",
+    "q7c",
+    "q8b"
+   ]
+  },
+  {
+   "studentId": "s02",
+   "questionIds": [
+    "q3a",
+    "q4b",
+    "q2a",
+    "q1b",
+    "q6b",
+    "q5c",
+    "q7a",
+    "q8b"
+   ]
+  },
+  {
+   "studentId": "s03",
+   "questionIds": [
+    "q4c",
+    "q3c",
+    "q5b",
+    "q6b",
+    "q2b",
+    "q1b",
+    "q7c",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s04",
+   "questionIds": [
+    "q2a",
+    "q6a",
+    "q3b",
+    "q1a",
+    "q4b",
+    "q5c",
+    "q7c",
+    "q8c"
+   ]
+  },
+  {
+   "studentId": "s05",
+   "questionIds": [
+    "q4c",
+    "q2b",
+    "q3b",
+    "q5a",
+    "q6c",
+    "q1c",
+    "q7c",
+    "q8c"
+   ]
+  },
+  {
+   "studentId": "s06",
+   "questionIds": [
+    "q5a",
+    "q3b",
+    "q2b",
+    "q4b",
+    "q1b",
+    "q6a",
+    "q7c",
+    "q8c"
+   ]
+  },
+  {
+   "studentId": "s07",
+   "questionIds": [
+    "q3a",
+    "q1a",
+    "q5a",
+    "q2b",
+    "q4c",
+    "q6b",
+    "q7a",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s08",
+   "questionIds": [
+    "q1c",
+    "q4a",
+    "q6c",
+    "q5c",
+    "q3c",
+    "q2c",
+    "q7b",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s09",
+   "questionIds": [
+    "q4c",
+    "q5a",
+    "q2a",
+    "q3a",
+    "q6a",
+    "q1c",
+    "q7a",
+    "q8c"
+   ]
+  },
+  {
+   "studentId": "s10",
+   "questionIds": [
+    "q2a",
+    "q3b",
+    "q6b",
+    "q5a",
+    "q1a",
+    "q4a",
+    "q7c",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s11",
+   "questionIds": [
+    "q5a",
+    "q4a",
+    "q6b",
+    "q3a",
+    "q2c",
+    "q1b",
+    "q7b",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s12",
+   "questionIds": [
+    "q6a",
+    "q1c",
+    "q5b",
+    "q2a",
+    "q4c",
+    "q3a",
+    "q7c",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s13",
+   "questionIds": [
+    "q2c",
+    "q6b",
+    "q1b",
+    "q3b",
+    "q5b",
+    "q4b",
+    "q7b",
+    "q8b"
+   ]
+  },
+  {
+   "studentId": "s14",
+   "questionIds": [
+    "q5b",
+    "q6b",
+    "q1a",
+    "q2b",
+    "q3a",
+    "q4b",
+    "q7b",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s15",
+   "questionIds": [
+    "q5b",
+    "q6b",
+    "q3c",
+    "q4b",
+    "q1a",
+    "q2a",
+    "q7a",
+    "q8b"
+   ]
+  },
+  {
+   "studentId": "s16",
+   "questionIds": [
+    "q3c",
+    "q1a",
+    "q6a",
+    "q2c",
+    "q4c",
+    "q5b",
+    "q7c",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s17",
+   "questionIds": [
+    "q1c",
+    "q5c",
+    "q6a",
+    "q2a",
+    "q4b",
+    "q3a",
+    "q7a",
+    "q8b"
+   ]
+  },
+  {
+   "studentId": "s18",
+   "questionIds": [
+    "q4b",
+    "q1b",
+    "q5a",
+    "q6b",
+    "q3b",
+    "q2b",
+    "q7c",
+    "q8b"
+   ]
+  },
+  {
+   "studentId": "s19",
+   "questionIds": [
+    "q1a",
+    "q3c",
+    "q2b",
+    "q4b",
+    "q6a",
+    "q5c",
+    "q7b",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s20",
+   "questionIds": [
+    "q6b",
+    "q3c",
+    "q5a",
+    "q1a",
+    "q4b",
+    "q2c",
+    "q7b",
+    "q8a"
+   ]
+  },
+  {
+   "studentId": "s21",
+   "questionIds": [
+    "q4a",
+    "q2b",
+    "q3a",
+    "q1a",
+    "q6b",
+    "q5c",
+    "q7c",
+    "q8c"
+   ]
+  },
+  {
+   "studentId": "s22",
+   "questionIds": [
+    "q4b",
+    "q3b",
+    "q6a",
+    "q5b",
+    "q1b",
+    "q2b",
+    "q7a",
+    "q8c"
+   ]
+  },
+  {
+   "studentId": "s23",
+   "questionIds": [
+    "q1a",
+    "q3c",
+    "q4b",
+    "q2a",
+    "q6a",
+    "q5a",
+    "q7c",
+    "q8c"
+   ]
+  },
+  {
+   "studentId": "s24",
+   "questionIds": [
+    "q4a",
+    "q1a",
+    "q3c",
+    "q5a",
+    "q2c",
+    "q6c",
+    "q7a",
+    "q8b"
+   ]
+  }
+ ],
+ "tuliDemoAnswers": {
+  "note": "Used by \"Fill in Tuli's answers\". Gives 10 out of 12 on objective questions; the mixed number is wrong on purpose.",
+  "answers": {
+   "q3a": "15",
+   "q1a": "3/4",
+   "q5a": "2/3",
+   "q2b": "9/12",
+   "q4c": "False",
+   "q6b": "6/5",
+   "q7a": "3/4 − 1/4 = 2/4 = 1/2 metre",
+   "q8a": "I drew two same size boxes. One is cut in 2 and one in 4. The coloured part is the same."
+  }
+ }
+}

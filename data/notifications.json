@@ -1,0 +1,182 @@
+[
+ {
+  "id": "n1",
+  "persona": "coordinator",
+  "scene": "plan",
+  "title": "7 new official files",
+  "body": "Textbooks, lesson plans and the 2027 holiday list are ready to check.",
+  "link": "/office/sources",
+  "channel": "app",
+  "showWhen": null
+ },
+ {
+  "id": "n2",
+  "persona": "student",
+  "scene": "day",
+  "title": "Mathematics starts at 09:45",
+  "body": "Today: Adding like fractions",
+  "link": "/student/class",
+  "channel": "app",
+  "showWhen": null
+ },
+ {
+  "id": "n3",
+  "persona": "guardian",
+  "scene": "day",
+  "title": "Tuli is in class",
+  "body": "She joined Mathematics at 09:44.",
+  "link": "/guardian",
+  "channel": "app",
+  "showWhen": "mathsClass is live or done"
+ },
+ {
+  "id": "n4",
+  "persona": "teacher",
+  "scene": "absent",
+  "title": "Four classes covered, two not covered",
+  "body": "Class 5 Mathematics on 15 and 18 April has no free substitute.",
+  "link": "/teacher/absence",
+  "channel": "app",
+  "showWhen": "absenceReported"
+ },
+ {
+  "id": "n5",
+  "persona": "student",
+  "scene": "absent",
+  "title": "Mathematics is not held today",
+  "body": "Your teacher is away. The new time will show here.",
+  "link": "/student",
+  "channel": "app",
+  "showWhen": "absenceReported"
+ },
+ {
+  "id": "n6",
+  "persona": "teacher",
+  "scene": "catchup",
+  "title": "Class 5 Mathematics needs a catch-up plan",
+  "body": "Three lessons are left and there is one period before the test.",
+  "link": "/teacher/catch-up",
+  "channel": "app",
+  "showWhen": null
+ },
+ {
+  "id": "n7",
+  "persona": "coordinator",
+  "scene": "catchup",
+  "title": "Catch-up plan to approve",
+  "body": "Farhana Kabir chose a plan for Class 5 Mathematics.",
+  "link": "/office",
+  "channel": "app",
+  "showWhen": "catchupStatus is waitingApproval"
+ },
+ {
+  "id": "n8",
+  "persona": "student",
+  "scene": "catchup",
+  "title": "The Fractions test has moved",
+  "body": "It is now on Thursday 22 April at 10:30.",
+  "link": "/student/calendar",
+  "channel": "app",
+  "showWhen": "catchupStatus is approved and catchupChoice is A"
+ },
+ {
+  "id": "n9",
+  "persona": "guardian",
+  "scene": "catchup",
+  "title": "Digital School: Tuli's Fractions test has moved to Thu 22 April, 10:30.",
+  "body": "Sent by SMS",
+  "link": "/guardian/messages",
+  "channel": "sms",
+  "showWhen": "catchupStatus is approved and catchupChoice is A"
+ },
+ {
+  "id": "n10",
+  "persona": "examController",
+  "scene": "paper",
+  "title": "Paper to approve: Fractions topic test",
+  "body": "24 student sets are ready.",
+  "link": "/exams/paper",
+  "channel": "app",
+  "showWhen": "paperStatus is waitingApproval"
+ },
+ {
+  "id": "n11",
+  "persona": "student",
+  "scene": "exam",
+  "title": "Your test starts at 10:30",
+  "body": "30 minutes, 8 questions, 20 marks",
+  "link": "/student/exam",
+  "channel": "app",
+  "showWhen": null
+ },
+ {
+  "id": "n12",
+  "persona": "teacher",
+  "scene": "results",
+  "title": "6 written answers to check",
+  "body": "Fractions topic test, Class 5",
+  "link": "/teacher/marking",
+  "channel": "app",
+  "showWhen": null
+ },
+ {
+  "id": "n13",
+  "persona": "examController",
+  "scene": "results",
+  "title": "Results to approve: Fractions topic test",
+  "body": "All 24 papers are checked.",
+  "link": "/exams/results",
+  "channel": "app",
+  "showWhen": "marksStatus is waitingApproval"
+ },
+ {
+  "id": "n14",
+  "persona": "student",
+  "scene": "results",
+  "title": "Your Fractions result is ready",
+  "body": "See your marks and practice.",
+  "link": "/student/results",
+  "channel": "app",
+  "showWhen": "marksStatus is published"
+ },
+ {
+  "id": "n15",
+  "persona": "guardian",
+  "scene": "results",
+  "title": "Tuli's Fractions result is ready",
+  "body": "See her marks and the teacher's comment.",
+  "link": "/guardian/results",
+  "channel": "app",
+  "showWhen": "marksStatus is published"
+ },
+ {
+  "id": "n16",
+  "persona": "coordinator",
+  "scene": "closure",
+  "title": "Closure notice found",
+  "body": "Schools closed on 28 and 29 April. 116 periods are affected.",
+  "link": "/office/closure",
+  "channel": "app",
+  "showWhen": null
+ },
+ {
+  "id": "n17",
+  "persona": "student",
+  "scene": "closure",
+  "title": "No school on 28 and 29 April",
+  "body": "Classes restart on Sunday 2 May. Your routine is updated.",
+  "link": "/student/calendar",
+  "channel": "app",
+  "showWhen": "closureStatus is published"
+ },
+ {
+  "id": "n18",
+  "persona": "guardian",
+  "scene": "closure",
+  "title": "Closure SMS",
+  "body": "Use the text in closure.json",
+  "link": "/guardian/messages",
+  "channel": "sms",
+  "showWhen": "closureStatus is published"
+ }
+]

@@ -1,0 +1,119 @@
+{
+ "teacherId": "t01",
+ "reportedAt": "2027-04-15 07:20",
+ "dates": [
+  "2027-04-15",
+  "2027-04-18"
+ ],
+ "reason": "Not shown to anyone except the coordinator",
+ "periods": [
+  {
+   "date": "2027-04-15",
+   "period": 3,
+   "start": "10:30",
+   "classId": "c5",
+   "checked": [
+    {
+     "teacherId": "t02",
+     "free": false
+    },
+    {
+     "teacherId": "t03",
+     "free": false
+    }
+   ],
+   "substituteId": null,
+   "result": "missed"
+  },
+  {
+   "date": "2027-04-15",
+   "period": 5,
+   "start": "12:25",
+   "classId": "c6",
+   "checked": [
+    {
+     "teacherId": "t02",
+     "free": true
+    },
+    {
+     "teacherId": "t03",
+     "free": true
+    }
+   ],
+   "substituteId": "t02",
+   "result": "covered"
+  },
+  {
+   "date": "2027-04-15",
+   "period": 6,
+   "start": "13:10",
+   "classId": "c4",
+   "checked": [
+    {
+     "teacherId": "t02",
+     "free": true
+    },
+    {
+     "teacherId": "t03",
+     "free": false
+    }
+   ],
+   "substituteId": "t02",
+   "result": "covered"
+  },
+  {
+   "date": "2027-04-18",
+   "period": 1,
+   "start": "09:00",
+   "classId": "c4",
+   "checked": [
+    {
+     "teacherId": "t02",
+     "free": true
+    },
+    {
+     "teacherId": "t03",
+     "free": true
+    }
+   ],
+   "substituteId": "t02",
+   "result": "covered"
+  },
+  {
+   "date": "2027-04-18",
+   "period": 4,
+   "start": "11:40",
+   "classId": "c5",
+   "checked": [
+    {
+     "teacherId": "t02",
+     "free": false
+    },
+    {
+     "teacherId": "t03",
+     "free": false
+    }
+   ],
+   "substituteId": null,
+   "result": "missed"
+  },
+  {
+   "date": "2027-04-18",
+   "period": 6,
+   "start": "13:10",
+   "classId": "c6",
+   "checked": [
+    {
+     "teacherId": "t02",
+     "free": false
+    },
+    {
+     "teacherId": "t03",
+     "free": true
+    }
+   ],
+   "substituteId": "t03",
+   "result": "covered"
+  }
+ ]
+}

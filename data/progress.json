@@ -1,0 +1,638 @@
+{
+ "note": "Slack = periods left before the half-yearly exam minus periods still needed. On time: slack covers the planned reserve. At risk: slack is above zero but below the reserve. Behind: zero or less.",
+ "subjects": [
+  {
+   "classId": "c1",
+   "subjectId": "science",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c1",
+   "subjectId": "english",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c1",
+   "subjectId": "maths",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c1",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c1",
+   "subjectId": "arts",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c1",
+   "subjectId": "religion",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c1",
+   "subjectId": "health",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c2",
+   "subjectId": "religion",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c2",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c2",
+   "subjectId": "science",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c2",
+   "subjectId": "maths",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c2",
+   "subjectId": "english",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c2",
+   "subjectId": "arts",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c2",
+   "subjectId": "health",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c3",
+   "subjectId": "english",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c3",
+   "subjectId": "bgs",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c3",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c3",
+   "subjectId": "religion",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c3",
+   "subjectId": "maths",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c3",
+   "subjectId": "science",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c3",
+   "subjectId": "reading",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c3",
+   "subjectId": "arts",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c3",
+   "subjectId": "health",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c4",
+   "subjectId": "maths",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c4",
+   "subjectId": "religion",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c4",
+   "subjectId": "health",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c4",
+   "subjectId": "science",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c4",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c4",
+   "subjectId": "english",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c4",
+   "subjectId": "reading",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c4",
+   "subjectId": "bgs",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c4",
+   "subjectId": "arts",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "arts",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "english",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "maths",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "science",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "religion",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "reading",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "bgs",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "club",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c5",
+   "subjectId": "health",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c6",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c6",
+   "subjectId": "english",
+   "reserveLeft": 5,
+   "slack": 5,
+   "status": "on-time"
+  },
+  {
+   "classId": "c6",
+   "subjectId": "science",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c6",
+   "subjectId": "bgs",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c6",
+   "subjectId": "maths",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c6",
+   "subjectId": "religion",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c6",
+   "subjectId": "ict",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c6",
+   "subjectId": "optional",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c7",
+   "subjectId": "bgs",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c7",
+   "subjectId": "science",
+   "reserveLeft": 4,
+   "slack": -1,
+   "status": "behind"
+  },
+  {
+   "classId": "c7",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c7",
+   "subjectId": "maths",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c7",
+   "subjectId": "religion",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c7",
+   "subjectId": "ict",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c7",
+   "subjectId": "english",
+   "reserveLeft": 5,
+   "slack": 2,
+   "status": "at-risk"
+  },
+  {
+   "classId": "c7",
+   "subjectId": "optional",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c8",
+   "subjectId": "science",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c8",
+   "subjectId": "maths",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c8",
+   "subjectId": "bgs",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c8",
+   "subjectId": "ict",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c8",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c8",
+   "subjectId": "religion",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c8",
+   "subjectId": "english",
+   "reserveLeft": 5,
+   "slack": 5,
+   "status": "on-time"
+  },
+  {
+   "classId": "c8",
+   "subjectId": "optional",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "religion",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "group1",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "group2",
+   "reserveLeft": 3,
+   "slack": 1,
+   "status": "at-risk"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "english",
+   "reserveLeft": 5,
+   "slack": 5,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "maths",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "group4",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "optional",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "career",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "ict",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c9",
+   "subjectId": "group3",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "career",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "group2",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "english",
+   "reserveLeft": 5,
+   "slack": 5,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "religion",
+   "reserveLeft": 2,
+   "slack": 2,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "optional",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "bangla",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "maths",
+   "reserveLeft": 4,
+   "slack": 4,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "group4",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "group1",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "group3",
+   "reserveLeft": 3,
+   "slack": 3,
+   "status": "on-time"
+  },
+  {
+   "classId": "c10",
+   "subjectId": "ict",
+   "reserveLeft": 1,
+   "slack": 1,
+   "status": "on-time"
+  }
+ ],
+ "class5MathsByStory": {
+  "normal": {
+   "slack": 3,
+   "reserveLeft": 3,
+   "status": "on-time"
+  },
+  "afterMissedLessons": {
+   "slack": 1,
+   "reserveLeft": 3,
+   "status": "at-risk"
+  },
+  "afterPlanApproved": {
+   "slack": 1,
+   "reserveLeft": 1,
+   "status": "on-time"
+  }
+ }
+}

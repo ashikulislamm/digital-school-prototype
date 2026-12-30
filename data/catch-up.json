@@ -1,0 +1,148 @@
+{
+ "classId": "c5",
+ "subjectId": "maths",
+ "unitName": "Fractions",
+ "today": "2027-04-19",
+ "lessonsLeft": [
+  {
+   "id": "L0333",
+   "title": "Mixed numbers",
+   "state": "missed on 15 April"
+  },
+  {
+   "id": "L0340",
+   "title": "Fraction word problems",
+   "state": "missed on 18 April"
+  },
+  {
+   "id": "L0344",
+   "title": "Fractions: revision",
+   "state": "planned for today"
+  }
+ ],
+ "normalPeriodsLeft": 1,
+ "shortBy": 2,
+ "testPlanned": {
+  "date": "2027-04-20",
+  "period": 4
+ },
+ "options": [
+  {
+   "id": "A",
+   "title": "Move the test",
+   "recommended": true,
+   "summary": "Teach the three lessons at normal pace. The topic test moves from Tuesday 20 April to Thursday 22 April.",
+   "reason": "This is a topic test, so it can move. Students get every lesson live, and two reserve periods bring the class back on plan.",
+   "timeline": [
+    {
+     "date": "2027-04-19",
+     "period": 2,
+     "title": "Mixed numbers",
+     "how": "Live"
+    },
+    {
+     "date": "2027-04-20",
+     "period": 4,
+     "title": "Fraction word problems",
+     "how": "Live"
+    },
+    {
+     "date": "2027-04-21",
+     "period": 1,
+     "title": "Fractions: revision",
+     "how": "Live"
+    },
+    {
+     "date": "2027-04-22",
+     "period": 3,
+     "title": "Fractions: topic test",
+     "how": "Test"
+    }
+   ],
+   "cost": {
+    "reservePeriods": 2,
+    "testMovesBySchoolDays": 2,
+    "extraLoadToday": 0
+   },
+   "approvals": [
+    "Academic coordinator"
+   ],
+   "backOnPlanBy": "2027-06-02"
+  },
+  {
+   "id": "B",
+   "title": "Swap and record",
+   "recommended": false,
+   "summary": "Teach two lessons live today by borrowing the Arts period. Give revision as a recording with a short live question session.",
+   "reason": "Keeps the test on 20 April, but today becomes heavy for students.",
+   "timeline": [
+    {
+     "date": "2027-04-19",
+     "period": 2,
+     "title": "Mixed numbers",
+     "how": "Live"
+    },
+    {
+     "date": "2027-04-19",
+     "period": 5,
+     "title": "Fraction word problems",
+     "how": "Live, in the Arts period"
+    },
+    {
+     "date": "2027-04-19",
+     "period": null,
+     "title": "Fractions: revision",
+     "how": "Recording, evening"
+    },
+    {
+     "date": "2027-04-20",
+     "period": 4,
+     "title": "Fractions: topic test",
+     "how": "Test"
+    }
+   ],
+   "cost": {
+    "reservePeriods": 0,
+    "testMovesBySchoolDays": 0,
+    "extraLoadToday": 1
+   },
+   "approvals": [
+    "Arts teacher",
+    "Academic coordinator"
+   ],
+   "note": "Arts gets a Mathematics period back on Wednesday 5 May, period 1.",
+   "backOnPlanBy": "2027-05-05"
+  },
+  {
+   "id": "C",
+   "title": "Test fewer lessons",
+   "recommended": false,
+   "summary": "Teach Mixed numbers today. Leave Fraction word problems and revision out of this test and teach them later.",
+   "reason": "Use this only if the test cannot move and no period can be borrowed.",
+   "timeline": [
+    {
+     "date": "2027-04-19",
+     "period": 2,
+     "title": "Mixed numbers",
+     "how": "Live"
+    },
+    {
+     "date": "2027-04-20",
+     "period": 4,
+     "title": "Fractions: topic test, without word problems",
+     "how": "Test"
+    }
+   ],
+   "cost": {
+    "reservePeriods": 2,
+    "testMovesBySchoolDays": 0,
+    "extraLoadToday": 0
+   },
+   "approvals": [
+    "Academic coordinator",
+    "Exam controller"
+   ],
+   "backOnPlanBy": "2027-06-02"
+  }
+ ]
+}

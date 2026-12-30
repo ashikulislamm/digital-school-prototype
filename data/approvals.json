@@ -1,0 +1,45 @@
+{
+ "note": "Items that make the queue look real. Story items (year plan, catch-up plan, exam paper, results, closure) are added by the story state, not listed here.",
+ "items": [
+  {
+   "id": "ap1",
+   "type": "Extra class",
+   "title": "Class 7 Science: extra class on Tuesday 20 April, period 7",
+   "waiting": "1 day",
+   "forPersona": "coordinator",
+   "from": "Biplob Roy"
+  },
+  {
+   "id": "ap2",
+   "type": "Period swap",
+   "title": "Class 9: Chemistry and Bangla swap on Wednesday",
+   "waiting": "3 hours",
+   "forPersona": "coordinator",
+   "from": "Dilruba Yeasmin"
+  },
+  {
+   "id": "ap3",
+   "type": "Lesson change",
+   "title": "Class 3 Bangla: split \"Village fair\" into two lessons",
+   "waiting": "2 days",
+   "forPersona": "coordinator",
+   "from": "Sabina Akhter"
+  },
+  {
+   "id": "ap4",
+   "type": "Exam paper",
+   "title": "Class 8 English: letter writing test",
+   "waiting": "5 hours",
+   "forPersona": "examController",
+   "from": "Paul Gomes"
+  },
+  {
+   "id": "ap5",
+   "type": "Re-marking",
+   "title": "Class 6 Mathematics: one answer to check again",
+   "waiting": "1 day",
+   "forPersona": "examController",
+   "from": "Guardian request"
+  }
+ ]
+}

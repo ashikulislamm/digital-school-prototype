@@ -1,0 +1,232 @@
+{
+ "notice": {
+  "title": "Schools closed on 28 and 29 April because of extreme heat (demo notice)",
+  "source": "Education ministry notice (demo)",
+  "foundAt": "2027-04-26 20:10",
+  "dates": [
+   "2027-04-28",
+   "2027-04-29"
+  ]
+ },
+ "affectedClasses": [
+  {
+   "classId": "c1",
+   "periodsLost": 8
+  },
+  {
+   "classId": "c2",
+   "periodsLost": 8
+  },
+  {
+   "classId": "c3",
+   "periodsLost": 12
+  },
+  {
+   "classId": "c4",
+   "periodsLost": 12
+  },
+  {
+   "classId": "c5",
+   "periodsLost": 12
+  },
+  {
+   "classId": "c6",
+   "periodsLost": 12
+  },
+  {
+   "classId": "c7",
+   "periodsLost": 12
+  },
+  {
+   "classId": "c8",
+   "periodsLost": 12
+  },
+  {
+   "classId": "c9",
+   "periodsLost": 14
+  },
+  {
+   "classId": "c10",
+   "periodsLost": 14
+  }
+ ],
+ "totalPeriodsLost": 116,
+ "class5": {
+  "moved": [
+   {
+    "id": "L0389",
+    "subjectId": "bangla",
+    "title": "Letters and applications: lesson 12",
+    "from": {
+     "date": "2027-04-28",
+     "period": 5
+    },
+    "to": {
+     "date": "2027-05-02",
+     "period": 2
+    },
+    "backOnPlanBy": "2027-05-31"
+   },
+   {
+    "id": "L0394",
+    "subjectId": "bangla",
+    "title": "Letters and applications: lesson 13",
+    "from": {
+     "date": "2027-04-29",
+     "period": 4
+    },
+    "to": {
+     "date": "2027-05-03",
+     "period": 4
+    },
+    "backOnPlanBy": "2027-05-31"
+   },
+   {
+    "id": "L0386",
+    "subjectId": "english",
+    "title": "Food and health: revision",
+    "from": {
+     "date": "2027-04-28",
+     "period": 2
+    },
+    "to": {
+     "date": "2027-05-02",
+     "period": 3
+    },
+    "backOnPlanBy": "2027-05-31"
+   },
+   {
+    "id": "L0392",
+    "subjectId": "english",
+    "title": "Food and health: topic test",
+    "from": {
+     "date": "2027-04-29",
+     "period": 2
+    },
+    "to": {
+     "date": "2027-05-03",
+     "period": 3
+    },
+    "backOnPlanBy": "2027-05-31"
+   },
+   {
+    "id": "L0374",
+    "subjectId": "maths",
+    "title": "Decimals: lesson 4",
+    "from": {
+     "date": "2027-04-28",
+     "period": 1
+    },
+    "to": {
+     "date": "2027-05-02",
+     "period": 4
+    },
+    "backOnPlanBy": "2027-07-22"
+   },
+   {
+    "id": "L0382",
+    "subjectId": "maths",
+    "title": "Decimals: lesson 5",
+    "from": {
+     "date": "2027-04-29",
+     "period": 3
+    },
+    "to": {
+     "date": "2027-05-03",
+     "period": 2
+    },
+    "backOnPlanBy": "2027-07-22"
+   },
+   {
+    "id": "L0388",
+    "subjectId": "science",
+    "title": "Air: lesson 3",
+    "from": {
+     "date": "2027-04-28",
+     "period": 4
+    },
+    "to": {
+     "date": "2027-05-02",
+     "period": 5
+    },
+    "backOnPlanBy": "2027-05-09"
+   },
+   {
+    "id": "L0387",
+    "subjectId": "bgs",
+    "title": "Work and economy: revision",
+    "from": {
+     "date": "2027-04-28",
+     "period": 3
+    },
+    "to": {
+     "date": "2027-05-04",
+     "period": 3
+    },
+    "backOnPlanBy": "2027-07-14"
+   },
+   {
+    "id": "L0391",
+    "subjectId": "bgs",
+    "title": "Work and economy: topic test",
+    "from": {
+     "date": "2027-04-29",
+     "period": 1
+    },
+    "to": {
+     "date": "2027-05-05",
+     "period": 3
+    },
+    "backOnPlanBy": "2027-07-14"
+   },
+   {
+    "id": "L0396",
+    "subjectId": "religion",
+    "title": "Prayer and practice: lesson 14",
+    "from": {
+     "date": "2027-04-29",
+     "period": 6
+    },
+    "to": {
+     "date": "2027-05-02",
+     "period": 6
+    },
+    "backOnPlanBy": "2027-05-30"
+   },
+   {
+    "id": "L0395",
+    "subjectId": "health",
+    "title": "Clean habits: lesson 3",
+    "from": {
+     "date": "2027-04-29",
+     "period": 5
+    },
+    "to": {
+     "date": "2027-05-06",
+     "period": 5
+    },
+    "backOnPlanBy": "2027-06-10"
+   },
+   {
+    "id": "L0390",
+    "subjectId": "club",
+    "title": "Club activities: lesson 11",
+    "from": {
+     "date": "2027-04-28",
+     "period": 6
+    },
+    "to": {
+     "date": "2027-05-05",
+     "period": 6
+    },
+    "backOnPlanBy": "2027-07-14"
+   }
+  ],
+  "reservePeriodsLost": 0,
+  "allLaterChanges": 97
+ },
+ "sms": {
+  "en": "Digital School: classes are closed on Wed 28 and Thu 29 April because of the heat. Classes restart on Sun 2 May. The new routine is in the app.",
+  "bn": "ডিজিটাল স্কুল: গরমের কারণে ২৮ ও ২৯ এপ্রিল (বুধ ও বৃহস্পতি) ক্লাস বন্ধ থাকবে। ২ মে রবিবার থেকে ক্লাস শুরু হবে। নতুন রুটিন অ্যাপে দেখুন।"
+ }
+}

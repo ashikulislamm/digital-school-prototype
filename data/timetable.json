@@ -1,0 +1,3359 @@
+{
+ "note": "Weekly routine for one section of each class. No teacher is booked twice. Periods with \"parallel\" run several groups at the same time, each with its own teacher and link.",
+ "periodTimes": [
+  {
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40"
+  },
+  {
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25"
+  },
+  {
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10"
+  },
+  {
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20"
+  },
+  {
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05"
+  },
+  {
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50"
+  },
+  {
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35"
+  }
+ ],
+ "breakAfterPeriod": 3,
+ "entries": [
+  {
+   "classId": "c1",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c1",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c1",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c1",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c1",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c1",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "arts",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c1",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c1",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c1",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "health",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c1",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c1",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c1",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c1",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c1",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c1",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c1",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c1",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c1",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c1",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c1",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c2",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c2",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c2",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c2",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c2",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c2",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c2",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c2",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "arts",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c2",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c2",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c2",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c2",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c2",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c2",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c2",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c2",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c2",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c2",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "health",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c2",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c2",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c3",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c3",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c3",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c3",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c3",
+   "day": "Sun",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c3",
+   "day": "Sun",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c3",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c3",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "reading",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c3",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c3",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c3",
+   "day": "Mon",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c3",
+   "day": "Mon",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c3",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c3",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c3",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c3",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "arts",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c3",
+   "day": "Tue",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c3",
+   "day": "Tue",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "health",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c3",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c3",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "arts",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c3",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c3",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c3",
+   "day": "Wed",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "health",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c3",
+   "day": "Wed",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c3",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c3",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t04"
+  },
+  {
+   "classId": "c3",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c3",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c3",
+   "day": "Thu",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c3",
+   "day": "Thu",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c4",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c4",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c4",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "health",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c4",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c4",
+   "day": "Sun",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c4",
+   "day": "Sun",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c4",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "health",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c4",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c4",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c4",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c4",
+   "day": "Mon",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c4",
+   "day": "Mon",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c4",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "reading",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c4",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c4",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c4",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c4",
+   "day": "Tue",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c4",
+   "day": "Tue",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c4",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c4",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c4",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "arts",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c4",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c4",
+   "day": "Wed",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c4",
+   "day": "Wed",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c4",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "arts",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c4",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c4",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t07"
+  },
+  {
+   "classId": "c4",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c4",
+   "day": "Thu",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c4",
+   "day": "Thu",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c5",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "arts",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c5",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c5",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c5",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c5",
+   "day": "Sun",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c5",
+   "day": "Sun",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c5",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c5",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c5",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c5",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c5",
+   "day": "Mon",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "arts",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c5",
+   "day": "Mon",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "reading",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c5",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c5",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c5",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c5",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c5",
+   "day": "Tue",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c5",
+   "day": "Tue",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c5",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c5",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c5",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c5",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "science",
+   "teacherId": "t10"
+  },
+  {
+   "classId": "c5",
+   "day": "Wed",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c5",
+   "day": "Wed",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "club",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c5",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c5",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c5",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c5",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c5",
+   "day": "Thu",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "health",
+   "teacherId": "t17"
+  },
+  {
+   "classId": "c5",
+   "day": "Thu",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t13"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t15"
+    }
+   ]
+  },
+  {
+   "classId": "c6",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c6",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c6",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c6",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c6",
+   "day": "Sun",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c6",
+   "day": "Sun",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c6",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c6",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c6",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c6",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c6",
+   "day": "Mon",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c6",
+   "day": "Mon",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c6",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c6",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c6",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c6",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "ict",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c6",
+   "day": "Tue",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c6",
+   "day": "Tue",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "optional",
+   "teacherId": "t27"
+  },
+  {
+   "classId": "c6",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c6",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c6",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c6",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c6",
+   "day": "Wed",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c6",
+   "day": "Wed",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c6",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c6",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c6",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "ict",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c6",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c6",
+   "day": "Thu",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "maths",
+   "teacherId": "t01"
+  },
+  {
+   "classId": "c6",
+   "day": "Thu",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "bangla",
+   "teacherId": "t05"
+  },
+  {
+   "classId": "c7",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c7",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c7",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c7",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c7",
+   "day": "Sun",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c7",
+   "day": "Sun",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "ict",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c7",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c7",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c7",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c7",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "ict",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c7",
+   "day": "Mon",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c7",
+   "day": "Mon",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c7",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c7",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c7",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c7",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c7",
+   "day": "Tue",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c7",
+   "day": "Tue",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c7",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c7",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c7",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c7",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c7",
+   "day": "Wed",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c7",
+   "day": "Wed",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c7",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "optional",
+   "teacherId": "t27"
+  },
+  {
+   "classId": "c7",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c7",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t08"
+  },
+  {
+   "classId": "c7",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c7",
+   "day": "Thu",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c7",
+   "day": "Thu",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c8",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c8",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c8",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c8",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "ict",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c8",
+   "day": "Sun",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c8",
+   "day": "Sun",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c8",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c8",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c8",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "ict",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c8",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c8",
+   "day": "Mon",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c8",
+   "day": "Mon",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c8",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c8",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c8",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c8",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c8",
+   "day": "Tue",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c8",
+   "day": "Tue",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c8",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c8",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c8",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "optional",
+   "teacherId": "t27"
+  },
+  {
+   "classId": "c8",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c8",
+   "day": "Wed",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c8",
+   "day": "Wed",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c8",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "science",
+   "teacherId": "t11"
+  },
+  {
+   "classId": "c8",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c8",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "bgs",
+   "teacherId": "t12"
+  },
+  {
+   "classId": "c8",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c8",
+   "day": "Thu",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c8",
+   "day": "Thu",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c9",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "group1",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Physics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities",
+     "subject": "History",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Business",
+     "subject": "Business Entrepreneurship",
+     "teacherId": "t25"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "group2",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Chemistry",
+     "teacherId": "t20"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Geography",
+     "teacherId": "t23"
+    },
+    {
+     "group": "Business",
+     "subject": "Accounting",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Sun",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c9",
+   "day": "Sun",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c9",
+   "day": "Sun",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c9",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "group4",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Bangladesh and Global Studies",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Science",
+     "teacherId": "t11"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c9",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c9",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "optional",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Higher Mathematics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Agriculture",
+     "teacherId": "t27"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Mon",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "group2",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Chemistry",
+     "teacherId": "t20"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Geography",
+     "teacherId": "t23"
+    },
+    {
+     "group": "Business",
+     "subject": "Accounting",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Mon",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c9",
+   "day": "Mon",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "group1",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Physics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities",
+     "subject": "History",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Business",
+     "subject": "Business Entrepreneurship",
+     "teacherId": "t25"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c9",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "career",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c9",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "group1",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Physics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities",
+     "subject": "History",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Business",
+     "subject": "Business Entrepreneurship",
+     "teacherId": "t25"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c9",
+   "day": "Tue",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "ict",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c9",
+   "day": "Tue",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Tue",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "group3",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Biology",
+     "teacherId": "t21"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Economics or Civics",
+     "teacherId": "t24"
+    },
+    {
+     "group": "Business",
+     "subject": "Finance and Banking",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "group2",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Chemistry",
+     "teacherId": "t20"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Geography",
+     "teacherId": "t23"
+    },
+    {
+     "group": "Business",
+     "subject": "Accounting",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c9",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "group3",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Biology",
+     "teacherId": "t21"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Economics or Civics",
+     "teacherId": "t24"
+    },
+    {
+     "group": "Business",
+     "subject": "Finance and Banking",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "optional",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Higher Mathematics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Agriculture",
+     "teacherId": "t27"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Wed",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c9",
+   "day": "Wed",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c9",
+   "day": "Wed",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "group4",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Bangladesh and Global Studies",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Science",
+     "teacherId": "t11"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c9",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c9",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "maths",
+   "teacherId": "t02"
+  },
+  {
+   "classId": "c9",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "group4",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Bangladesh and Global Studies",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Science",
+     "teacherId": "t11"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Thu",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "optional",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Higher Mathematics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Agriculture",
+     "teacherId": "t27"
+    }
+   ]
+  },
+  {
+   "classId": "c9",
+   "day": "Thu",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c9",
+   "day": "Thu",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "group3",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Biology",
+     "teacherId": "t21"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Economics or Civics",
+     "teacherId": "t24"
+    },
+    {
+     "group": "Business",
+     "subject": "Finance and Banking",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Sun",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "career",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c10",
+   "day": "Sun",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "group2",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Chemistry",
+     "teacherId": "t20"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Geography",
+     "teacherId": "t23"
+    },
+    {
+     "group": "Business",
+     "subject": "Accounting",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Sun",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c10",
+   "day": "Sun",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Sun",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "optional",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Higher Mathematics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Agriculture",
+     "teacherId": "t27"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Sun",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c10",
+   "day": "Sun",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c10",
+   "day": "Mon",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c10",
+   "day": "Mon",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "religion",
+   "parallel": [
+    {
+     "group": "Islam",
+     "subject": "Islam and Moral Education",
+     "teacherId": "t14"
+    },
+    {
+     "group": "Hindu religion",
+     "subject": "Hindu Religion and Moral Education",
+     "teacherId": "t16"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Mon",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "group4",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Bangladesh and Global Studies",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Science",
+     "teacherId": "t11"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Mon",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "group2",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Chemistry",
+     "teacherId": "t20"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Geography",
+     "teacherId": "t23"
+    },
+    {
+     "group": "Business",
+     "subject": "Accounting",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Mon",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "group1",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Physics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities",
+     "subject": "History",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Business",
+     "subject": "Business Entrepreneurship",
+     "teacherId": "t25"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Mon",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c10",
+   "day": "Mon",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c10",
+   "day": "Tue",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c10",
+   "day": "Tue",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c10",
+   "day": "Tue",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c10",
+   "day": "Tue",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "group2",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Chemistry",
+     "teacherId": "t20"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Geography",
+     "teacherId": "t23"
+    },
+    {
+     "group": "Business",
+     "subject": "Accounting",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Tue",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "group1",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Physics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities",
+     "subject": "History",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Business",
+     "subject": "Business Entrepreneurship",
+     "teacherId": "t25"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Tue",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "group3",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Biology",
+     "teacherId": "t21"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Economics or Civics",
+     "teacherId": "t24"
+    },
+    {
+     "group": "Business",
+     "subject": "Finance and Banking",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Tue",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "optional",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Higher Mathematics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Agriculture",
+     "teacherId": "t27"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Wed",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c10",
+   "day": "Wed",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "group4",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Bangladesh and Global Studies",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Science",
+     "teacherId": "t11"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Wed",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c10",
+   "day": "Wed",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c10",
+   "day": "Wed",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "group3",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Biology",
+     "teacherId": "t21"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Economics or Civics",
+     "teacherId": "t24"
+    },
+    {
+     "group": "Business",
+     "subject": "Finance and Banking",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Wed",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c10",
+   "day": "Wed",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "optional",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Higher Mathematics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Agriculture",
+     "teacherId": "t27"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Thu",
+   "period": 1,
+   "start": "09:00",
+   "end": "09:40",
+   "subjectId": "english",
+   "teacherId": "t09"
+  },
+  {
+   "classId": "c10",
+   "day": "Thu",
+   "period": 2,
+   "start": "09:45",
+   "end": "10:25",
+   "subjectId": "maths",
+   "teacherId": "t03"
+  },
+  {
+   "classId": "c10",
+   "day": "Thu",
+   "period": 3,
+   "start": "10:30",
+   "end": "11:10",
+   "subjectId": "group1",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Physics",
+     "teacherId": "t19"
+    },
+    {
+     "group": "Humanities",
+     "subject": "History",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Business",
+     "subject": "Business Entrepreneurship",
+     "teacherId": "t25"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Thu",
+   "period": 4,
+   "start": "11:40",
+   "end": "12:20",
+   "subjectId": "bangla",
+   "teacherId": "t06"
+  },
+  {
+   "classId": "c10",
+   "day": "Thu",
+   "period": 5,
+   "start": "12:25",
+   "end": "13:05",
+   "subjectId": "ict",
+   "teacherId": "t18"
+  },
+  {
+   "classId": "c10",
+   "day": "Thu",
+   "period": 6,
+   "start": "13:10",
+   "end": "13:50",
+   "subjectId": "group3",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Biology",
+     "teacherId": "t21"
+    },
+    {
+     "group": "Humanities",
+     "subject": "Economics or Civics",
+     "teacherId": "t24"
+    },
+    {
+     "group": "Business",
+     "subject": "Finance and Banking",
+     "teacherId": "t26"
+    }
+   ]
+  },
+  {
+   "classId": "c10",
+   "day": "Thu",
+   "period": 7,
+   "start": "13:55",
+   "end": "14:35",
+   "subjectId": "group4",
+   "parallel": [
+    {
+     "group": "Science",
+     "subject": "Bangladesh and Global Studies",
+     "teacherId": "t22"
+    },
+    {
+     "group": "Humanities and Business",
+     "subject": "Science",
+     "teacherId": "t11"
+    }
+   ]
+  }
+ ]
+}

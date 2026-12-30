@@ -1,0 +1,70 @@
+{
+ "watchList": [
+  {
+   "id": "src1",
+   "name": "Holiday and closure notices",
+   "publisher": "Education ministries",
+   "frequency": "Every day",
+   "lastChecked": "2026-12-27 02:00",
+   "state": "new",
+   "newFiles": 1
+  },
+  {
+   "id": "src2",
+   "name": "Textbooks, Classes 1 to 10",
+   "publisher": "NCTB",
+   "frequency": "Every day in December and January, then weekly",
+   "lastChecked": "2026-12-27 02:00",
+   "state": "new",
+   "newFiles": 4
+  },
+  {
+   "id": "src3",
+   "name": "Annual lesson plan and weekly routine, Classes 1 to 5",
+   "publisher": "DPE and NAPE",
+   "frequency": "Every day in December and January, then weekly",
+   "lastChecked": "2026-12-27 02:00",
+   "state": "new",
+   "newFiles": 2
+  },
+  {
+   "id": "src4",
+   "name": "Marking rules and exam notices",
+   "publisher": "NCTB and DSHE",
+   "frequency": "Weekly",
+   "lastChecked": "2026-12-24 02:00",
+   "state": "same",
+   "newFiles": 0
+  }
+ ],
+ "extraction": {
+  "document": "Class 5 Mathematics lesson plan (demo file)",
+  "lessonsFound": 157,
+  "flagged": [
+   {
+    "id": "x1",
+    "page": 14,
+    "read": "Fractions, lesson 4: Equivalent fractons",
+    "suggested": "Fractions, lesson 4: Equivalent fractions",
+    "reason": "Spelling looks wrong",
+    "confidence": 71
+   },
+   {
+    "id": "x2",
+    "page": 22,
+    "read": "Decimals: 1 period",
+    "suggested": "Decimals, lesson 1: 1 period",
+    "reason": "Lesson number is missing",
+    "confidence": 64
+   },
+   {
+    "id": "x3",
+    "page": 31,
+    "read": "Area: ? periods",
+    "suggested": "Area: 13 periods",
+    "reason": "The number is not readable on the scan",
+    "confidence": 38
+   }
+  ]
+ }
+}

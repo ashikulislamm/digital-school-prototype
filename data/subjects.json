@@ -1,0 +1,104 @@
+[
+ {
+  "id": "bangla",
+  "en": "Bangla",
+  "bn": "বাংলা",
+  "family": "lang"
+ },
+ {
+  "id": "english",
+  "en": "English",
+  "bn": "ইংরেজি",
+  "family": "lang"
+ },
+ {
+  "id": "maths",
+  "en": "Mathematics",
+  "bn": "গণিত",
+  "family": "maths"
+ },
+ {
+  "id": "science",
+  "en": "Science",
+  "bn": "বিজ্ঞান",
+  "family": "science"
+ },
+ {
+  "id": "bgs",
+  "en": "Bangladesh and Global Studies",
+  "bn": "বাংলাদেশ ও বিশ্বপরিচয়",
+  "family": "society"
+ },
+ {
+  "id": "religion",
+  "en": "Religion",
+  "bn": "ধর্ম শিক্ষা",
+  "family": "society"
+ },
+ {
+  "id": "arts",
+  "en": "Arts",
+  "bn": "শিল্পকলা",
+  "family": "activity"
+ },
+ {
+  "id": "health",
+  "en": "Health",
+  "bn": "শারীরিক ও মানসিক স্বাস্থ্য",
+  "family": "activity"
+ },
+ {
+  "id": "reading",
+  "en": "Reading and writing practice",
+  "bn": "পঠন ও লিখন অনুশীলন",
+  "family": "lang"
+ },
+ {
+  "id": "club",
+  "en": "Club time",
+  "bn": "ক্লাব কার্যক্রম",
+  "family": "activity"
+ },
+ {
+  "id": "ict",
+  "en": "ICT",
+  "bn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+  "family": "science"
+ },
+ {
+  "id": "optional",
+  "en": "Optional subject",
+  "bn": "ঐচ্ছিক বিষয়",
+  "family": "activity"
+ },
+ {
+  "id": "career",
+  "en": "Career and physical education",
+  "bn": "ক্যারিয়ার ও শারীরিক শিক্ষা",
+  "family": "activity"
+ },
+ {
+  "id": "group1",
+  "en": "Group subject 1",
+  "bn": "বিভাগীয় বিষয় ১",
+  "family": "group"
+ },
+ {
+  "id": "group2",
+  "en": "Group subject 2",
+  "bn": "বিভাগীয় বিষয় ২",
+  "family": "group"
+ },
+ {
+  "id": "group3",
+  "en": "Group subject 3",
+  "bn": "বিভাগীয় বিষয় ৩",
+  "family": "group"
+ },
+ {
+  "id": "group4",
+  "en": "Group subject 4",
+  "bn": "বিভাগীয় বিষয় ৪",
+  "family": "group"
+ }
+]

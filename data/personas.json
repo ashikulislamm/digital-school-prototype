@@ -1,0 +1,45 @@
+[
+ {
+  "id": "student",
+  "role": "Student",
+  "name": "Tuli Akter",
+  "detail": "Class 5, roll 7",
+  "studentId": "s07",
+  "home": "/student",
+  "device": "phone"
+ },
+ {
+  "id": "guardian",
+  "role": "Guardian",
+  "name": "Salma Khatun",
+  "detail": "Tuli's mother",
+  "studentId": "s07",
+  "home": "/guardian",
+  "device": "phone"
+ },
+ {
+  "id": "teacher",
+  "role": "Teacher",
+  "name": "Farhana Kabir",
+  "detail": "Mathematics, Classes 4 to 6",
+  "teacherId": "t01",
+  "home": "/teacher",
+  "device": "laptop"
+ },
+ {
+  "id": "coordinator",
+  "role": "Academic coordinator",
+  "name": "Imtiaz Rahim",
+  "detail": "Approves plans and catch-up choices",
+  "home": "/office",
+  "device": "laptop"
+ },
+ {
+  "id": "examController",
+  "role": "Exam controller",
+  "name": "Shirin Sultana",
+  "detail": "Approves papers and results",
+  "home": "/exams",
+  "device": "laptop"
+ }
+]

@@ -1,0 +1,191 @@
+[
+ {
+  "id": "t01",
+  "name": "Farhana Kabir",
+  "teaches": "Mathematics",
+  "periodsPerWeek": 15,
+  "initials": "FK"
+ },
+ {
+  "id": "t02",
+  "name": "Rezaul Karim Khan",
+  "teaches": "Mathematics",
+  "periodsPerWeek": 15,
+  "initials": "RK"
+ },
+ {
+  "id": "t03",
+  "name": "Mitali Das",
+  "teaches": "Mathematics",
+  "periodsPerWeek": 20,
+  "initials": "MD"
+ },
+ {
+  "id": "t04",
+  "name": "Sabina Akhter",
+  "teaches": "Bangla",
+  "periodsPerWeek": 16,
+  "initials": "SA"
+ },
+ {
+  "id": "t05",
+  "name": "Jamal Uddin",
+  "teaches": "Bangla",
+  "periodsPerWeek": 17,
+  "initials": "JU"
+ },
+ {
+  "id": "t06",
+  "name": "Rehana Parvin",
+  "teaches": "Bangla",
+  "periodsPerWeek": 20,
+  "initials": "RP"
+ },
+ {
+  "id": "t07",
+  "name": "Tanvir Alam",
+  "teaches": "English",
+  "periodsPerWeek": 18,
+  "initials": "TA"
+ },
+ {
+  "id": "t08",
+  "name": "Nusrat Haque",
+  "teaches": "English",
+  "periodsPerWeek": 17,
+  "initials": "NH"
+ },
+ {
+  "id": "t09",
+  "name": "Paul Gomes",
+  "teaches": "English",
+  "periodsPerWeek": 18,
+  "initials": "PG"
+ },
+ {
+  "id": "t10",
+  "name": "Shamima Nasrin",
+  "teaches": "Science",
+  "periodsPerWeek": 16,
+  "initials": "SN"
+ },
+ {
+  "id": "t11",
+  "name": "Biplob Roy",
+  "teaches": "Science",
+  "periodsPerWeek": 21,
+  "initials": "BR"
+ },
+ {
+  "id": "t12",
+  "name": "Lutfor Mia",
+  "teaches": "Bangladesh and Global Studies",
+  "periodsPerWeek": 18,
+  "initials": "LM"
+ },
+ {
+  "id": "t13",
+  "name": "Hafiz Anwar",
+  "teaches": "Islam",
+  "periodsPerWeek": 13,
+  "initials": "HA"
+ },
+ {
+  "id": "t14",
+  "name": "Maulana Yusuf Ali",
+  "teaches": "Islam",
+  "periodsPerWeek": 13,
+  "initials": "MY"
+ },
+ {
+  "id": "t15",
+  "name": "Sudipta Sen",
+  "teaches": "Hindu religion",
+  "periodsPerWeek": 13,
+  "initials": "SS"
+ },
+ {
+  "id": "t16",
+  "name": "Anjali Saha",
+  "teaches": "Hindu religion",
+  "periodsPerWeek": 13,
+  "initials": "AS"
+ },
+ {
+  "id": "t17",
+  "name": "Rumana Islam",
+  "teaches": "Arts and health",
+  "periodsPerWeek": 16,
+  "initials": "RI"
+ },
+ {
+  "id": "t18",
+  "name": "Zahid Hasan",
+  "teaches": "ICT",
+  "periodsPerWeek": 10,
+  "initials": "ZH"
+ },
+ {
+  "id": "t19",
+  "name": "Mahbub Sarkar",
+  "teaches": "Physics and higher mathematics",
+  "periodsPerWeek": 12,
+  "initials": "MS"
+ },
+ {
+  "id": "t20",
+  "name": "Dilruba Yeasmin",
+  "teaches": "Chemistry",
+  "periodsPerWeek": 6,
+  "initials": "DY"
+ },
+ {
+  "id": "t21",
+  "name": "Ariful Bari",
+  "teaches": "Biology and agriculture",
+  "periodsPerWeek": 6,
+  "initials": "AB"
+ },
+ {
+  "id": "t22",
+  "name": "Kamrun Nahar",
+  "teaches": "History",
+  "periodsPerWeek": 12,
+  "initials": "KN"
+ },
+ {
+  "id": "t23",
+  "name": "Selim Reza",
+  "teaches": "Geography",
+  "periodsPerWeek": 6,
+  "initials": "SR"
+ },
+ {
+  "id": "t24",
+  "name": "Afsana Ahmed",
+  "teaches": "Civics",
+  "periodsPerWeek": 6,
+  "initials": "AA"
+ },
+ {
+  "id": "t25",
+  "name": "Golam Mostafa",
+  "teaches": "Business entrepreneurship",
+  "periodsPerWeek": 6,
+  "initials": "GM"
+ },
+ {
+  "id": "t26",
+  "name": "Ishrat Jahan",
+  "teaches": "Accounting and finance",
+  "periodsPerWeek": 12,
+  "initials": "IJ"
+ },
+ {
+  "id": "t27",
+  "name": "Monir Hossain",
+  "teaches": "Agriculture and career education",
+  "periodsPerWeek": 9,
+  "initials": "MH"
+ }
+]

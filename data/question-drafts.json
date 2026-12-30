@@ -1,0 +1,38 @@
+[
+ {
+  "id": "d1",
+  "skill": "Mixed numbers",
+  "text": "Write 4 1/2 as an improper fraction.",
+  "answer": "9/2",
+  "source": "Lesson: Mixed numbers",
+  "difficulty": "Medium",
+  "problem": null
+ },
+ {
+  "id": "d2",
+  "skill": "Comparing fractions",
+  "text": "Which is greater, 2/3 or 3/4?",
+  "answer": "2/3",
+  "source": "Lesson: Comparing fractions",
+  "difficulty": "Medium",
+  "problem": "The answer is wrong. It should be 3/4. The demo expects the teacher to correct this."
+ },
+ {
+  "id": "d3",
+  "skill": "Simplest form",
+  "text": "What is 16/24 in its simplest form?",
+  "answer": "2/3",
+  "source": "Lesson: Simplest form",
+  "difficulty": "Easy",
+  "problem": null
+ },
+ {
+  "id": "d4",
+  "skill": "Adding fractions",
+  "text": "What is 1/5 + 3/10?",
+  "answer": "1/2",
+  "source": "Lesson: Adding unlike fractions",
+  "difficulty": "Medium",
+  "problem": null
+ }
+]

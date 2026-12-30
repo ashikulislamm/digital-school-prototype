@@ -1,0 +1,120 @@
+[
+ {
+  "id": "c1",
+  "name": "Class 1",
+  "nameBn": "শ্রেণি ১",
+  "section": "A",
+  "students": 22,
+  "periodsPerDay": 4,
+  "level": "Primary",
+  "status": "on-time",
+  "groups": []
+ },
+ {
+  "id": "c2",
+  "name": "Class 2",
+  "nameBn": "শ্রেণি ২",
+  "section": "A",
+  "students": 24,
+  "periodsPerDay": 4,
+  "level": "Primary",
+  "status": "on-time",
+  "groups": []
+ },
+ {
+  "id": "c3",
+  "name": "Class 3",
+  "nameBn": "শ্রেণি ৩",
+  "section": "A",
+  "students": 25,
+  "periodsPerDay": 6,
+  "level": "Primary",
+  "status": "on-time",
+  "groups": []
+ },
+ {
+  "id": "c4",
+  "name": "Class 4",
+  "nameBn": "শ্রেণি ৪",
+  "section": "A",
+  "students": 26,
+  "periodsPerDay": 6,
+  "level": "Primary",
+  "status": "on-time",
+  "groups": []
+ },
+ {
+  "id": "c5",
+  "name": "Class 5",
+  "nameBn": "শ্রেণি ৫",
+  "section": "A",
+  "students": 24,
+  "periodsPerDay": 6,
+  "level": "Primary",
+  "status": "on-time",
+  "groups": []
+ },
+ {
+  "id": "c6",
+  "name": "Class 6",
+  "nameBn": "শ্রেণি ৬",
+  "section": "A",
+  "students": 28,
+  "periodsPerDay": 6,
+  "level": "Secondary",
+  "status": "on-time",
+  "groups": []
+ },
+ {
+  "id": "c7",
+  "name": "Class 7",
+  "nameBn": "শ্রেণি ৭",
+  "section": "A",
+  "students": 27,
+  "periodsPerDay": 6,
+  "level": "Secondary",
+  "status": "behind",
+  "groups": []
+ },
+ {
+  "id": "c8",
+  "name": "Class 8",
+  "nameBn": "শ্রেণি ৮",
+  "section": "A",
+  "students": 25,
+  "periodsPerDay": 6,
+  "level": "Secondary",
+  "status": "on-time",
+  "groups": []
+ },
+ {
+  "id": "c9",
+  "name": "Class 9",
+  "nameBn": "শ্রেণি ৯",
+  "section": "A",
+  "students": 30,
+  "periodsPerDay": 7,
+  "level": "Secondary",
+  "status": "at-risk",
+  "groups": [
+   "Science",
+   "Humanities",
+   "Business"
+  ]
+ },
+ {
+  "id": "c10",
+  "name": "Class 10",
+  "nameBn": "শ্রেণি ১০",
+  "section": "A",
+  "students": 26,
+  "periodsPerDay": 7,
+  "level": "Secondary",
+  "status": "on-time",
+  "groups": [
+   "Science",
+   "Humanities",
+   "Business"
+  ]
+ }
+]

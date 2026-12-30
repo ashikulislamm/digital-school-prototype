@@ -1,0 +1,165 @@
+{
+ "note": "Student and guardian screens only. Bangla must be read by a native-speaking teacher before it is shown widely.",
+ "strings": {
+  "nav.today": {
+   "en": "Today",
+   "bn": "আজ"
+  },
+  "nav.calendar": {
+   "en": "Calendar",
+   "bn": "ক্যালেন্ডার"
+  },
+  "nav.lessons": {
+   "en": "Lessons",
+   "bn": "পাঠ"
+  },
+  "nav.results": {
+   "en": "Results",
+   "bn": "ফলাফল"
+  },
+  "nav.messages": {
+   "en": "Messages",
+   "bn": "বার্তা"
+  },
+  "student.nextClass": {
+   "en": "Next class",
+   "bn": "পরের ক্লাস"
+  },
+  "student.now": {
+   "en": "Now",
+   "bn": "এখন"
+  },
+  "student.join": {
+   "en": "Join class",
+   "bn": "ক্লাসে যোগ দাও"
+  },
+  "student.leave": {
+   "en": "Leave class",
+   "bn": "ক্লাস ছাড়ো"
+  },
+  "student.opensAt": {
+   "en": "Opens at {time}",
+   "bn": "{time}-এ খুলবে"
+  },
+  "student.watch": {
+   "en": "Watch recording",
+   "bn": "রেকর্ডিং দেখো"
+  },
+  "student.homework": {
+   "en": "Homework",
+   "bn": "বাড়ির কাজ"
+  },
+  "student.homeworkDone": {
+   "en": "Mark as done",
+   "bn": "শেষ হয়েছে"
+  },
+  "student.notHeld": {
+   "en": "Class not held",
+   "bn": "ক্লাস হয়নি"
+  },
+  "student.missedHelp": {
+   "en": "The new time will show here.",
+   "bn": "নতুন সময় এখানে দেখা যাবে।"
+  },
+  "exam.start": {
+   "en": "Start the test",
+   "bn": "পরীক্ষা শুরু করো"
+  },
+  "exam.next": {
+   "en": "Next question",
+   "bn": "পরের প্রশ্ন"
+  },
+  "exam.back": {
+   "en": "Back",
+   "bn": "আগের প্রশ্ন"
+  },
+  "exam.saved": {
+   "en": "Answer saved",
+   "bn": "উত্তর সেভ হয়েছে"
+  },
+  "exam.offline": {
+   "en": "No internet. Your answers are safe. Keep going.",
+   "bn": "ইন্টারনেট নেই। তোমার উত্তর নিরাপদ আছে। চালিয়ে যাও।"
+  },
+  "exam.online": {
+   "en": "Back online. All answers are saved.",
+   "bn": "ইন্টারনেট ফিরে এসেছে। সব উত্তর সেভ হয়েছে।"
+  },
+  "exam.finish": {
+   "en": "Finish the test",
+   "bn": "পরীক্ষা শেষ করো"
+  },
+  "exam.finished": {
+   "en": "Test finished",
+   "bn": "পরীক্ষা শেষ"
+  },
+  "exam.timeLeft": {
+   "en": "Time left",
+   "bn": "বাকি সময়"
+  },
+  "result.total": {
+   "en": "Your marks",
+   "bn": "তোমার নম্বর"
+  },
+  "result.practise": {
+   "en": "Practise this topic",
+   "bn": "এই বিষয়টি অনুশীলন করো"
+  },
+  "result.comment": {
+   "en": "Teacher's comment",
+   "bn": "শিক্ষকের মন্তব্য"
+  },
+  "guardian.attendance": {
+   "en": "Attendance",
+   "bn": "উপস্থিতি"
+  },
+  "guardian.today": {
+   "en": "Today at school",
+   "bn": "আজকের ক্লাস"
+  },
+  "guardian.report": {
+   "en": "Report card",
+   "bn": "রিপোর্ট কার্ড"
+  },
+  "guardian.consentTitle": {
+   "en": "Your permission",
+   "bn": "আপনার অনুমতি"
+  },
+  "guardian.consentGive": {
+   "en": "Give permission",
+   "bn": "অনুমতি দিন"
+  },
+  "day.school": {
+   "en": "School day",
+   "bn": "স্কুল খোলা"
+  },
+  "day.holiday": {
+   "en": "Holiday",
+   "bn": "ছুটি"
+  },
+  "day.exam": {
+   "en": "Exam",
+   "bn": "পরীক্ষা"
+  },
+  "day.weekend": {
+   "en": "Weekly holiday",
+   "bn": "সাপ্তাহিক ছুটি"
+  },
+  "day.closed": {
+   "en": "School closed",
+   "bn": "স্কুল বন্ধ"
+  },
+  "day.provisional": {
+   "en": "Date may change",
+   "bn": "তারিখ বদলাতে পারে"
+  },
+  "common.demo": {
+   "en": "Demo data",
+   "bn": "নমুনা তথ্য"
+  },
+  "common.language": {
+   "en": "বাংলা",
+   "bn": "English"
+  }
+ }
+}

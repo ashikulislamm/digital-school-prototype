@@ -1,0 +1,78 @@
+{
+ "note": "Six written answers for the marking screen. The other 42 are shown as already checked.",
+ "alreadyChecked": 42,
+ "items": [
+  {
+   "id": "m1",
+   "studentId": "s07",
+   "questionId": "q7a",
+   "answer": "3/4 − 1/4 = 2/4 = 1/2 metre",
+   "suggestedMark": 4,
+   "maxMark": 4,
+   "suggestionReason": "Correct subtraction and simplest form.",
+   "confidence": 96,
+   "expectedFinalMark": 4,
+   "teacherNote": ""
+  },
+  {
+   "id": "m2",
+   "studentId": "s07",
+   "questionId": "q8a",
+   "answer": "I drew two same size boxes. One is cut in 2 and one in 4. The coloured part is the same.",
+   "suggestedMark": 3,
+   "maxMark": 4,
+   "suggestionReason": "Uses equal wholes. The explanation of the equal amount is short.",
+   "confidence": 74,
+   "expectedFinalMark": 3,
+   "teacherNote": ""
+  },
+  {
+   "id": "m3",
+   "studentId": "s02",
+   "questionId": "q7a",
+   "answer": "3/4 − 1/4 = 2/4 metre",
+   "suggestedMark": 3,
+   "maxMark": 4,
+   "suggestionReason": "Correct subtraction. The answer is not in simplest form.",
+   "confidence": 91,
+   "expectedFinalMark": 3,
+   "teacherNote": ""
+  },
+  {
+   "id": "m4",
+   "studentId": "s05",
+   "questionId": "q7c",
+   "answer": "7 parts take away 3 parts is 4 parts out of 8. That is half, so half a kilometre",
+   "suggestedMark": 1,
+   "maxMark": 4,
+   "suggestionReason": "The working does not match the expected method.",
+   "confidence": 52,
+   "expectedFinalMark": 4,
+   "teacherNote": "The method is different but correct. The demo expects the teacher to raise this to 4."
+  },
+  {
+   "id": "m5",
+   "studentId": "s11",
+   "questionId": "q8a",
+   "answer": "Because both are fractions.",
+   "suggestedMark": 0,
+   "maxMark": 4,
+   "suggestionReason": "Does not compare the amounts.",
+   "confidence": 88,
+   "expectedFinalMark": 0,
+   "teacherNote": ""
+  },
+  {
+   "id": "m6",
+   "studentId": "s16",
+   "questionId": "q8a",
+   "answer": "If you cut each part again you get more pieces but the same amount of cake.",
+   "suggestedMark": 4,
+   "maxMark": 4,
+   "suggestionReason": "Clear explanation that the amount does not change.",
+   "confidence": 85,
+   "expectedFinalMark": 4,
+   "teacherNote": ""
+  }
+ ]
+}
