@@ -1,0 +1,26 @@
+{
+ "note": "Closures of the year before, for the list on the Closures screen. Fictional.",
+ "items": [
+  {
+   "id": "pc1",
+   "title": "Heavy rain and flooding",
+   "source": "District education office",
+   "dates": [
+    "2026-09-16",
+    "2026-09-17"
+   ],
+   "periodsLost": 116,
+   "newPlanOn": "2026-09-15"
+  },
+  {
+   "id": "pc2",
+   "title": "Cold wave",
+   "source": "Education ministry notice",
+   "dates": [
+    "2026-01-13"
+   ],
+   "periodsLost": 58,
+   "newPlanOn": "2026-01-12"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "note": "Reports that only the safeguarding focal person reads. Fictional, and kept mild on purpose. \"kinds\" are the choices in the report form.",
+ "kinds": [
+  {
+   "id": "words",
+   "en": "Unkind words or bullying",
+   "bn": "কটু কথা বা হয়রানি"
+  },
+  {
+   "id": "stranger",
+   "en": "Someone unknown in a class or message",
+   "bn": "ক্লাসে বা বার্তায় অপরিচিত কেউ"
+  },
+  {
+   "id": "adult",
+   "en": "An adult's behaviour",
+   "bn": "কোনো বড় মানুষের আচরণ"
+  },
+  {
+   "id": "other",
+   "en": "Something else",
+   "bn": "অন্য কিছু"
+  }
+ ],
+ "items": [
+  {
+   "id": "r1",
+   "at": "2027-03-24T12:35",
+   "by": "teacher",
+   "place": "Class 6 Mathematics",
+   "kind": "words",
+   "text": "Two students wrote unkind words about a third student in their exercise books.",
+   "status": "closed",
+   "notes": [
+    {
+     "at": "2027-03-24T14:00",
+     "text": "Spoke with the class teacher and the three guardians."
+    },
+    {
+     "at": "2027-03-31T10:00",
+     "text": "The students have made up. Closed."
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "at": "2027-04-11T10:20",
+   "by": "guardian",
+   "place": "Class 5 English",
+   "kind": "stranger",
+   "text": "A name that we do not know was in the class for a minute.",
+   "status": "open",
+   "notes": [
+    {
+     "at": "2027-04-11T11:05",
+     "text": "Asked the administrator which account it was."
+    }
+   ]
+  }
+ ]
+}

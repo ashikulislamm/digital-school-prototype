@@ -3,102 +3,119 @@
   "id": "bangla",
   "en": "Bangla",
   "bn": "বাংলা",
-  "family": "lang"
+  "family": "lang",
+  "mark": "বা"
  },
  {
   "id": "english",
   "en": "English",
   "bn": "ইংরেজি",
-  "family": "lang"
+  "family": "lang",
+  "mark": "ইং"
  },
  {
   "id": "maths",
   "en": "Mathematics",
   "bn": "গণিত",
-  "family": "maths"
+  "family": "maths",
+  "mark": "গ"
  },
  {
   "id": "science",
   "en": "Science",
   "bn": "বিজ্ঞান",
-  "family": "science"
+  "family": "science",
+  "mark": "বি"
  },
  {
   "id": "bgs",
   "en": "Bangladesh and Global Studies",
   "bn": "বাংলাদেশ ও বিশ্বপরিচয়",
-  "family": "society"
+  "family": "society",
+  "mark": "ব"
  },
  {
   "id": "religion",
   "en": "Religion",
   "bn": "ধর্ম শিক্ষা",
-  "family": "society"
+  "family": "society",
+  "mark": "ধ"
  },
  {
   "id": "arts",
   "en": "Arts",
   "bn": "শিল্পকলা",
-  "family": "activity"
+  "family": "activity",
+  "mark": "শি"
  },
  {
   "id": "health",
   "en": "Health",
   "bn": "শারীরিক ও মানসিক স্বাস্থ্য",
-  "family": "activity"
+  "family": "activity",
+  "mark": "স্বা"
  },
  {
   "id": "reading",
   "en": "Reading and writing practice",
   "bn": "পঠন ও লিখন অনুশীলন",
-  "family": "lang"
+  "family": "lang",
+  "mark": "প"
  },
  {
   "id": "club",
   "en": "Club time",
   "bn": "ক্লাব কার্যক্রম",
-  "family": "activity"
+  "family": "activity",
+  "mark": "ক্ল"
  },
  {
   "id": "ict",
   "en": "ICT",
   "bn": "তথ্য ও যোগাযোগ প্রযুক্তি",
-  "family": "science"
+  "family": "science",
+  "mark": "আ"
  },
  {
   "id": "optional",
   "en": "Optional subject",
   "bn": "ঐচ্ছিক বিষয়",
-  "family": "activity"
+  "family": "activity",
+  "mark": "ঐ"
  },
  {
   "id": "career",
   "en": "Career and physical education",
   "bn": "ক্যারিয়ার ও শারীরিক শিক্ষা",
-  "family": "activity"
+  "family": "activity",
+  "mark": "ক্যা"
  },
  {
   "id": "group1",
   "en": "Group subject 1",
   "bn": "বিভাগীয় বিষয় ১",
-  "family": "group"
+  "family": "group",
+  "mark": "১"
  },
  {
   "id": "group2",
   "en": "Group subject 2",
   "bn": "বিভাগীয় বিষয় ২",
-  "family": "group"
+  "family": "group",
+  "mark": "২"
  },
  {
   "id": "group3",
   "en": "Group subject 3",
   "bn": "বিভাগীয় বিষয় ৩",
-  "family": "group"
+  "family": "group",
+  "mark": "৩"
  },
  {
   "id": "group4",
   "en": "Group subject 4",
   "bn": "বিভাগীয় বিষয় ৪",
-  "family": "group"
+  "family": "group",
+  "mark": "৪"
  }
 ]

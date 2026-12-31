@@ -15,7 +15,9 @@
   "answer": "2/3",
   "source": "Lesson: Comparing fractions",
   "difficulty": "Medium",
-  "problem": "The answer is wrong. It should be 3/4. The demo expects the teacher to correct this."
+  "problem": "The answer is wrong. It should be 3/4. The demo expects the teacher to correct this.",
+  "corrected": "3/4",
+  "warning": "2/3 is smaller than 3/4. Do you want to change the answer?"
  },
  {
   "id": "d3",

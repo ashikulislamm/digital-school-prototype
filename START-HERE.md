@@ -6,7 +6,7 @@ This folder has everything Claude Code needs to build a clickable prototype of t
 
 1. Unzip the folder and open it in a terminal.
 2. Start Claude Code in this folder. It reads `CLAUDE.md` by itself.
-3. Paste the first prompt below.
+3. Paste the first prompt below. If work has already started, `memory.md` says where it stands.
 4. Review the result of each phase, then paste the next prompt.
 
 ## First prompt
@@ -27,7 +27,7 @@ Wait for my reply. Then build Phase 0 only.
 ```
 Phase [number] is approved. Build Phase [next number] from docs/07-build-plan.md.
 Follow docs/03-design-system.md and docs/04-screens.md closely.
-Run every check for this phase, look at screenshots at 390 px and 1280 px, fix what is wrong, and then report.
+Run every check for this phase, look at screenshots at 390, 820, 1280 and 1920 px, fix what is wrong, update memory.md, and then report.
 Do not start the following phase.
 ```
 
@@ -56,12 +56,14 @@ To use JAAGO's official brand colours, change only `design/tokens.css` before Ph
 
 | Item | Purpose |
 |---|---|
+| `README.md` | How to run, use, present and reset the prototype |
 | `CLAUDE.md` | Rules for Claude Code |
+| `memory.md` | Where the project stands: status, decisions, known issues and a log of changes |
 | `docs/` | Brief, architecture, design system, screens, journeys, data guide and build plan |
 | `docs/reference/` | The system document and workflow of the real product |
 | `design/tokens.css` | Colours, fonts and sizes |
-| `data/` | 21 files of matching demo data |
+| `data/` | 30 files of matching demo data |
 
 ## Not included on purpose
 
-Real accounts, a database, real AI, video, SMS and school logic. They belong to the real system, after the prototype is approved.
+Real accounts and passwords, a database, real AI, video, SMS and school logic. They belong to the real system, after the prototype is approved.

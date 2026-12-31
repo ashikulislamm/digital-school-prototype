@@ -9,9 +9,13 @@ A person watching the demo should understand, without reading a document, that:
 3. Each student gets a different but equal test, and a teacher has the final say on written answers.
 4. Students, teachers and guardians always see the same, current calendar.
 
+It must feel like the real product. People sign in, look around on any day and use the normal actions. Only the data and the server are missing.
+
 ## Who will see it
 
 JAAGO management, teachers, the Digital School team and possible partners. Most will watch it on a projector or laptop. Some will try the student side on a phone.
+
+Every screen must work well on every device: phone, tablet, laptop, large desktop and projector. "Main device" below says where a person will most often use it, not the only place it works.
 
 ## People in the demo
 
@@ -24,21 +28,25 @@ Details are in `data/personas.json`. All are fictional.
 | Farhana Kabir | Mathematics teacher | Laptop | What do I teach next, and what needs me? |
 | Imtiaz Rahim | Academic coordinator | Laptop | Is every class on plan, and what must I approve? |
 | Shirin Sultana | Exam controller | Laptop | Are the paper and results fair and ready? |
+| Rashed Mahmud | System administrator | Laptop | Who joins the school, and who can sign in? |
+| Laila Arzu | Safeguarding focal person | Laptop | Is every child safe, and is every report followed up? |
 
 ## In scope
 
 - Eight connected scenes, from planning the year to a sudden closure
-- 30 screens for five people, plus the start page
-- One shared demo state, a demo clock and a presenter's panel
+- 35 screens for seven people, plus the sign-in page
+- Normal actions on any day: an absence, a class, a lesson that was not finished, a test that a student missed, a report of a concern
+- Admission during the year and a list of accounts
+- One shared state, a clock that follows the story and a presenter's panel that opens with the H key
 - English everywhere; Bangla for student and guardian screens
-- Classes 1 to 10 in calendars, routines and progress. Class 5 has full lesson detail.
+- Classes 1 to 10 with a date for every lesson of the year. The student and guardian screens, marks and test papers are only for Class 5. The topics of the other nine classes are made up and are not the official syllabus.
 
 ## Out of scope
 
-- Real accounts, passwords, permissions and security
+- Real accounts, passwords, permissions and security. The sign-in page has ready-made accounts and takes no typing.
 - Database, server, integrations, real AI, video calls, SMS or email
-- Real scheduling, real date calculations or real marking of written answers
-- Admission, fees, payroll, sections, promotion and system administration
+- A general scheduler or real marking of written answers. New dates follow a few simple rules.
+- Fees, payroll, sections, promotion and system settings
 - Official NCTB text. Lesson and question text in `data/` was written for this demo.
 
 ## Words to use
@@ -60,6 +68,6 @@ Use the same word everywhere in the interface.
 
 ## Things to be honest about on screen
 
-- Every screen shows "Demo data".
+- Every screen and every printed page shows "Prototype". The sign-in page says that all people and data are made up.
 - Anything drafted or suggested by AI is labelled "Suggested by AI" and shows who must check it.
-- The demo calendar comes from news reports of the 2027 secondary list. It is not an official calendar, and the primary list is not loaded yet. The calendar screen says "Demo calendar".
+- The demo calendar comes from news reports of the 2027 secondary list. It is not an official calendar, and the primary list is not loaded yet. The coordinator's calendar says "This is not the official calendar for 2027."

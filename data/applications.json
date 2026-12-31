@@ -1,0 +1,65 @@
+{
+ "note": "Admission during the year. Children and guardians are fictional. \"documents\" lists what the guardian has sent.",
+ "needed": [
+  "Birth certificate",
+  "Last report card"
+ ],
+ "items": [
+  {
+   "id": "a1",
+   "child": "Nishat Tasnim",
+   "classId": "c5",
+   "guardian": "Rokeya Begum",
+   "joinsFrom": "Home",
+   "appliedOn": "2027-04-06",
+   "documents": [
+    "Birth certificate",
+    "Last report card"
+   ],
+   "placement": "Placement test: 15 out of 20"
+  },
+  {
+   "id": "a2",
+   "child": "Rayhan Kabir",
+   "classId": "c3",
+   "guardian": "Shahidul Kabir",
+   "joinsFrom": "Learning centre",
+   "appliedOn": "2027-04-08",
+   "documents": [
+    "Birth certificate"
+   ],
+   "placement": "Placement test: 12 out of 20"
+  },
+  {
+   "id": "a3",
+   "child": "Purnima Tripura",
+   "classId": "c1",
+   "guardian": "Sumitra Tripura",
+   "joinsFrom": "Learning centre",
+   "appliedOn": "2027-04-11",
+   "documents": [
+    "Birth certificate",
+    "Last report card"
+   ],
+   "placement": "No placement test is needed for Class 1"
+  }
+ ],
+ "decided": [
+  {
+   "id": "a4",
+   "child": "Tasin Mahmud",
+   "classId": "c8",
+   "guardian": "Nargis Mahmud",
+   "joinsFrom": "Home",
+   "appliedOn": "2027-03-15",
+   "documents": [
+    "Birth certificate",
+    "Last report card"
+   ],
+   "placement": "Placement test: 14 out of 20",
+   "status": "accepted",
+   "on": "2027-03-18"
+  }
+ ],
+ "placesInClass": 32
+}

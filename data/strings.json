@@ -153,13 +153,1385 @@
    "en": "Date may change",
    "bn": "তারিখ বদলাতে পারে"
   },
-  "common.demo": {
-   "en": "Demo data",
-   "bn": "নমুনা তথ্য"
-  },
   "common.language": {
    "en": "বাংলা",
    "bn": "English"
+  },
+  "title.studentClass": {
+   "en": "Live class",
+   "bn": "লাইভ ক্লাস"
+  },
+  "title.studentCalendar": {
+   "en": "My year",
+   "bn": "আমার বছর"
+  },
+  "title.studentLesson": {
+   "en": "Lesson",
+   "bn": "পাঠ"
+  },
+  "title.studentExam": {
+   "en": "Topic test",
+   "bn": "অধ্যায় পরীক্ষা"
+  },
+  "title.guardianConsent": {
+   "en": "Your permission",
+   "bn": "আপনার অনুমতি"
+  },
+  "common.class5": {
+   "en": "Class 5",
+   "bn": "শ্রেণি ৫"
+  },
+  "common.menu": {
+   "en": "Main menu",
+   "bn": "প্রধান মেনু"
+  },
+  "day.closing": {
+   "en": "Results and closing",
+   "bn": "ফলাফল ও বর্ষ সমাপনী"
+  },
+  "day.test": {
+   "en": "Topic test",
+   "bn": "অধ্যায় পরীক্ষা"
+  },
+  "day.today": {
+   "en": "Today, {date}",
+   "bn": "আজ, {date}"
+  },
+  "day.break": {
+   "en": "Break",
+   "bn": "বিরতি"
+  },
+  "ribbon.name": {
+   "en": "School year 2027",
+   "bn": "শিক্ষাবর্ষ ২০২৭"
+  },
+  "ribbon.hint": {
+   "en": "Tap a day or use the arrow keys to see what it is.",
+   "bn": "কোনো দিনে চাপ দিলে বা তীর চিহ্নের বোতাম ব্যবহার করলে দিনটির তথ্য দেখা যাবে।"
+  },
+  "status.later": {
+   "en": "Later",
+   "bn": "পরে"
+  },
+  "status.onTime": {
+   "en": "On time",
+   "bn": "সময়মতো"
+  },
+  "status.atRisk": {
+   "en": "At risk",
+   "bn": "ঝুঁকিতে"
+  },
+  "status.behind": {
+   "en": "Behind",
+   "bn": "পিছিয়ে"
+  },
+  "status.done": {
+   "en": "Done",
+   "bn": "শেষ"
+  },
+  "status.notHeld": {
+   "en": "Not held",
+   "bn": "হয়নি"
+  },
+  "status.moved": {
+   "en": "Moved",
+   "bn": "সময় বদলেছে"
+  },
+  "status.waiting": {
+   "en": "Waiting for approval",
+   "bn": "অনুমোদনের অপেক্ষায়"
+  },
+  "status.approved": {
+   "en": "Approved",
+   "bn": "অনুমোদিত"
+  },
+  "status.reserve": {
+   "en": "Reserve period",
+   "bn": "সংরক্ষিত পিরিয়ড"
+  },
+  "day.movedFrom": {
+   "en": "Moved here from {date}",
+   "bn": "{date} থেকে এখানে আনা হয়েছে"
+  },
+  "label.Weekly holiday": {
+   "en": "Weekly holiday",
+   "bn": "সাপ্তাহিক ছুটি"
+  },
+  "label.Shab-e-Meraj": {
+   "en": "Shab-e-Meraj",
+   "bn": "শবে মেরাজ"
+  },
+  "label.Shab-e-Barat": {
+   "en": "Shab-e-Barat",
+   "bn": "শবে বরাত"
+  },
+  "label.Saraswati Puja": {
+   "en": "Saraswati Puja",
+   "bn": "সরস্বতী পূজা"
+  },
+  "label.International Mother Language Day": {
+   "en": "International Mother Language Day",
+   "bn": "আন্তর্জাতিক মাতৃভাষা দিবস"
+  },
+  "label.Ramadan and Eid-ul-Fitr": {
+   "en": "Ramadan and Eid-ul-Fitr",
+   "bn": "রমজান ও ঈদুল ফিতর"
+  },
+  "label.Dol Jatra": {
+   "en": "Dol Jatra",
+   "bn": "দোলযাত্রা"
+  },
+  "label.Easter Sunday": {
+   "en": "Easter Sunday",
+   "bn": "ইস্টার সানডে"
+  },
+  "label.Bengali New Year": {
+   "en": "Bengali New Year",
+   "bn": "বাংলা নববর্ষ"
+  },
+  "label.Eid-ul-Azha and summer vacation": {
+   "en": "Eid-ul-Azha and summer vacation",
+   "bn": "ঈদুল আজহা ও গ্রীষ্মের ছুটি"
+  },
+  "label.Ashura": {
+   "en": "Ashura",
+   "bn": "আশুরা"
+  },
+  "label.Half-yearly exam": {
+   "en": "Half-yearly exam",
+   "bn": "অর্ধবার্ষিক পরীক্ষা"
+  },
+  "label.Ashari Purnima": {
+   "en": "Ashari Purnima",
+   "bn": "আষাঢ়ী পূর্ণিমা"
+  },
+  "label.July Uprising Day": {
+   "en": "July Uprising Day",
+   "bn": "জুলাই গণঅভ্যুত্থান দিবস"
+  },
+  "label.Eid-e-Miladunnabi": {
+   "en": "Eid-e-Miladunnabi",
+   "bn": "ঈদে মিলাদুন্নবী"
+  },
+  "label.Janmashtami": {
+   "en": "Janmashtami",
+   "bn": "জন্মাষ্টমী"
+  },
+  "label.Fatehah-e-Yazdaham": {
+   "en": "Fatehah-e-Yazdaham",
+   "bn": "ফাতেহা-ই-ইয়াজদাহম"
+  },
+  "label.Durga Puja": {
+   "en": "Durga Puja",
+   "bn": "দুর্গাপূজা"
+  },
+  "label.Lakshmi Puja": {
+   "en": "Lakshmi Puja",
+   "bn": "লক্ষ্মীপূজা"
+  },
+  "label.Shyama Puja": {
+   "en": "Shyama Puja",
+   "bn": "শ্যামাপূজা"
+  },
+  "label.National Revolution and Solidarity Day": {
+   "en": "National Revolution and Solidarity Day",
+   "bn": "জাতীয় বিপ্লব ও সংহতি দিবস"
+  },
+  "label.Class 10 selection exam": {
+   "en": "Class 10 selection exam",
+   "bn": "শ্রেণি ১০-এর নির্বাচনি পরীক্ষা"
+  },
+  "label.Annual exam": {
+   "en": "Annual exam",
+   "bn": "বার্ষিক পরীক্ষা"
+  },
+  "label.Results and closing": {
+   "en": "Results and closing",
+   "bn": "ফলাফল ও বর্ষ সমাপনী"
+  },
+  "label.Winter vacation": {
+   "en": "Winter vacation",
+   "bn": "শীতকালীন ছুটি"
+  },
+  "label.School closed": {
+   "en": "School closed",
+   "bn": "স্কুল বন্ধ"
+  },
+  "label.Magh Purnima": {
+   "en": "Magh Purnima",
+   "bn": "মাঘী পূর্ণিমা"
+  },
+  "label.Independence Day": {
+   "en": "Independence Day",
+   "bn": "স্বাধীনতা দিবস"
+  },
+  "label.May Day": {
+   "en": "May Day",
+   "bn": "মে দিবস"
+  },
+  "unit.Water": {
+   "en": "Water",
+   "bn": "পানি"
+  },
+  "unit.Air": {
+   "en": "Air",
+   "bn": "বায়ু"
+  },
+  "unit.Fractions": {
+   "en": "Fractions",
+   "bn": "ভগ্নাংশ"
+  },
+  "unit.Decimals": {
+   "en": "Decimals",
+   "bn": "দশমিক"
+  },
+  "unit.Food and health": {
+   "en": "Food and health",
+   "bn": "খাদ্য ও স্বাস্থ্য"
+  },
+  "unit.Letters and applications": {
+   "en": "Letters and applications",
+   "bn": "চিঠি ও আবেদনপত্র"
+  },
+  "unit.Music and rhythm": {
+   "en": "Music and rhythm",
+   "bn": "সংগীত ও ছন্দ"
+  },
+  "unit.Reading aloud": {
+   "en": "Reading aloud",
+   "bn": "সরব পাঠ"
+  },
+  "unit.Prayer and practice": {
+   "en": "Prayer and practice",
+   "bn": "প্রার্থনা ও চর্চা"
+  },
+  "unit.Work and economy": {
+   "en": "Work and economy",
+   "bn": "কাজ ও অর্থনীতি"
+  },
+  "unit.Club activities": {
+   "en": "Club activities",
+   "bn": "ক্লাবের কাজ"
+  },
+  "unit.Clean habits": {
+   "en": "Clean habits",
+   "bn": "পরিচ্ছন্নতার অভ্যাস"
+  },
+  "lesson.What a fraction means": {
+   "en": "What a fraction means",
+   "bn": "ভগ্নাংশ কী"
+  },
+  "lesson.Equal parts of a whole": {
+   "en": "Equal parts of a whole",
+   "bn": "পূর্ণের সমান ভাগ"
+  },
+  "lesson.Fractions on a number line": {
+   "en": "Fractions on a number line",
+   "bn": "সংখ্যারেখায় ভগ্নাংশ"
+  },
+  "lesson.Equivalent fractions": {
+   "en": "Equivalent fractions",
+   "bn": "সমতুল ভগ্নাংশ"
+  },
+  "lesson.Simplest form": {
+   "en": "Simplest form",
+   "bn": "লঘিষ্ঠ আকার"
+  },
+  "lesson.Comparing fractions": {
+   "en": "Comparing fractions",
+   "bn": "ভগ্নাংশের তুলনা"
+  },
+  "lesson.Adding like fractions": {
+   "en": "Adding like fractions",
+   "bn": "সমহর ভগ্নাংশের যোগ"
+  },
+  "lesson.Adding unlike fractions": {
+   "en": "Adding unlike fractions",
+   "bn": "অসমহর ভগ্নাংশের যোগ"
+  },
+  "lesson.Mixed numbers": {
+   "en": "Mixed numbers",
+   "bn": "মিশ্র ভগ্নাংশ"
+  },
+  "lesson.Fraction word problems": {
+   "en": "Fraction word problems",
+   "bn": "ভগ্নাংশের সমস্যা সমাধান"
+  },
+  "title.numbered": {
+   "en": "{unit}: lesson {number}",
+   "bn": "{unit}: পাঠ {number}"
+  },
+  "title.revision": {
+   "en": "{unit}: revision",
+   "bn": "{unit}: পুনরালোচনা"
+  },
+  "title.test": {
+   "en": "{unit}: topic test",
+   "bn": "{unit}: অধ্যায় পরীক্ষা"
+  },
+  "student.startsIn": {
+   "en": "{subject} starts in {minutes} min",
+   "bn": "{minutes} মিনিট পরে {subject} ক্লাস শুরু"
+  },
+  "student.startsAt": {
+   "en": "{subject} starts at {time}",
+   "bn": "{subject} ক্লাস {time}-এ শুরু"
+  },
+  "student.onNow": {
+   "en": "{subject} is on now",
+   "bn": "এখন {subject} ক্লাস চলছে"
+  },
+  "student.testAt": {
+   "en": "Your test starts at {time}",
+   "bn": "তোমার পরীক্ষা {time}-এ শুরু"
+  },
+  "student.testNow": {
+   "en": "Your test is on now",
+   "bn": "তোমার পরীক্ষা এখন চলছে"
+  },
+  "student.finished": {
+   "en": "School is finished for today",
+   "bn": "আজকের ক্লাস শেষ"
+  },
+  "student.noClasses": {
+   "en": "No classes today",
+   "bn": "আজ কোনো ক্লাস নেই"
+  },
+  "student.nextOn": {
+   "en": "Next class: {subject}, {date}",
+   "bn": "পরের ক্লাস: {subject}, {date}"
+  },
+  "student.todayList": {
+   "en": "Classes today",
+   "bn": "আজকের ক্লাস"
+  },
+  "student.noHomework": {
+   "en": "No homework now. New homework shows here after a class.",
+   "bn": "এখন কোনো বাড়ির কাজ নেই। ক্লাসের পরে নতুন কাজ এখানে দেখা যাবে।"
+  },
+  "student.homeworkSaved": {
+   "en": "Homework marked as done",
+   "bn": "বাড়ির কাজ শেষ বলে রাখা হয়েছে"
+  },
+  "notReady.title": {
+   "en": "The year plan is not published yet",
+   "bn": "বছরের পরিকল্পনা এখনো প্রকাশিত হয়নি"
+  },
+  "notReady.body": {
+   "en": "Classes, lessons and tests show here when the school publishes the year plan.",
+   "bn": "স্কুল বছরের পরিকল্পনা প্রকাশ করলে ক্লাস, পাঠ ও পরীক্ষা এখানে দেখা যাবে।"
+  },
+  "class.none": {
+   "en": "No class is open now",
+   "bn": "এখন কোনো ক্লাস খোলা নেই"
+  },
+  "class.time": {
+   "en": "Class time",
+   "bn": "ক্লাসের সময়"
+  },
+  "class.teacher": {
+   "en": "Teacher: {name}",
+   "bn": "শিক্ষক: {name}"
+  },
+  "class.recorded": {
+   "en": "This class is recorded. Only the teacher and the slide are recorded.",
+   "bn": "এই ক্লাস রেকর্ড হচ্ছে। শুধু শিক্ষক ও স্লাইড রেকর্ড হয়।"
+  },
+  "class.raise": {
+   "en": "Raise hand",
+   "bn": "হাত তোলো"
+  },
+  "class.lower": {
+   "en": "Lower hand",
+   "bn": "হাত নামাও"
+  },
+  "class.handUp": {
+   "en": "Your hand is up",
+   "bn": "তোমার হাত তোলা আছে"
+  },
+  "class.check": {
+   "en": "Quick check",
+   "bn": "ঝটপট প্রশ্ন"
+  },
+  "class.right": {
+   "en": "Correct.",
+   "bn": "ঠিক হয়েছে।"
+  },
+  "class.wrong": {
+   "en": "Not yet. Try again.",
+   "bn": "এখনো হয়নি। আবার চেষ্টা করো।"
+  },
+  "class.finished": {
+   "en": "Class finished",
+   "bn": "ক্লাস শেষ"
+  },
+  "class.finishedBody": {
+   "en": "Now do the homework. You can also watch the class again.",
+   "bn": "এখন বাড়ির কাজ করো। চাইলে ক্লাসটি আবার দেখতে পারো।"
+  },
+  "class.toHomework": {
+   "en": "Go to the homework",
+   "bn": "বাড়ির কাজে যাও"
+  },
+  "class.toToday": {
+   "en": "Back to Today",
+   "bn": "আজকের পাতায় ফিরে যাও"
+  },
+  "slide.count": {
+   "en": "Slide {number} of {total}",
+   "bn": "স্লাইড {total}টির মধ্যে {number}"
+  },
+  "slide.back": {
+   "en": "Previous slide",
+   "bn": "আগের স্লাইড"
+  },
+  "slide.next": {
+   "en": "Next slide",
+   "bn": "পরের স্লাইড"
+  },
+  "math.fraction": {
+   "en": "{top} over {bottom}",
+   "bn": "{bottom} ভাগের {top}"
+  },
+  "calendar.show": {
+   "en": "Show",
+   "bn": "কী দেখাবে"
+  },
+  "calendar.all": {
+   "en": "All",
+   "bn": "সব"
+  },
+  "calendar.tests": {
+   "en": "Tests",
+   "bn": "পরীক্ষা"
+  },
+  "calendar.holidays": {
+   "en": "Holidays",
+   "bn": "ছুটি"
+  },
+  "calendar.previous": {
+   "en": "Previous month",
+   "bn": "আগের মাস"
+  },
+  "calendar.next": {
+   "en": "Next month",
+   "bn": "পরের মাস"
+  },
+  "calendar.testsIn": {
+   "en": "Tests in {month}",
+   "bn": "{month}: পরীক্ষা"
+  },
+  "calendar.holidaysIn": {
+   "en": "Holidays in {month}",
+   "bn": "{month}: ছুটি"
+  },
+  "calendar.noTests": {
+   "en": "No tests this month.",
+   "bn": "এই মাসে কোনো পরীক্ষা নেই।"
+  },
+  "calendar.noHolidays": {
+   "en": "No holidays this month, except Fridays and Saturdays.",
+   "bn": "শুক্র ও শনিবার ছাড়া এই মাসে কোনো ছুটি নেই।"
+  },
+  "calendar.noClasses": {
+   "en": "No classes on this day.",
+   "bn": "এই দিনে কোনো ক্লাস নেই।"
+  },
+  "calendar.toDay": {
+   "en": "See {date} in the calendar",
+   "bn": "ক্যালেন্ডারে {date} দেখো"
+  },
+  "calendar.recording": {
+   "en": "Watch as a recording: {title}",
+   "bn": "রেকর্ডিং দেখো: {title}"
+  },
+  "day.range": {
+   "en": "{from} to {to}",
+   "bn": "{from} থেকে {to}"
+  },
+  "day.at": {
+   "en": "{date} at {time}",
+   "bn": "{date}, {time}"
+  },
+  "day.movedTo": {
+   "en": "Now on {date}",
+   "bn": "নতুন সময়: {date}"
+  },
+  "day.asRecording": {
+   "en": "Watch it as a recording from {date}",
+   "bn": "{date} থেকে রেকর্ডিং দেখা যাবে"
+  },
+  "lessons.hint": {
+   "en": "Choose a subject, then a topic.",
+   "bn": "একটি বিষয় বেছে নাও, তারপর একটি অধ্যায়।"
+  },
+  "lessons.count": {
+   "en": "{done} of {total} done",
+   "bn": "{total}টির মধ্যে {done}টি শেষ"
+  },
+  "lesson.choose": {
+   "en": "Choose a lesson to see it here.",
+   "bn": "এখানে দেখতে একটি পাঠ বেছে নাও।"
+  },
+  "lesson.toLessons": {
+   "en": "Go to Lessons",
+   "bn": "পাঠের তালিকায় যাও"
+  },
+  "lesson.planned": {
+   "en": "This lesson is on {date}. The recording shows here after the class.",
+   "bn": "এই পাঠের সময় {date}। ক্লাসের পরে রেকর্ডিং এখানে দেখা যাবে।"
+  },
+  "lesson.testPlanned": {
+   "en": "This test is on {date}.",
+   "bn": "এই পরীক্ষার সময় {date}।"
+  },
+  "lesson.testDone": {
+   "en": "This test is finished.",
+   "bn": "এই পরীক্ষা শেষ।"
+  },
+  "lesson.onNow": {
+   "en": "This class is on now.",
+   "bn": "এই ক্লাস এখন চলছে।"
+  },
+  "lesson.noHomework": {
+   "en": "No homework for this lesson.",
+   "bn": "এই পাঠের কোনো বাড়ির কাজ নেই।"
+  },
+  "lesson.more": {
+   "en": "More lessons in {unit}",
+   "bn": "{unit}: আরও পাঠ"
+  },
+  "player.play": {
+   "en": "Play",
+   "bn": "চালাও"
+  },
+  "player.pause": {
+   "en": "Pause",
+   "bn": "থামাও"
+  },
+  "player.place": {
+   "en": "Place in the recording",
+   "bn": "রেকর্ডিংয়ের কোন জায়গায়"
+  },
+  "player.time": {
+   "en": "{now} of {total} minutes",
+   "bn": "{total} মিনিটের মধ্যে {now}"
+  },
+  "player.note": {
+   "en": "Only the teacher and the slides are recorded.",
+   "bn": "শুধু শিক্ষক ও স্লাইড রেকর্ড করা হয়েছে।"
+  },
+  "notice.closed": {
+   "en": "No school on 28 and 29 April",
+   "bn": "২৮ ও ২৯ এপ্রিল স্কুল বন্ধ"
+  },
+  "notice.closedBody": {
+   "en": "Classes restart on {date}. The routine is updated.",
+   "bn": "{date} থেকে আবার ক্লাস শুরু। রুটিন হালনাগাদ হয়েছে।"
+  },
+  "notice.notHeld": {
+   "en": "{subject} is not held today",
+   "bn": "আজ {subject} ক্লাস হবে না"
+  },
+  "notice.notHeldBody": {
+   "en": "The teacher is away. The new time will show here.",
+   "bn": "শিক্ষক আজ নেই। নতুন সময় এখানে দেখা যাবে।"
+  },
+  "notice.testMoved": {
+   "en": "The Fractions test has moved",
+   "bn": "ভগ্নাংশের পরীক্ষার তারিখ বদলেছে"
+  },
+  "notice.testMovedBody": {
+   "en": "It is now on {date}.",
+   "bn": "নতুন তারিখ {date}।"
+  },
+  "notice.calendar": {
+   "en": "See the calendar",
+   "bn": "ক্যালেন্ডার"
+  },
+  "guardian.inClass": {
+   "en": "Tuli is in {subject} now",
+   "bn": "তুলি এখন {subject} ক্লাসে আছে"
+  },
+  "guardian.next": {
+   "en": "Tuli's next class is {subject} at {time}",
+   "bn": "তুলির পরের ক্লাস {subject}, {time}"
+  },
+  "guardian.testAt": {
+   "en": "Tuli has a test at {time}",
+   "bn": "তুলির পরীক্ষা {time}-এ"
+  },
+  "guardian.testNow": {
+   "en": "Tuli is taking a test now",
+   "bn": "তুলি এখন পরীক্ষা দিচ্ছে"
+  },
+  "guardian.finished": {
+   "en": "Tuli has finished school today",
+   "bn": "তুলির আজকের ক্লাস শেষ"
+  },
+  "guardian.noClasses": {
+   "en": "Tuli has no classes today",
+   "bn": "আজ তুলির কোনো ক্লাস নেই"
+  },
+  "guardian.inThisClass": {
+   "en": "Tuli is in this class.",
+   "bn": "তুলি এই ক্লাসে আছে।"
+  },
+  "guardian.attended": {
+   "en": "Tuli attended this class.",
+   "bn": "তুলি এই ক্লাসে উপস্থিত ছিল।"
+  },
+  "guardian.attendanceLine": {
+   "en": "{percent}% of classes this year",
+   "bn": "এ বছরের {percent}% ক্লাসে উপস্থিত"
+  },
+  "guardian.homeworkOpen": {
+   "en": "Not done yet",
+   "bn": "এখনো শেষ হয়নি"
+  },
+  "guardian.noHomework": {
+   "en": "No homework now.",
+   "bn": "এখন কোনো বাড়ির কাজ নেই।"
+  },
+  "guardian.consentNeeded": {
+   "en": "Your permission is needed",
+   "bn": "আপনার অনুমতি প্রয়োজন"
+  },
+  "guardian.consentNeededBody": {
+   "en": "Two short questions about Tuli's account and recorded classes.",
+   "bn": "তুলির অ্যাকাউন্ট ও রেকর্ড করা ক্লাস নিয়ে দুটি ছোট প্রশ্ন।"
+  },
+  "guardian.consentAnswer": {
+   "en": "Answer now",
+   "bn": "এখন উত্তর দিন"
+  },
+  "guardian.consentSee": {
+   "en": "See your permissions",
+   "bn": "আপনার দেওয়া উত্তর দেখুন"
+  },
+  "messages.none": {
+   "en": "No messages yet. News about classes, tests and results shows here.",
+   "bn": "এখনো কোনো বার্তা নেই। ক্লাস, পরীক্ষা ও ফলাফলের খবর এখানে দেখা যাবে।"
+  },
+  "messages.sms": {
+   "en": "SMS",
+   "bn": "এসএমএস"
+  },
+  "messages.app": {
+   "en": "App message",
+   "bn": "অ্যাপের বার্তা"
+  },
+  "messages.new": {
+   "en": "New",
+   "bn": "নতুন"
+  },
+  "messages.unread": {
+   "en": "{count} new",
+   "bn": "{count}টি নতুন"
+  },
+  "consent.intro": {
+   "en": "You can answer each question on its own, and change your answer at any time.",
+   "bn": "প্রতিটি প্রশ্নের উত্তর আলাদাভাবে দিতে পারেন, এবং যেকোনো সময় বদলাতে পারেন।"
+  },
+  "consent.account": {
+   "en": "Open an account for Tuli",
+   "bn": "তুলির জন্য একটি অ্যাকাউন্ট খোলা"
+  },
+  "consent.accountBody": {
+   "en": "The account keeps Tuli's name, class, attendance, homework and marks.",
+   "bn": "অ্যাকাউন্টে তুলির নাম, শ্রেণি, উপস্থিতি, বাড়ির কাজ ও নম্বর থাকে।"
+  },
+  "consent.recording": {
+   "en": "Tuli can join recorded classes",
+   "bn": "তুলি রেকর্ড করা ক্লাসে যোগ দিতে পারে"
+  },
+  "consent.recordingBody": {
+   "en": "Only the teacher and the slide are recorded. Tuli's camera is never recorded.",
+   "bn": "শুধু শিক্ষক ও স্লাইড রেকর্ড হয়। তুলির ক্যামেরা কখনো রেকর্ড হয় না।"
+  },
+  "consent.refuse": {
+   "en": "Do not give permission",
+   "bn": "অনুমতি দেব না"
+  },
+  "consent.given": {
+   "en": "You gave permission.",
+   "bn": "আপনি অনুমতি দিয়েছেন।"
+  },
+  "consent.refused": {
+   "en": "You did not give permission.",
+   "bn": "আপনি অনুমতি দেননি।"
+  },
+  "consent.recordingRefused": {
+   "en": "Tuli can still join. She can also watch recordings later.",
+   "bn": "তুলি তবুও যোগ দিতে পারবে। পরে রেকর্ডিংও দেখতে পারবে।"
+  },
+  "common.school": {
+   "en": "Digital School",
+   "bn": "ডিজিটাল স্কুল"
+  },
+  "exam.open": {
+   "en": "Go to the test",
+   "bn": "পরীক্ষায় যাও"
+  },
+  "exam.continue": {
+   "en": "Continue the test",
+   "bn": "পরীক্ষা চালিয়ে যাও"
+  },
+  "exam.none": {
+   "en": "No test is open now",
+   "bn": "এখন কোনো পরীক্ষা খোলা নেই"
+  },
+  "exam.rules": {
+   "en": "Before you start",
+   "bn": "শুরু করার আগে"
+  },
+  "exam.ruleSize": {
+   "en": "{questions} questions, {marks} marks, {minutes} minutes",
+   "bn": "{questions}টি প্রশ্ন, {marks} নম্বর, {minutes} মিনিট"
+  },
+  "exam.ruleSaved": {
+   "en": "Every answer is saved at once.",
+   "bn": "প্রতিটি উত্তর সঙ্গে সঙ্গে সেভ হয়।"
+  },
+  "exam.ruleInternet": {
+   "en": "If the internet stops, keep going. Your answers are safe.",
+   "bn": "ইন্টারনেট চলে গেলেও চালিয়ে যাও। তোমার উত্তর নিরাপদ থাকবে।"
+  },
+  "exam.ruleBack": {
+   "en": "You can go back and change an answer until you finish.",
+   "bn": "শেষ করার আগে পর্যন্ত আগের প্রশ্নে ফিরে উত্তর বদলাতে পারবে।"
+  },
+  "exam.ruleWritten": {
+   "en": "In the last two questions, show your working. Your teacher checks these answers.",
+   "bn": "শেষ দুটি প্রশ্নে হিসাব বা ব্যাখ্যা লেখো। তোমার শিক্ষক এই উত্তরগুলো দেখবেন।"
+  },
+  "exam.position": {
+   "en": "Question {number} of {total}",
+   "bn": "{total}টির মধ্যে {number} নম্বর প্রশ্ন"
+  },
+  "exam.question": {
+   "en": "Question {number}",
+   "bn": "প্রশ্ন {number}"
+  },
+  "exam.marks": {
+   "en": "{marks} marks",
+   "bn": "{marks} নম্বর"
+  },
+  "exam.all": {
+   "en": "Your questions",
+   "bn": "তোমার প্রশ্নগুলো"
+  },
+  "exam.answered": {
+   "en": "answered",
+   "bn": "উত্তর দেওয়া হয়েছে"
+  },
+  "exam.notAnswered": {
+   "en": "not answered",
+   "bn": "উত্তর দেওয়া হয়নি"
+  },
+  "exam.answer": {
+   "en": "Your answer",
+   "bn": "তোমার উত্তর"
+  },
+  "exam.true": {
+   "en": "True",
+   "bn": "সত্য"
+  },
+  "exam.false": {
+   "en": "False",
+   "bn": "মিথ্যা"
+  },
+  "exam.toEnd": {
+   "en": "Check and finish",
+   "bn": "দেখে শেষ করো"
+  },
+  "exam.review": {
+   "en": "Check before you finish",
+   "bn": "শেষ করার আগে দেখে নাও"
+  },
+  "exam.allAnswered": {
+   "en": "All {total} questions are answered.",
+   "bn": "{total}টি প্রশ্নেরই উত্তর দেওয়া হয়েছে।"
+  },
+  "exam.missing": {
+   "en": "These questions have no answer yet. Choose one to go back to it.",
+   "bn": "এই প্রশ্নগুলোর উত্তর এখনো দেওয়া হয়নি। ফিরে যেতে একটি বেছে নাও।"
+  },
+  "exam.finishedBody": {
+   "en": "Your teacher will check the written answers.",
+   "bn": "তোমার শিক্ষক লিখিত উত্তরগুলো দেখবেন।"
+  },
+  "exam.seeResult": {
+   "en": "See your result",
+   "bn": "তোমার ফলাফল দেখো"
+  },
+  "result.notReadyBody": {
+   "en": "The teacher checks the written answers first. Then the exam controller approves the results.",
+   "bn": "আগে শিক্ষক লিখিত উত্তর দেখেন। তারপর পরীক্ষা নিয়ন্ত্রক ফলাফল অনুমোদন করেন।"
+  },
+  "result.outOf": {
+   "en": "{marks} out of {total}",
+   "bn": "{total}-এর মধ্যে {marks}"
+  },
+  "result.split": {
+   "en": "Short questions: {objective} of {objectiveTotal}. Written answers: {written} of {writtenTotal}.",
+   "bn": "ছোট প্রশ্ন: {objectiveTotal}-এর মধ্যে {objective}। লিখিত উত্তর: {writtenTotal}-এর মধ্যে {written}।"
+  },
+  "result.questions": {
+   "en": "Each question",
+   "bn": "প্রতিটি প্রশ্ন"
+  },
+  "result.right": {
+   "en": "Right",
+   "bn": "ঠিক হয়েছে"
+  },
+  "result.wrong": {
+   "en": "Not right",
+   "bn": "ঠিক হয়নি"
+  },
+  "result.marksOf": {
+   "en": "{marks} of {total} marks",
+   "bn": "{total} নম্বরের মধ্যে {marks}"
+  },
+  "result.rightAnswer": {
+   "en": "Right answer",
+   "bn": "সঠিক উত্তর"
+  },
+  "result.fullAnswer": {
+   "en": "A full answer",
+   "bn": "পূর্ণ নম্বরের উত্তর"
+  },
+  "result.noAnswer": {
+   "en": "No answer",
+   "bn": "উত্তর নেই"
+  },
+  "result.practiseSkill": {
+   "en": "Practise {skill}",
+   "bn": "অনুশীলন করো: {skill}"
+  },
+  "result.check": {
+   "en": "Check my answer",
+   "bn": "উত্তর মিলিয়ে দেখো"
+  },
+  "result.answerIs": {
+   "en": "The answer is {answer}.",
+   "bn": "উত্তর হলো {answer}।"
+  },
+  "result.practiceDone": {
+   "en": "You have finished the practice.",
+   "bn": "অনুশীলন শেষ হয়েছে।"
+  },
+  "result.practiceAgain": {
+   "en": "Practise again",
+   "bn": "আবার অনুশীলন করো"
+  },
+  "result.term": {
+   "en": "This term so far",
+   "bn": "এই মেয়াদে এ পর্যন্ত"
+  },
+  "result.subject": {
+   "en": "Subject",
+   "bn": "বিষয়"
+  },
+  "result.classWork": {
+   "en": "Class work, out of {total}",
+   "bn": "ক্লাসের কাজ, {total}-এর মধ্যে"
+  },
+  "result.tests": {
+   "en": "Tests, out of {total}",
+   "bn": "পরীক্ষা, {total}-এর মধ্যে"
+  },
+  "notice.resultStudent": {
+   "en": "Your Fractions result is ready",
+   "bn": "তোমার ভগ্নাংশ পরীক্ষার ফলাফল এসেছে"
+  },
+  "notice.resultStudentBody": {
+   "en": "See your marks and practice.",
+   "bn": "তোমার নম্বর ও অনুশীলন দেখো।"
+  },
+  "notice.resultGuardian": {
+   "en": "Tuli's Fractions result is ready",
+   "bn": "তুলির ভগ্নাংশ পরীক্ষার ফলাফল এসেছে"
+  },
+  "notice.resultGuardianBody": {
+   "en": "See her marks and the teacher's comment.",
+   "bn": "নম্বর ও শিক্ষকের মন্তব্য দেখুন।"
+  },
+  "notice.result": {
+   "en": "See the result",
+   "bn": "ফলাফল"
+  },
+  "guardian.marks": {
+   "en": "Tuli's marks",
+   "bn": "তুলির নম্বর"
+  },
+  "guardian.helpHome": {
+   "en": "How to help at home",
+   "bn": "বাড়িতে যেভাবে সাহায্য করবেন"
+  },
+  "remark.ask": {
+   "en": "Ask for re-marking",
+   "bn": "উত্তর আবার দেখার আবেদন করুন"
+  },
+  "remark.body": {
+   "en": "You can ask the exam controller to have one answer checked again.",
+   "bn": "একটি উত্তর আবার দেখার জন্য পরীক্ষা নিয়ন্ত্রকের কাছে আবেদন করতে পারেন।"
+  },
+  "remark.which": {
+   "en": "Which question?",
+   "bn": "কোন প্রশ্ন?"
+  },
+  "remark.why": {
+   "en": "Why should it be checked again?",
+   "bn": "কেন আবার দেখা দরকার?"
+  },
+  "remark.send": {
+   "en": "Send the request",
+   "bn": "আবেদন পাঠান"
+  },
+  "remark.cancel": {
+   "en": "Cancel",
+   "bn": "বাতিল করুন"
+  },
+  "remark.sent": {
+   "en": "Request sent to the exam controller",
+   "bn": "পরীক্ষা নিয়ন্ত্রকের কাছে আবেদন পাঠানো হয়েছে"
+  },
+  "remark.sentBody": {
+   "en": "Tuli's marks stay the same until the exam controller answers.",
+   "bn": "পরীক্ষা নিয়ন্ত্রকের উত্তর আসা পর্যন্ত তুলির নম্বর একই থাকবে।"
+  },
+  "remark.accepted": {
+   "en": "The exam controller accepted your request",
+   "bn": "পরীক্ষা নিয়ন্ত্রক আপনার আবেদন গ্রহণ করেছেন"
+  },
+  "remark.acceptedBody": {
+   "en": "The teacher will check this answer again.",
+   "bn": "শিক্ষক এই উত্তরটি আবার দেখবেন।"
+  },
+  "remark.refused": {
+   "en": "The exam controller sent your request back",
+   "bn": "পরীক্ষা নিয়ন্ত্রক আপনার আবেদন ফেরত পাঠিয়েছেন"
+  },
+  "result.practiceFinish": {
+   "en": "Finish the practice",
+   "bn": "অনুশীলন শেষ করো"
+  },
+  "status.updated": {
+   "en": "Updated",
+   "bn": "নতুন তথ্য"
+  },
+  "updated.absence": {
+   "en": "Mathematics is not held on 15 and 18 April.",
+   "bn": "১৫ ও ১৮ এপ্রিল গণিত ক্লাস হবে না।"
+  },
+  "updated.catchup": {
+   "en": "Some Mathematics lessons have new dates.",
+   "bn": "গণিতের কয়েকটি পাঠের তারিখ বদলেছে।"
+  },
+  "updated.closure": {
+   "en": "Lessons from 28 and 29 April have new dates.",
+   "bn": "২৮ ও ২৯ এপ্রিলের পাঠগুলোর তারিখ বদলেছে।"
+  },
+  "common.prototype": {
+   "en": "Prototype",
+   "bn": "প্রোটোটাইপ"
+  },
+  "label.School holiday": {
+   "en": "School holiday",
+   "bn": "স্কুলের ছুটি"
+  },
+  "signIn.title": {
+   "en": "Sign in",
+   "bn": "সাইন ইন"
+  },
+  "signIn.tagline": {
+   "en": "One school year, planned and kept on track.",
+   "bn": "একটি শিক্ষাবর্ষ, পরিকল্পিত ও নিয়মিত।"
+  },
+  "signIn.account": {
+   "en": "Choose an account",
+   "bn": "একটি অ্যাকাউন্ট বেছে নিন"
+  },
+  "signIn.username": {
+   "en": "User name",
+   "bn": "ব্যবহারকারীর নাম"
+  },
+  "signIn.password": {
+   "en": "Password",
+   "bn": "পাসওয়ার্ড"
+  },
+  "signIn.filled": {
+   "en": "The user name and password are filled in for you.",
+   "bn": "ব্যবহারকারীর নাম ও পাসওয়ার্ড আগে থেকেই দেওয়া আছে।"
+  },
+  "signIn.button": {
+   "en": "Sign in",
+   "bn": "সাইন ইন করুন"
+  },
+  "signIn.note": {
+   "en": "This is a prototype with demo data. All people are fictional. Do not enter a real password anywhere.",
+   "bn": "এটি নমুনা তথ্য দিয়ে তৈরি একটি প্রোটোটাইপ। সব মানুষ কাল্পনিক। কোথাও আসল পাসওয়ার্ড দেবেন না।"
+  },
+  "class.noneBody": {
+   "en": "You can join from Today when a class starts.",
+   "bn": "ক্লাস শুরু হলে আজকের পাতা থেকে যোগ দিতে পারবে।"
+  },
+  "exam.noneBody": {
+   "en": "A test opens here on its day. The dates are in your calendar.",
+   "bn": "পরীক্ষার দিনে পরীক্ষা এখানে খুলবে। তারিখগুলো তোমার ক্যালেন্ডারে আছে।"
+  },
+  "news.notHeld.title": {
+   "en": "{subject} was not held",
+   "bn": "{subject} ক্লাস হয়নি"
+  },
+  "news.notHeld.body": {
+   "en": "The class on {slot} gets a new date. It will show in your calendar.",
+   "bn": "{slot}-এর ক্লাসের নতুন তারিখ দেওয়া হবে। ক্যালেন্ডারে দেখা যাবে।"
+  },
+  "news.notHeld.title.coordinator": {
+   "en": "{className} {subject} was not held",
+   "bn": "{className} {subject} ক্লাস হয়নি"
+  },
+  "news.notHeld.body.coordinator": {
+   "en": "{slot}. The lesson needs a new date.",
+   "bn": "{slot}। পাঠটির নতুন তারিখ দরকার।"
+  },
+  "news.partly.title": {
+   "en": "{className} {subject} was only partly taught",
+   "bn": "{className} {subject} পাঠ পুরো শেষ হয়নি"
+  },
+  "news.partly.body": {
+   "en": "{slot}. The rest needs a new date.",
+   "bn": "{slot}। বাকি অংশের নতুন তারিখ দরকার।"
+  },
+  "news.away.title": {
+   "en": "{person} is away",
+   "bn": "{person} অনুপস্থিত থাকবেন"
+  },
+  "news.away.body": {
+   "en": "{dates}. See which lessons need a new date.",
+   "bn": "{dates}। কোন পাঠের নতুন তারিখ দরকার দেখুন।"
+  },
+  "news.notHeldLater.title": {
+   "en": "{subject} will not be held",
+   "bn": "{subject} ক্লাস হবে না"
+  },
+  "news.notHeldLater.body": {
+   "en": "{dates}. The teacher is away. The new date will show in your calendar.",
+   "bn": "{dates}। শিক্ষক থাকবেন না। নতুন তারিখ ক্যালেন্ডারে দেখা যাবে।"
+  },
+  "news.newDates.title": {
+   "en": "New dates for {subject}",
+   "bn": "{subject}: নতুন তারিখ"
+  },
+  "news.newDates.body": {
+   "en": "Your calendar shows when each lesson is taught now.",
+   "bn": "কোন পাঠ কবে হবে, ক্যালেন্ডারে দেখা যাচ্ছে।"
+  },
+  "news.planToApprove.title": {
+   "en": "Catch-up plan to approve",
+   "bn": "অনুমোদনের জন্য পরিকল্পনা"
+  },
+  "news.planToApprove.body": {
+   "en": "{title}, from {person}",
+   "bn": "{title}, {person}"
+  },
+  "news.planApproved.title": {
+   "en": "Your catch-up plan is approved",
+   "bn": "আপনার পরিকল্পনা অনুমোদিত হয়েছে"
+  },
+  "news.planApproved.body": {
+   "en": "{title}",
+   "bn": "{title}"
+  },
+  "news.planSentBack.title": {
+   "en": "Your catch-up plan was sent back",
+   "bn": "আপনার পরিকল্পনা ফেরত এসেছে"
+  },
+  "news.planSentBack.body": {
+   "en": "{title}. Read the comment and choose again.",
+   "bn": "{title}। মন্তব্য পড়ে আবার বেছে নিন।"
+  },
+  "news.lessonMoved.title": {
+   "en": "A {subject} lesson has a new date",
+   "bn": "{subject}: একটি পাঠের তারিখ বদলেছে"
+  },
+  "news.lessonMoved.body": {
+   "en": "It is now on {slot}.",
+   "bn": "নতুন সময়: {slot}।"
+  },
+  "news.lessonMoved.title.teacher": {
+   "en": "{className}: a {subject} lesson has a new date",
+   "bn": "{className}, {subject}: একটি পাঠের তারিখ বদলেছে"
+  },
+  "news.testMoved.title.teacher": {
+   "en": "{className}: a {subject} test has a new date",
+   "bn": "{className}, {subject}: পরীক্ষার তারিখ বদলেছে"
+  },
+  "news.testMoved.title": {
+   "en": "A {subject} test has a new date",
+   "bn": "{subject}: পরীক্ষার তারিখ বদলেছে"
+  },
+  "news.testMoved.body": {
+   "en": "It is now on {slot}.",
+   "bn": "নতুন সময়: {slot}।"
+  },
+  "news.paperApproved.title": {
+   "en": "The Fractions paper is approved",
+   "bn": "ভগ্নাংশের প্রশ্নপত্র অনুমোদিত হয়েছে"
+  },
+  "news.paperApproved.body": {
+   "en": "It stays locked until the test starts.",
+   "bn": "পরীক্ষা শুরু না হওয়া পর্যন্ত এটি বন্ধ থাকবে।"
+  },
+  "news.paperSentBack.title": {
+   "en": "The Fractions paper was sent back",
+   "bn": "ভগ্নাংশের প্রশ্নপত্র ফেরত এসেছে"
+  },
+  "news.paperSentBack.body": {
+   "en": "Read the comment and check the questions again.",
+   "bn": "মন্তব্য পড়ে প্রশ্নগুলো আবার দেখুন।"
+  },
+  "news.resultsPublished.title": {
+   "en": "The Fractions results are published",
+   "bn": "ভগ্নাংশ পরীক্ষার ফলাফল প্রকাশিত হয়েছে"
+  },
+  "news.resultsPublished.body": {
+   "en": "Students and guardians can see them now.",
+   "bn": "শিক্ষার্থী ও অভিভাবকেরা এখন দেখতে পাচ্ছেন।"
+  },
+  "news.resultsSentBack.title": {
+   "en": "The Fractions results were sent back",
+   "bn": "ভগ্নাংশ পরীক্ষার ফলাফল ফেরত এসেছে"
+  },
+  "news.resultsSentBack.body": {
+   "en": "Read the comment and check the marks again.",
+   "bn": "মন্তব্য পড়ে নম্বরগুলো আবার দেখুন।"
+  },
+  "news.remarkAsked.title": {
+   "en": "One answer to check again",
+   "bn": "একটি উত্তর আবার দেখার আবেদন"
+  },
+  "news.remarkAsked.body": {
+   "en": "Request from {person}",
+   "bn": "আবেদন করেছেন {person}"
+  },
+  "news.remarkAnswered.title": {
+   "en": "Your re-marking request has an answer",
+   "bn": "আপনার আবেদনের উত্তর এসেছে"
+  },
+  "news.remarkAnswered.body": {
+   "en": "Read it with Tuli's results.",
+   "bn": "তুলির ফলাফলের পাতায় দেখুন।"
+  },
+  "news.makeUp.title": {
+   "en": "Make-up test: {subject}",
+   "bn": "পুনঃপরীক্ষা: {subject}"
+  },
+  "news.makeUp.body": {
+   "en": "It is on {slot}, after school.",
+   "bn": "{slot}, ক্লাস শেষে।"
+  },
+  "news.closure.title": {
+   "en": "School is closed on 28 and 29 April",
+   "bn": "২৮ ও ২৯ এপ্রিল স্কুল বন্ধ"
+  },
+  "news.closure.body": {
+   "en": "Your lessons have new dates. Please confirm them.",
+   "bn": "আপনার পাঠগুলোর নতুন তারিখ হয়েছে। নিশ্চিত করুন।"
+  },
+  "news.concern.title": {
+   "en": "New report to read",
+   "bn": "একটি নতুন অভিযোগ এসেছে"
+  },
+  "news.concern.body": {
+   "en": "Only you can open it.",
+   "bn": "শুধু আপনি এটি খুলতে পারেন।"
+  },
+  "guardian.absent": {
+   "en": "Tuli was not in this class.",
+   "bn": "তুলি এই ক্লাসে উপস্থিত ছিল না।"
+  },
+  "bell.name": {
+   "en": "Notifications",
+   "bn": "বিজ্ঞপ্তি"
+  },
+  "bell.none": {
+   "en": "No notifications yet.",
+   "bn": "এখনো কোনো বিজ্ঞপ্তি নেই।"
+  },
+  "bell.all": {
+   "en": "See all messages",
+   "bn": "সব বার্তা দেখুন"
+  },
+  "profile.name": {
+   "en": "Account of {name}",
+   "bn": "{name}: অ্যাকাউন্ট"
+  },
+  "profile.signOut": {
+   "en": "Sign out",
+   "bn": "সাইন আউট"
+  },
+  "concern.button": {
+   "en": "Report a concern",
+   "bn": "অভিযোগ জানাও"
+  },
+  "concern.buttonFormal": {
+   "en": "Report a concern",
+   "bn": "উদ্বেগের কথা জানান"
+  },
+  "concern.who": {
+   "en": "Only {name}, the safeguarding focal person, reads this.",
+   "bn": "শুধু {name}, সুরক্ষা ফোকাল পারসন, এটি পড়বেন।"
+  },
+  "concern.kind": {
+   "en": "What is it about?",
+   "bn": "বিষয়টি কী?"
+  },
+  "concern.text": {
+   "en": "What happened?",
+   "bn": "কী হয়েছে?"
+  },
+  "concern.send": {
+   "en": "Send the report",
+   "bn": "পাঠিয়ে দিন"
+  },
+  "concern.cancel": {
+   "en": "Cancel",
+   "bn": "বাতিল"
+  },
+  "concern.sent": {
+   "en": "Sent to the safeguarding focal person",
+   "bn": "সুরক্ষা ফোকাল পারসনের কাছে পাঠানো হয়েছে"
+  },
+  "class.next": {
+   "en": "Next class",
+   "bn": "পরের ক্লাস"
+  },
+  "result.earlier": {
+   "en": "Earlier tests",
+   "bn": "আগের পরীক্ষা"
+  },
+  "result.upcoming": {
+   "en": "Upcoming tests",
+   "bn": "সামনের পরীক্ষা"
+  },
+  "result.noUpcoming": {
+   "en": "No test has a date yet.",
+   "bn": "এখনো কোনো পরীক্ষার তারিখ নেই।"
+  },
+  "result.absent": {
+   "en": "Absent. A make-up test will get a date.",
+   "bn": "অনুপস্থিত। পুনঃপরীক্ষার তারিখ দেওয়া হবে।"
+  },
+  "result.makeUpOn": {
+   "en": "Absent. Make-up test on {date}.",
+   "bn": "অনুপস্থিত। পুনঃপরীক্ষা {date}।"
+  },
+  "result.makeUp": {
+   "en": "Make-up test",
+   "bn": "পুনঃপরীক্ষা"
+  },
+  "result.none": {
+   "en": "No results yet",
+   "bn": "এখনো কোনো ফলাফল নেই"
+  },
+  "result.noneBody": {
+   "en": "Results show here after the first topic test.",
+   "bn": "প্রথম অধ্যায় পরীক্ষার পরে ফলাফল এখানে দেখা যাবে।"
+  },
+  "calendar.pdf": {
+   "en": "Save as PDF",
+   "bn": "পিডিএফ হিসেবে রাখুন"
+  },
+  "common.close": {
+   "en": "Close",
+   "bn": "বন্ধ করো"
+  },
+  "class.finishedOnly": {
+   "en": "You can watch the class again at any time.",
+   "bn": "চাইলে যেকোনো সময় ক্লাসটি আবার দেখতে পারো।"
+  },
+  "class.toLesson": {
+   "en": "Go to the lesson",
+   "bn": "পাঠে যাও"
+  },
+  "result.waiting": {
+   "en": "The Fractions result is not published yet",
+   "bn": "ভগ্নাংশ পরীক্ষার ফলাফল এখনো প্রকাশিত হয়নি"
+  },
+  "signIn.blocked": {
+   "en": "This account is blocked. Please ask the school office.",
+   "bn": "এই অ্যাকাউন্টটি বন্ধ আছে। স্কুলের অফিসে যোগাযোগ করুন।"
+  },
+  "unit.Large numbers": {
+   "en": "Large numbers",
+   "bn": "বড় সংখ্যা"
+  },
+  "unit.Greetings and introductions": {
+   "en": "Greetings and introductions",
+   "bn": "সম্ভাষণ ও পরিচয়"
+  },
+  "unit.Our country": {
+   "en": "Our country",
+   "bn": "আমাদের দেশ"
+  },
+  "unit.Addition and subtraction": {
+   "en": "Addition and subtraction",
+   "bn": "যোগ ও বিয়োগ"
+  },
+  "unit.Living things": {
+   "en": "Living things",
+   "bn": "জীব"
+  },
+  "unit.Our people": {
+   "en": "Our people",
+   "bn": "আমাদের মানুষ"
+  },
+  "unit.Multiplication": {
+   "en": "Multiplication",
+   "bn": "গুণ"
+  },
+  "unit.My family and home": {
+   "en": "My family and home",
+   "bn": "আমার পরিবার ও বাড়ি"
+  },
+  "unit.Stories from the village": {
+   "en": "Stories from the village",
+   "bn": "গ্রামের গল্প"
+  },
+  "unit.Faith and good conduct": {
+   "en": "Faith and good conduct",
+   "bn": "বিশ্বাস ও সদাচরণ"
+  },
+  "unit.Our environment": {
+   "en": "Our environment",
+   "bn": "আমাদের পরিবেশ"
+  },
+  "unit.History of Bangladesh": {
+   "en": "History of Bangladesh",
+   "bn": "বাংলাদেশের ইতিহাস"
+  },
+  "unit.Division": {
+   "en": "Division",
+   "bn": "ভাগ"
+  },
+  "unit.Drawing": {
+   "en": "Drawing",
+   "bn": "ছবি আঁকা"
+  },
+  "unit.A day at school": {
+   "en": "A day at school",
+   "bn": "স্কুলের একটি দিন"
+  },
+  "unit.Rivers and seasons": {
+   "en": "Rivers and seasons",
+   "bn": "নদী ও ঋতু"
+  },
+  "unit.Exercise and play": {
+   "en": "Exercise and play",
+   "bn": "ব্যায়াম ও খেলা"
   }
  }
 }

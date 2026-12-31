@@ -1,0 +1,766 @@
+{
+ "note": "Topics of every class except Class 5, which has its own file. They are made up for the prototype and are not the official syllabus. A topic has its lessons, then one revision lesson and one topic test. \"reserveAfter\" lists after which period of the topic a reserve period follows. There are no dates here: the first period of a subject in the year takes its first lesson, the second period its second, and so on, with timetable.json and calendar-2027.json. \"names\" gives the topic of each group in Classes 9 and 10, which share the same periods. Class 10 stops on lastDay, before its selection exam.",
+ "lastDay": { "c10": "2027-10-12" },
+ "classes": {
+  "c1": {
+   "bangla": [
+    {"name": "Listening and speaking", "lessons": 14, "reserveAfter": [7, 16]},
+    {"name": "Vowel letters", "lessons": 13, "reserveAfter": [9]},
+    {"name": "First consonants", "lessons": 14, "reserveAfter": [3, 12]},
+    {"name": "More consonants", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Letters into words", "lessons": 14, "reserveAfter": [2, 11]},
+    {"name": "Vowel signs", "lessons": 12, "reserveAfter": [4, 12]},
+    {"name": "Rhymes to sing", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "Short words", "lessons": 13, "reserveAfter": [8]},
+    {"name": "Short sentences", "lessons": 14, "reserveAfter": [1, 10]},
+    {"name": "Picture stories", "lessons": 9, "reserveAfter": [3]},
+    {"name": "Revision for the annual exam", "lessons": 8, "test": false, "reserveAfter": [1]}
+   ],
+   "english": [
+    {"name": "Hello and goodbye", "lessons": 12, "reserveAfter": [7]},
+    {"name": "The alphabet, A to M", "lessons": 14, "reserveAfter": [2, 11]},
+    {"name": "The alphabet, N to Z", "lessons": 13, "reserveAfter": [4, 11]},
+    {"name": "My body", "lessons": 14, "reserveAfter": [3, 10]},
+    {"name": "Colours", "lessons": 11, "reserveAfter": [1, 10]},
+    {"name": "Numbers one to ten", "lessons": 14, "reserveAfter": [8]},
+    {"name": "My family", "lessons": 12, "reserveAfter": [3, 14]},
+    {"name": "Animals I know", "lessons": 15, "reserveAfter": [11]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "maths": [
+    {"name": "Big and small", "lessons": 11, "reserveAfter": [7]},
+    {"name": "Counting to 10", "lessons": 12, "reserveAfter": [3, 12]},
+    {"name": "Writing numbers", "lessons": 8, "reserveAfter": [7]},
+    {"name": "Adding to 10", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Taking away from 10", "lessons": 10, "reserveAfter": [3, 12]},
+    {"name": "Counting to 20", "lessons": 11, "reserveAfter": [9]},
+    {"name": "Adding to 20", "lessons": 11, "reserveAfter": [5, 13]},
+    {"name": "Taking away from 20", "lessons": 12, "reserveAfter": [9]},
+    {"name": "Shapes around me", "lessons": 8, "reserveAfter": [4]},
+    {"name": "Counting to 50", "lessons": 12, "reserveAfter": [3, 11]},
+    {"name": "Tens and ones", "lessons": 9, "reserveAfter": [6]},
+    {"name": "Coins and notes", "lessons": 15, "reserveAfter": [4, 13]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "science": [
+    {"name": "My body and senses", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Plants around me", "lessons": 13, "reserveAfter": [1, 8, 15]},
+    {"name": "Animals around me", "lessons": 12, "reserveAfter": [9]},
+    {"name": "Sun, rain and wind", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "religion": [
+    {"name": "Being grateful", "lessons": 20, "reserveAfter": [6, 15]},
+    {"name": "Good words", "lessons": 17, "reserveAfter": [1, 8, 16]},
+    {"name": "Respect for parents", "lessons": 19, "reserveAfter": [6, 15]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "arts": [
+    {"name": "Lines and colours", "lessons": 15, "reserveAfter": [6, 14]},
+    {"name": "Songs and claps", "lessons": 10, "reserveAfter": [4, 10]},
+    {"name": "Revision for the annual exam", "lessons": 4, "test": false}
+   ],
+   "health": [
+    {"name": "Washing hands", "lessons": 17, "reserveAfter": [7, 15]},
+    {"name": "Playing together", "lessons": 13, "reserveAfter": [4, 11]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ]
+  },
+  "c2": {
+   "bangla": [
+    {"name": "Letters again", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Vowel signs in words", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Joined letters", "lessons": 12, "reserveAfter": [3, 12]},
+    {"name": "Rhymes of the rain", "lessons": 14, "reserveAfter": [8]},
+    {"name": "My village", "lessons": 12, "reserveAfter": [1, 10]},
+    {"name": "Words with opposites", "lessons": 14, "reserveAfter": [5, 13]},
+    {"name": "Reading short stories", "lessons": 12, "reserveAfter": [6]},
+    {"name": "Writing sentences", "lessons": 15, "reserveAfter": [1, 10]},
+    {"name": "Days and months", "lessons": 13, "reserveAfter": [1, 10]},
+    {"name": "A story to tell", "lessons": 14, "reserveAfter": [4, 13]},
+    {"name": "Revision for the annual exam", "lessons": 4, "test": false}
+   ],
+   "english": [
+    {"name": "My name and age", "lessons": 14, "reserveAfter": [7, 16]},
+    {"name": "Small letters", "lessons": 12, "reserveAfter": [9]},
+    {"name": "Three-letter words", "lessons": 15, "reserveAfter": [4, 13]},
+    {"name": "My classroom", "lessons": 13, "reserveAfter": [3, 10]},
+    {"name": "Fruit and vegetables", "lessons": 14, "reserveAfter": [2, 10]},
+    {"name": "Days of the week", "lessons": 11, "reserveAfter": [3, 13]},
+    {"name": "What I can do", "lessons": 15, "reserveAfter": [9]},
+    {"name": "A short story", "lessons": 11, "reserveAfter": [2, 11]},
+    {"name": "Revision for the annual exam", "lessons": 6, "test": false}
+   ],
+   "maths": [
+    {"name": "Numbers to 100", "lessons": 11, "reserveAfter": [7]},
+    {"name": "Comparing numbers", "lessons": 11, "reserveAfter": [3, 12]},
+    {"name": "Adding two-digit numbers", "lessons": 11, "reserveAfter": [8]},
+    {"name": "Adding with carrying", "lessons": 9, "reserveAfter": [4]},
+    {"name": "Subtracting two-digit numbers", "lessons": 11, "reserveAfter": [3, 12]},
+    {"name": "Subtracting with borrowing", "lessons": 11, "reserveAfter": [8]},
+    {"name": "Equal groups", "lessons": 12, "reserveAfter": [4, 12]},
+    {"name": "Tables of 2 and 5", "lessons": 10, "reserveAfter": [7]},
+    {"name": "Tables of 3 and 4", "lessons": 11, "reserveAfter": [4, 13]},
+    {"name": "Sharing equally", "lessons": 9, "reserveAfter": [8]},
+    {"name": "Length and weight", "lessons": 12, "reserveAfter": [6]},
+    {"name": "Clock and calendar", "lessons": 8, "reserveAfter": [1, 10]},
+    {"name": "Revision for the annual exam", "lessons": 7, "test": false}
+   ],
+   "science": [
+    {"name": "Living and non-living", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "Parts of a plant", "lessons": 13, "reserveAfter": [7, 14]},
+    {"name": "Homes of animals", "lessons": 15, "reserveAfter": [8, 17]},
+    {"name": "Clean water", "lessons": 13, "reserveAfter": [9]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "religion": [
+    {"name": "Telling the truth", "lessons": 15, "reserveAfter": [6, 14]},
+    {"name": "Prayers we know", "lessons": 19, "reserveAfter": [4, 11, 18]},
+    {"name": "Helping at home", "lessons": 17, "reserveAfter": [6, 15]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "arts": [
+    {"name": "Painting with colours", "lessons": 14, "reserveAfter": [6, 14]},
+    {"name": "Rhythm and dance", "lessons": 13, "reserveAfter": [5, 11]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "health": [
+    {"name": "Good food", "lessons": 10, "reserveAfter": [6, 12]},
+    {"name": "Safe on the road", "lessons": 11, "reserveAfter": [8]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ]
+  },
+  "c3": {
+   "bangla": [
+    {"name": "Our flag", "lessons": 9, "reserveAfter": [6]},
+    {"name": "Rhymes and poems", "lessons": 6, "reserveAfter": [2]},
+    {"name": "The honest woodcutter", "lessons": 9, "reserveAfter": [2, 9]},
+    {"name": "The river near home", "lessons": 7},
+    {"name": "Village fair", "lessons": 18, "reserveAfter": [5]},
+    {"name": "Joined letters in words", "lessons": 15, "reserveAfter": [2, 9, 15]},
+    {"name": "A letter to a friend", "lessons": 18, "reserveAfter": [5, 12]},
+    {"name": "The clever fox", "lessons": 16, "reserveAfter": [1, 10]},
+    {"name": "The month of rain", "lessons": 18, "reserveAfter": [1, 9, 18]},
+    {"name": "Writing about a picture", "lessons": 16, "reserveAfter": [7, 16]},
+    {"name": "Revision for the annual exam", "lessons": 5, "test": false}
+   ],
+   "english": [
+    {"name": "All about me", "lessons": 12, "reserveAfter": [7]},
+    {"name": "At home", "lessons": 14, "reserveAfter": [2, 11]},
+    {"name": "My school day", "lessons": 12, "reserveAfter": [4, 13]},
+    {"name": "Animals and birds", "lessons": 15, "reserveAfter": [9]},
+    {"name": "At the market", "lessons": 12, "reserveAfter": [1, 10]},
+    {"name": "Telling the time", "lessons": 14, "reserveAfter": [5, 13]},
+    {"name": "My favourite game", "lessons": 12, "reserveAfter": [6]},
+    {"name": "The weather today", "lessons": 14, "reserveAfter": [1, 10]},
+    {"name": "A trip by boat", "lessons": 12, "reserveAfter": [2, 11]},
+    {"name": "A story in pictures", "lessons": 18, "reserveAfter": [6, 15]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "maths": [
+    {"name": "Numbers to 1,000", "lessons": 10, "reserveAfter": [7]},
+    {"name": "Place value", "lessons": 12, "reserveAfter": [4, 13]},
+    {"name": "Addition with three digits", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Subtraction with three digits", "lessons": 11, "reserveAfter": [3, 13]},
+    {"name": "Tables to 10", "lessons": 9, "reserveAfter": [9]},
+    {"name": "Multiplying by one digit", "lessons": 11, "reserveAfter": [7]},
+    {"name": "Dividing by one digit", "lessons": 10, "reserveAfter": [3, 11]},
+    {"name": "Halves and quarters", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Money", "lessons": 10, "reserveAfter": [3, 12]},
+    {"name": "Length, weight and volume", "lessons": 11, "reserveAfter": [8]},
+    {"name": "Time", "lessons": 9, "reserveAfter": [4]},
+    {"name": "Lines and shapes", "lessons": 9, "reserveAfter": [2, 11]},
+    {"name": "Revision for the annual exam", "lessons": 7, "test": false}
+   ],
+   "science": [
+    {"name": "Living things and their needs", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Plants and their parts", "lessons": 14, "reserveAfter": [2, 11]},
+    {"name": "Animals and their food", "lessons": 12, "reserveAfter": [4, 11]},
+    {"name": "Soil and stones", "lessons": 15, "reserveAfter": [4, 11]},
+    {"name": "Water in our lives", "lessons": 13, "reserveAfter": [1, 10]},
+    {"name": "Air around us", "lessons": 14, "reserveAfter": [6]},
+    {"name": "Light and sound", "lessons": 10, "reserveAfter": [1, 12]},
+    {"name": "Staying healthy", "lessons": 16, "reserveAfter": [11]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "bgs": [
+    {"name": "My family and neighbours", "lessons": 12, "reserveAfter": [6]},
+    {"name": "Our village or town", "lessons": 14, "reserveAfter": [1, 10]},
+    {"name": "Helpers in our community", "lessons": 11, "reserveAfter": [2, 9]},
+    {"name": "Our national symbols", "lessons": 13, "reserveAfter": [3, 11]},
+    {"name": "Good habits at school", "lessons": 11, "reserveAfter": [5]},
+    {"name": "Our country on the map", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "religion": [
+    {"name": "Belief and kindness", "lessons": 20, "reserveAfter": [6, 15]},
+    {"name": "Prayer every day", "lessons": 17, "reserveAfter": [2, 10, 17]},
+    {"name": "Stories of honesty", "lessons": 22, "reserveAfter": [5, 13, 22]},
+    {"name": "Looking after nature", "lessons": 17, "reserveAfter": [8, 17]},
+    {"name": "Revision for the annual exam", "lessons": 6, "test": false}
+   ],
+   "arts": [
+    {"name": "Drawing from nature", "lessons": 16, "reserveAfter": [7, 16]},
+    {"name": "Paper craft", "lessons": 14, "reserveAfter": [6, 13]},
+    {"name": "Folk songs", "lessons": 15, "reserveAfter": [5, 15]},
+    {"name": "Simple acting", "lessons": 10, "reserveAfter": [8]},
+    {"name": "Revision for the annual exam", "lessons": 4, "test": false}
+   ],
+   "health": [
+    {"name": "Exercise for children", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "Clean teeth, clean hands", "lessons": 13, "reserveAfter": [7, 14]},
+    {"name": "Eating well", "lessons": 16, "reserveAfter": [7, 17]},
+    {"name": "Safe play", "lessons": 12, "reserveAfter": [9]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "reading": [
+    {"name": "Reading short texts", "lessons": 12, "reserveAfter": [6, 14]},
+    {"name": "Handwriting", "lessons": 15, "reserveAfter": [7, 13]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ]
+  },
+  "c4": {
+   "bangla": [
+    {"name": "The green land", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Poems of childhood", "lessons": 14, "reserveAfter": [2, 11]},
+    {"name": "The brave farmer", "lessons": 12, "reserveAfter": [4, 13]},
+    {"name": "The mango tree", "lessons": 15, "reserveAfter": [9]},
+    {"name": "A day at the river", "lessons": 12, "reserveAfter": [1, 10]},
+    {"name": "Sentences and punctuation", "lessons": 14, "reserveAfter": [5, 13]},
+    {"name": "The kind doctor", "lessons": 12, "reserveAfter": [6]},
+    {"name": "Writing a diary", "lessons": 14, "reserveAfter": [1, 10]},
+    {"name": "Folk tales", "lessons": 11, "reserveAfter": [2, 11]},
+    {"name": "Describing a place", "lessons": 18, "reserveAfter": [7, 16]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "english": [
+    {"name": "Meeting new friends", "lessons": 14, "reserveAfter": [7, 16]},
+    {"name": "My daily routine", "lessons": 13, "reserveAfter": [9]},
+    {"name": "Our neighbourhood", "lessons": 14, "reserveAfter": [3, 12]},
+    {"name": "Shopping for food", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Hobbies", "lessons": 16, "reserveAfter": [2, 11]},
+    {"name": "The village doctor", "lessons": 13, "reserveAfter": [2, 10]},
+    {"name": "Past and present", "lessons": 13, "reserveAfter": [4, 13]},
+    {"name": "Asking the way", "lessons": 10, "reserveAfter": [7]},
+    {"name": "A letter to my aunt", "lessons": 15, "reserveAfter": [3, 12]},
+    {"name": "The lion and the mouse", "lessons": 9, "reserveAfter": [4]},
+    {"name": "Revision for the annual exam", "lessons": 9, "test": false, "reserveAfter": [2]}
+   ],
+   "maths": [
+    {"name": "Numbers to 100,000", "lessons": 8, "reserveAfter": [6]},
+    {"name": "Adding large numbers", "lessons": 6, "reserveAfter": [3]},
+    {"name": "Subtracting large numbers", "lessons": 8, "reserveAfter": [2]},
+    {"name": "Multiplication", "lessons": 12, "reserveAfter": [9]},
+    {"name": "Long division", "lessons": 15, "reserveAfter": [1, 16]},
+    {"name": "Simple fractions", "lessons": 10, "reserveAfter": [6]},
+    {"name": "Factors and multiples", "lessons": 12, "reserveAfter": [2, 9]},
+    {"name": "First decimals", "lessons": 11, "reserveAfter": [3, 12]},
+    {"name": "Units of measurement", "lessons": 13, "reserveAfter": [8]},
+    {"name": "Angles and triangles", "lessons": 11, "reserveAfter": [2, 10]},
+    {"name": "Time and timetables", "lessons": 12, "reserveAfter": [6]},
+    {"name": "Charts and tables", "lessons": 9, "reserveAfter": [1, 10]},
+    {"name": "Revision for the annual exam", "lessons": 6, "test": false}
+   ],
+   "science": [
+    {"name": "Living things around us", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "Plants and seeds", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Food and digestion", "lessons": 14, "reserveAfter": [3, 12]},
+    {"name": "Soil and crops", "lessons": 13, "reserveAfter": [3, 10]},
+    {"name": "Solid, liquid and gas", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Forces and movement", "lessons": 14, "reserveAfter": [4, 14]},
+    {"name": "The Sun, Earth and Moon", "lessons": 14, "reserveAfter": [7]},
+    {"name": "Weather", "lessons": 10, "reserveAfter": [1, 11]},
+    {"name": "Revision for the annual exam", "lessons": 7, "test": false}
+   ],
+   "bgs": [
+    {"name": "Our environment", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "People and their work", "lessons": 13, "reserveAfter": [8, 15]},
+    {"name": "Festivals of Bangladesh", "lessons": 14, "reserveAfter": [7, 14]},
+    {"name": "Our history in stories", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Roads, rivers and travel", "lessons": 14, "reserveAfter": [4, 14]},
+    {"name": "Safety in a flood", "lessons": 10, "reserveAfter": [9]},
+    {"name": "Revision for the annual exam", "lessons": 5, "test": false}
+   ],
+   "religion": [
+    {"name": "Faith in daily life", "lessons": 20, "reserveAfter": [6, 15]},
+    {"name": "Respect for all", "lessons": 21, "reserveAfter": [2, 10, 17]},
+    {"name": "Good people of the past", "lessons": 17, "reserveAfter": [1, 9, 18]},
+    {"name": "Sharing with others", "lessons": 22, "reserveAfter": [9, 18]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "arts": [
+    {"name": "Still life drawing", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Clay work", "lessons": 14, "reserveAfter": [1, 8, 14]},
+    {"name": "Songs of the seasons", "lessons": 11, "reserveAfter": [7]},
+    {"name": "A class play", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "health": [
+    {"name": "Stretching and running", "lessons": 12, "reserveAfter": [6]},
+    {"name": "A clean home", "lessons": 14, "reserveAfter": [1, 9, 16]},
+    {"name": "First aid", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Being a good friend", "lessons": 15, "reserveAfter": [3, 12]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "reading": [
+    {"name": "Reading with expression", "lessons": 16, "reserveAfter": [7, 15]},
+    {"name": "Writing neatly", "lessons": 11, "reserveAfter": [5, 12]},
+    {"name": "Revision for the annual exam", "lessons": 5, "test": false}
+   ]
+  },
+  "c6": {
+   "bangla": [
+    {"name": "Stories and values", "lessons": 13, "reserveAfter": [7]},
+    {"name": "Poems of nature", "lessons": 14, "reserveAfter": [1, 10]},
+    {"name": "Parts of speech", "lessons": 11, "reserveAfter": [3, 12]},
+    {"name": "Travel writing", "lessons": 14, "reserveAfter": [9]},
+    {"name": "The language movement in stories", "lessons": 11, "reserveAfter": [2, 11]},
+    {"name": "Sentence building", "lessons": 15, "reserveAfter": [7, 15]},
+    {"name": "Folk culture", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "Letters and emails", "lessons": 14, "reserveAfter": [8, 16]},
+    {"name": "Poems of courage", "lessons": 10, "reserveAfter": [9]},
+    {"name": "Writing an essay", "lessons": 15, "reserveAfter": [6, 15]},
+    {"name": "Revision for the annual exam", "lessons": 5, "test": false}
+   ],
+   "english": [
+    {"name": "Greetings around the world", "lessons": 17, "reserveAfter": [6, 15]},
+    {"name": "A new school", "lessons": 15, "reserveAfter": [5, 14]},
+    {"name": "Taking care of ourselves", "lessons": 12, "reserveAfter": [6]},
+    {"name": "Rivers and boats", "lessons": 14, "reserveAfter": [1, 9]},
+    {"name": "The present and the past", "lessons": 17, "reserveAfter": [1, 10, 18]},
+    {"name": "Reading a timetable", "lessons": 14, "reserveAfter": [7, 16]},
+    {"name": "Grandmother's story", "lessons": 17, "reserveAfter": [10]},
+    {"name": "Writing a paragraph", "lessons": 16, "reserveAfter": [1, 11]},
+    {"name": "Holiday plans", "lessons": 16, "reserveAfter": [2, 12]},
+    {"name": "Dialogues", "lessons": 13, "reserveAfter": [4, 14]},
+    {"name": "Revision for the annual exam", "lessons": 7, "test": false}
+   ],
+   "maths": [
+    {"name": "Natural numbers", "lessons": 11, "reserveAfter": [6, 13]},
+    {"name": "Factors and prime numbers", "lessons": 9, "reserveAfter": [7]},
+    {"name": "Ordinary fractions", "lessons": 11, "reserveAfter": [3]},
+    {"name": "Ratio", "lessons": 7, "reserveAfter": [9]},
+    {"name": "Percent and profit", "lessons": 14, "reserveAfter": [12]},
+    {"name": "Whole numbers below zero", "lessons": 13, "reserveAfter": [3, 11]},
+    {"name": "First steps in algebra", "lessons": 14, "reserveAfter": [3, 11]},
+    {"name": "Simple equations", "lessons": 11, "reserveAfter": [4, 13]},
+    {"name": "Basic geometry", "lessons": 14, "reserveAfter": [9]},
+    {"name": "Drawing with instruments", "lessons": 12, "reserveAfter": [1, 10]},
+    {"name": "Data and averages", "lessons": 15, "reserveAfter": [5, 14]},
+    {"name": "Revision for the annual exam", "lessons": 4, "test": false}
+   ],
+   "science": [
+    {"name": "How scientists work", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "The cell", "lessons": 14, "reserveAfter": [8]},
+    {"name": "Plants and their parts at work", "lessons": 14, "reserveAfter": [1, 10]},
+    {"name": "Animals and groups", "lessons": 10, "reserveAfter": [4]},
+    {"name": "Mixtures and solutions", "lessons": 13, "reserveAfter": [1, 10]},
+    {"name": "Measuring", "lessons": 11, "reserveAfter": [4, 12]},
+    {"name": "Force and simple machines", "lessons": 13, "reserveAfter": [8]},
+    {"name": "Heat and light around us", "lessons": 13, "reserveAfter": [2, 11]},
+    {"name": "The Earth and its rocks", "lessons": 17, "reserveAfter": [4, 13]},
+    {"name": "Food and nutrition", "lessons": 10, "reserveAfter": [3, 12]},
+    {"name": "Revision for the annual exam", "lessons": 7, "test": false}
+   ],
+   "bgs": [
+    {"name": "Early Bengal", "lessons": 14, "reserveAfter": [6, 15]},
+    {"name": "Our society", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Children's rights", "lessons": 15, "reserveAfter": [2, 9, 16]},
+    {"name": "The land of Bangladesh", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Work and income", "lessons": 14, "reserveAfter": [4, 14]},
+    {"name": "Bangladesh and South Asia", "lessons": 10, "reserveAfter": [9]},
+    {"name": "Revision for the annual exam", "lessons": 5, "test": false}
+   ],
+   "religion": [
+    {"name": "Foundations of faith", "lessons": 21, "reserveAfter": [7, 16]},
+    {"name": "Worship and meaning", "lessons": 25, "reserveAfter": [2, 11, 18, 25]},
+    {"name": "Lives to learn from", "lessons": 22, "reserveAfter": [7, 16]},
+    {"name": "Honesty and duty", "lessons": 22, "reserveAfter": [1, 10, 19]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "ict": [
+    {"name": "What ICT does", "lessons": 13, "reserveAfter": [7]},
+    {"name": "Parts of a computer", "lessons": 12, "reserveAfter": [1, 9]},
+    {"name": "Writing with a computer", "lessons": 15, "reserveAfter": [2, 9]},
+    {"name": "Using the internet safely", "lessons": 13, "reserveAfter": [1, 10]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "optional": [
+    {"name": "Home gardening", "lessons": 14, "reserveAfter": [7, 15]},
+    {"name": "Caring for plants", "lessons": 16, "reserveAfter": [7, 14]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ]
+  },
+  "c7": {
+   "bangla": [
+    {"name": "Stories of friendship", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "Poems of home", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Sounds and spelling", "lessons": 14, "reserveAfter": [3, 12]},
+    {"name": "A journey by train", "lessons": 11, "reserveAfter": [6]},
+    {"name": "People who served", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Compound words", "lessons": 12, "reserveAfter": [3, 11]},
+    {"name": "Songs of the soil", "lessons": 15, "reserveAfter": [6, 15]},
+    {"name": "Writing applications", "lessons": 13, "reserveAfter": [7, 15]},
+    {"name": "Drama to read", "lessons": 14, "reserveAfter": [9]},
+    {"name": "Summary writing", "lessons": 9, "reserveAfter": [2, 11]},
+    {"name": "Revision for the annual exam", "lessons": 7, "test": false}
+   ],
+   "english": [
+    {"name": "Good manners", "lessons": 17, "reserveAfter": [7, 17]},
+    {"name": "A visit to a museum", "lessons": 17, "reserveAfter": [7, 17]},
+    {"name": "Great women of Bengal", "lessons": 16, "reserveAfter": [8, 17]},
+    {"name": "Climate and us", "lessons": 19, "reserveAfter": [9, 18]},
+    {"name": "Questions and answers", "lessons": 13, "reserveAfter": [6, 15]},
+    {"name": "Reading a graph", "lessons": 18, "reserveAfter": [9, 17]},
+    {"name": "The school magazine", "lessons": 16, "reserveAfter": [6, 15]},
+    {"name": "Writing emails", "lessons": 19, "reserveAfter": [6, 15]},
+    {"name": "Stories with a message", "lessons": 19, "reserveAfter": [3, 12, 21]},
+    {"name": "Speaking to a group", "lessons": 20, "reserveAfter": [9, 18]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "maths": [
+    {"name": "Rational and irrational numbers", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Proportion", "lessons": 12, "reserveAfter": [2, 11]},
+    {"name": "Work and speed", "lessons": 10, "reserveAfter": [6]},
+    {"name": "Profit and loss", "lessons": 13, "reserveAfter": [3, 13]},
+    {"name": "Multiplying in algebra", "lessons": 11, "reserveAfter": [7]},
+    {"name": "Factors in algebra", "lessons": 13, "reserveAfter": [3, 12]},
+    {"name": "Fractions in algebra", "lessons": 12, "reserveAfter": [5, 14]},
+    {"name": "Equations in one unknown", "lessons": 13, "reserveAfter": [9]},
+    {"name": "Parallel lines", "lessons": 10, "reserveAfter": [3, 11]},
+    {"name": "Triangles", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Data and graphs", "lessons": 11, "reserveAfter": [3, 12]},
+    {"name": "Revision for the annual exam", "lessons": 6, "test": false}
+   ],
+   "science": [
+    {"name": "Microbes", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Cells of plants and animals", "lessons": 14, "reserveAfter": [2, 11]},
+    {"name": "Atoms and molecules", "lessons": 11, "reserveAfter": [4]},
+    {"name": "Heat", "lessons": 15, "reserveAfter": [4]},
+    {"name": "Breathing", "lessons": 12, "reserveAfter": [2, 9]},
+    {"name": "Transport in plants", "lessons": 15, "reserveAfter": [1, 8, 15]},
+    {"name": "Light and mirrors", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Electricity", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Changes in matter", "lessons": 13, "reserveAfter": [2, 11]},
+    {"name": "Our environment at risk", "lessons": 15, "reserveAfter": [5, 14]},
+    {"name": "Revision for the annual exam", "lessons": 4, "test": false}
+   ],
+   "bgs": [
+    {"name": "Struggles for freedom", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Culture and diversity", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Family and children", "lessons": 12, "reserveAfter": [2, 9]},
+    {"name": "Elections and citizens", "lessons": 16, "reserveAfter": [2, 11]},
+    {"name": "Climate of Bangladesh", "lessons": 13, "reserveAfter": [4, 15]},
+    {"name": "Population", "lessons": 15, "reserveAfter": [11]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "religion": [
+    {"name": "Belief and action", "lessons": 20, "reserveAfter": [9, 22]},
+    {"name": "Worship in the community", "lessons": 19, "reserveAfter": [9, 16]},
+    {"name": "Teachers of humanity", "lessons": 21, "reserveAfter": [1, 9, 18]},
+    {"name": "Peace and tolerance", "lessons": 17, "reserveAfter": [5, 14]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "ict": [
+    {"name": "ICT in daily life", "lessons": 12, "reserveAfter": [6]},
+    {"name": "Hardware and software", "lessons": 14, "reserveAfter": [1, 9, 16]},
+    {"name": "Working with tables", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Presenting with slides", "lessons": 15, "reserveAfter": [3, 12]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "optional": [
+    {"name": "Soil and seasons", "lessons": 11, "reserveAfter": [6, 12]},
+    {"name": "Growing vegetables", "lessons": 9, "reserveAfter": [7]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ]
+  },
+  "c8": {
+   "bangla": [
+    {"name": "Stories of courage", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Poems of the seasons", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Verbs and tenses", "lessons": 13, "reserveAfter": [3, 12]},
+    {"name": "The art of Bengal", "lessons": 13, "reserveAfter": [7]},
+    {"name": "Letters from history", "lessons": 11, "reserveAfter": [1, 10]},
+    {"name": "Prefixes and suffixes", "lessons": 14, "reserveAfter": [6, 14]},
+    {"name": "A play in one act", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Writing a report", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Modern poems", "lessons": 13, "reserveAfter": [2, 11]},
+    {"name": "Ideas in your own words", "lessons": 16, "reserveAfter": [5, 14]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "english": [
+    {"name": "Traditions of Bangladesh", "lessons": 18, "reserveAfter": [7, 16]},
+    {"name": "Food around the world", "lessons": 14, "reserveAfter": [6, 15]},
+    {"name": "News and media", "lessons": 18, "reserveAfter": [9, 18]},
+    {"name": "Letter writing", "lessons": 16, "reserveAfter": [7, 16]},
+    {"name": "Health and first aid", "lessons": 18, "reserveAfter": [7, 15]},
+    {"name": "Going on a trip", "lessons": 14, "reserveAfter": [4, 12]},
+    {"name": "Changing sentences", "lessons": 17, "reserveAfter": [5, 14]},
+    {"name": "A biography", "lessons": 15, "reserveAfter": [4, 13]},
+    {"name": "Festivals and fairs", "lessons": 21, "reserveAfter": [5, 14, 23]},
+    {"name": "Telling a story", "lessons": 17, "reserveAfter": [9, 18]},
+    {"name": "Revision for the annual exam", "lessons": 6, "test": false}
+   ],
+   "maths": [
+    {"name": "Patterns", "lessons": 11, "reserveAfter": [7]},
+    {"name": "Profit and interest", "lessons": 11, "reserveAfter": [3, 12]},
+    {"name": "Measuring area and volume", "lessons": 11, "reserveAfter": [8]},
+    {"name": "Algebraic formulas", "lessons": 9, "reserveAfter": [4]},
+    {"name": "Factorising", "lessons": 11, "reserveAfter": [3, 12]},
+    {"name": "Algebraic fractions", "lessons": 11, "reserveAfter": [8]},
+    {"name": "Equations in two unknowns", "lessons": 13, "reserveAfter": [4, 12]},
+    {"name": "Sets", "lessons": 10, "reserveAfter": [6]},
+    {"name": "Quadrilaterals", "lessons": 11, "reserveAfter": [3, 12]},
+    {"name": "The theorem of Pythagoras", "lessons": 8, "reserveAfter": [7]},
+    {"name": "Circles", "lessons": 12, "reserveAfter": [6]},
+    {"name": "Statistics", "lessons": 8, "reserveAfter": [1, 10]},
+    {"name": "Revision for the annual exam", "lessons": 7, "test": false}
+   ],
+   "science": [
+    {"name": "Classifying animals", "lessons": 14, "reserveAfter": [7, 16]},
+    {"name": "Cell division and heredity", "lessons": 11, "reserveAfter": [9]},
+    {"name": "Diffusion and osmosis", "lessons": 16, "reserveAfter": [5, 14]},
+    {"name": "Reproduction in plants", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Coordination and secretion", "lessons": 16, "reserveAfter": [2, 11]},
+    {"name": "Structure of the atom", "lessons": 12, "reserveAfter": [2, 10]},
+    {"name": "Chemical reactions around us", "lessons": 13, "reserveAfter": [5, 14]},
+    {"name": "Electric circuits", "lessons": 13, "reserveAfter": [8]},
+    {"name": "Acids, bases and salts", "lessons": 14, "reserveAfter": [1, 10]},
+    {"name": "Space and satellites", "lessons": 15, "reserveAfter": [3, 12]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "bgs": [
+    {"name": "Colonial rule in Bengal", "lessons": 14, "reserveAfter": [7, 16]},
+    {"name": "The Liberation War", "lessons": 11, "reserveAfter": [9]},
+    {"name": "Government of Bangladesh", "lessons": 14, "reserveAfter": [4, 11]},
+    {"name": "Social problems", "lessons": 12, "reserveAfter": [2, 10]},
+    {"name": "Natural disasters", "lessons": 15, "reserveAfter": [6, 16]},
+    {"name": "The United Nations", "lessons": 12, "reserveAfter": [9]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "religion": [
+    {"name": "Faith and conduct", "lessons": 18, "reserveAfter": [6, 15]},
+    {"name": "Meaning of worship", "lessons": 21, "reserveAfter": [4, 12, 19]},
+    {"name": "Exemplary lives", "lessons": 18, "reserveAfter": [3, 11, 20]},
+    {"name": "Service to people", "lessons": 23, "reserveAfter": [10, 19]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "ict": [
+    {"name": "Information and work", "lessons": 14, "reserveAfter": [6, 15]},
+    {"name": "Networks", "lessons": 11, "reserveAfter": [7]},
+    {"name": "Safe and ethical use", "lessons": 15, "reserveAfter": [1, 9]},
+    {"name": "Working with spreadsheets", "lessons": 12, "reserveAfter": [1, 10]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "optional": [
+    {"name": "Farm animals", "lessons": 11, "reserveAfter": [6, 12]},
+    {"name": "Fish and ponds", "lessons": 14, "reserveAfter": [9]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ]
+  },
+  "c9": {
+   "bangla": [
+    {"name": "Prose about roots and home", "lessons": 14, "reserveAfter": [7, 16]},
+    {"name": "Poetry about the river", "lessons": 12, "reserveAfter": [9]},
+    {"name": "Sounds and letters", "lessons": 14, "reserveAfter": [4, 13]},
+    {"name": "Prose about education and people", "lessons": 13, "reserveAfter": [6]},
+    {"name": "Poetry about freedom", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Word formation", "lessons": 11, "reserveAfter": [2, 10]},
+    {"name": "The novel, part one", "lessons": 14, "reserveAfter": [6, 15]},
+    {"name": "Sentences and meaning", "lessons": 12, "reserveAfter": [8]},
+    {"name": "The play, part one", "lessons": 15, "reserveAfter": [2, 11]},
+    {"name": "Paragraph and essay", "lessons": 11, "reserveAfter": [3, 12]},
+    {"name": "Revision for the annual exam", "lessons": 6, "test": false}
+   ],
+   "english": [
+    {"name": "Good citizens", "lessons": 14, "reserveAfter": [6, 15]},
+    {"name": "Pastimes", "lessons": 18, "reserveAfter": [8, 17]},
+    {"name": "Events and festivals", "lessons": 13, "reserveAfter": [6, 15]},
+    {"name": "Being aware", "lessons": 18, "reserveAfter": [8, 16]},
+    {"name": "Tenses in use", "lessons": 18, "reserveAfter": [5, 13]},
+    {"name": "Nature and environment", "lessons": 16, "reserveAfter": [1, 10]},
+    {"name": "Linking words", "lessons": 12, "reserveAfter": [2, 12]},
+    {"name": "Writing a CV", "lessons": 17, "reserveAfter": [8, 17]},
+    {"name": "Reading for the main idea", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Formal letters", "lessons": 18, "reserveAfter": [4, 14]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "maths": [
+    {"name": "Real numbers", "lessons": 11, "reserveAfter": [7]},
+    {"name": "Sets and functions in use", "lessons": 14, "reserveAfter": [3, 12]},
+    {"name": "Algebraic expressions in use", "lessons": 12, "reserveAfter": [5, 14]},
+    {"name": "Exponents and logs", "lessons": 13, "reserveAfter": [10]},
+    {"name": "Equations with one variable", "lessons": 10, "reserveAfter": [4]},
+    {"name": "Lines, angles and triangles", "lessons": 12, "reserveAfter": [1, 10]},
+    {"name": "Practical geometry", "lessons": 11, "reserveAfter": [4, 13]},
+    {"name": "Circles and chords", "lessons": 13, "reserveAfter": [9]},
+    {"name": "Ratios in trigonometry", "lessons": 11, "reserveAfter": [3, 11]},
+    {"name": "Heights and distances", "lessons": 12, "reserveAfter": [7]},
+    {"name": "Statistics and graphs", "lessons": 12, "reserveAfter": [2, 11]},
+    {"name": "Revision for the annual exam", "lessons": 4, "test": false}
+   ],
+   "religion": [
+    {"name": "Sources of guidance", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "Worship and life", "lessons": 12, "reserveAfter": [7, 14]},
+    {"name": "Morality", "lessons": 15, "reserveAfter": [9]},
+    {"name": "Models of character", "lessons": 12, "reserveAfter": [1, 10]},
+    {"name": "Revision for the annual exam", "lessons": 4, "test": false}
+   ],
+   "ict": [
+    {"name": "ICT and our country", "lessons": 15, "reserveAfter": [7, 15]},
+    {"name": "Looking after a computer", "lessons": 15, "reserveAfter": [6, 13]},
+    {"name": "Revision for the annual exam", "lessons": 2, "test": false}
+   ],
+   "career": [
+    {"name": "Knowing my strengths", "lessons": 16, "reserveAfter": [7, 15]},
+    {"name": "Fitness and sport", "lessons": 13, "reserveAfter": [5, 12]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ],
+   "group1": [
+    {"names": {"Science": "Motion", "Humanities": "Why we study history", "Business": "Ideas of business"}, "lessons": 14, "reserveAfter": [7, 16]},
+    {"names": {"Science": "Force", "Humanities": "Early civilisations", "Business": "Starting a business"}, "lessons": 12, "reserveAfter": [9]},
+    {"names": {"Science": "Work, energy and power", "Humanities": "Ancient Bengal", "Business": "Self-employment"}, "lessons": 15, "reserveAfter": [4, 12]},
+    {"names": {"Science": "Pressure", "Humanities": "Rulers of ancient Bengal", "Business": "Types of ownership"}, "lessons": 14, "reserveAfter": [2, 10]},
+    {"names": {"Science": "Heat and temperature", "Humanities": "Medieval Bengal", "Business": "Legal steps of a business"}, "lessons": 16, "reserveAfter": [3, 12]},
+    {"names": {"Science": "Waves and sound", "Humanities": "Life in medieval Bengal", "Business": "A business plan"}, "lessons": 10, "reserveAfter": [2, 11]},
+    {"name": "Revision for the annual exam", "lessons": 6, "test": false}
+   ],
+   "group2": [
+    {"names": {"Science": "What chemistry studies", "Humanities": "What geography studies", "Business": "What accounting is"}, "lessons": 14, "reserveAfter": [6, 15]},
+    {"names": {"Science": "States of matter", "Humanities": "The Earth in space", "Business": "Transactions"}, "lessons": 12, "reserveAfter": [8]},
+    {"names": {"Science": "Structure of matter", "Humanities": "Reading maps", "Business": "Double entry"}, "lessons": 15, "reserveAfter": [2, 9, 16]},
+    {"names": {"Science": "The periodic table", "Humanities": "Inside the Earth", "Business": "The journal"}, "lessons": 13, "reserveAfter": [7]},
+    {"names": {"Science": "Chemical bonds", "Humanities": "The atmosphere", "Business": "The ledger"}, "lessons": 14, "reserveAfter": [3, 13]},
+    {"names": {"Science": "Moles and counting", "Humanities": "Oceans and tides", "Business": "The cash book"}, "lessons": 9, "reserveAfter": [8]},
+    {"name": "Revision for the annual exam", "lessons": 5, "test": false}
+   ],
+   "group3": [
+    {"names": {"Science": "The study of life", "Humanities": "Citizens and the state", "Business": "Finance and business"}, "lessons": 14, "reserveAfter": [7, 16]},
+    {"names": {"Science": "Cells and tissues", "Humanities": "Rights and duties of citizens", "Business": "Sources of finance"}, "lessons": 12, "reserveAfter": [9]},
+    {"names": {"Science": "Cell division", "Humanities": "Forms of government", "Business": "The time value of money"}, "lessons": 15, "reserveAfter": [2, 9, 16]},
+    {"names": {"Science": "Energy for life", "Humanities": "The constitution", "Business": "Risk"}, "lessons": 13, "reserveAfter": [7]},
+    {"names": {"Science": "Food and digestion", "Humanities": "What economics studies", "Business": "Long-term projects"}, "lessons": 14, "reserveAfter": [3, 13]},
+    {"names": {"Science": "Transport in living things", "Humanities": "Demand and supply", "Business": "Shares and bonds"}, "lessons": 9, "reserveAfter": [8]},
+    {"name": "Revision for the annual exam", "lessons": 5, "test": false}
+   ],
+   "group4": [
+    {"names": {"Science": "Bengal before 1971", "Humanities and Business": "Healthy food"}, "lessons": 13, "reserveAfter": [6, 15]},
+    {"names": {"Science": "The Liberation War", "Humanities and Business": "Water and life"}, "lessons": 12, "reserveAfter": [9]},
+    {"names": {"Science": "Land and climate", "Humanities and Business": "Heart and blood"}, "lessons": 14, "reserveAfter": [2, 9, 16]},
+    {"names": {"Science": "Rivers and people", "Humanities and Business": "New life"}, "lessons": 12, "reserveAfter": [8]},
+    {"names": {"Science": "The state and the citizen", "Humanities and Business": "Light and seeing"}, "lessons": 14, "reserveAfter": [4, 14]},
+    {"names": {"Science": "Social change", "Humanities and Business": "Soil and land"}, "lessons": 10, "reserveAfter": [8]},
+    {"name": "Revision for the annual exam", "lessons": 4, "test": false}
+   ],
+   "optional": [
+    {"names": {"Science": "Sets and functions", "Humanities and Business": "Farming in Bangladesh"}, "lessons": 14, "reserveAfter": [6, 15]},
+    {"names": {"Science": "Expressions and polynomials", "Humanities and Business": "Soil and fertiliser"}, "lessons": 10, "reserveAfter": [8]},
+    {"names": {"Science": "Geometry proofs", "Humanities and Business": "Good seeds"}, "lessons": 14, "reserveAfter": [3, 10]},
+    {"names": {"Science": "Geometric drawing", "Humanities and Business": "Growing rice"}, "lessons": 12, "reserveAfter": [1, 9]},
+    {"names": {"Science": "Inequalities", "Humanities and Business": "Vegetables and fruit"}, "lessons": 14, "reserveAfter": [5, 15]},
+    {"names": {"Science": "Infinite series", "Humanities and Business": "Fish farming"}, "lessons": 12, "reserveAfter": [9]},
+    {"name": "Revision for the annual exam", "lessons": 3, "test": false}
+   ]
+  },
+  "c10": {
+   "bangla": [
+    {"name": "Prose about work and honour", "lessons": 11, "reserveAfter": [7]},
+    {"name": "Poetry about hope", "lessons": 13, "reserveAfter": [3, 12]},
+    {"name": "Meaning of words", "lessons": 12, "reserveAfter": [6]},
+    {"name": "Prose about science and people", "lessons": 14, "reserveAfter": [1, 11]},
+    {"name": "Poetry about the motherland", "lessons": 12, "reserveAfter": [4, 13]},
+    {"name": "The novel, part two", "lessons": 13, "reserveAfter": [8]},
+    {"name": "Idioms and expressions", "lessons": 11, "reserveAfter": [1, 9]},
+    {"name": "The play, part two", "lessons": 13, "reserveAfter": [4, 13]},
+    {"name": "Essay and report", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Revision for the SSC exam", "lessons": 8, "test": false, "reserveAfter": [1]}
+   ],
+   "english": [
+    {"name": "People who stand out", "lessons": 16, "reserveAfter": [7, 16]},
+    {"name": "Our heritage", "lessons": 11, "reserveAfter": [7]},
+    {"name": "Unknown places", "lessons": 13, "reserveAfter": [3, 12]},
+    {"name": "Changing the voice", "lessons": 14, "reserveAfter": [6, 15]},
+    {"name": "Pioneers", "lessons": 18, "reserveAfter": [8, 16]},
+    {"name": "Reported speech", "lessons": 12, "reserveAfter": [4, 13]},
+    {"name": "Dreams and goals", "lessons": 18, "reserveAfter": [8, 18]},
+    {"name": "Writing a story", "lessons": 15, "reserveAfter": [8]},
+    {"name": "Describing a graph", "lessons": 24, "reserveAfter": [1, 11, 21]},
+    {"name": "Revision for the SSC exam", "lessons": 3, "test": false}
+   ],
+   "maths": [
+    {"name": "Two equations together", "lessons": 13, "reserveAfter": [7]},
+    {"name": "Finite series", "lessons": 10, "reserveAfter": [1, 10]},
+    {"name": "Similar shapes", "lessons": 15, "reserveAfter": [7, 16]},
+    {"name": "Ratio and proportion in use", "lessons": 11, "reserveAfter": [9]},
+    {"name": "Symmetry", "lessons": 12, "reserveAfter": [5, 14]},
+    {"name": "Area rules and constructions", "lessons": 10, "reserveAfter": [9]},
+    {"name": "Solids and volume", "lessons": 14, "reserveAfter": [5, 13]},
+    {"name": "Trigonometry in use", "lessons": 12, "reserveAfter": [5, 14]},
+    {"name": "Statistics in use", "lessons": 12, "reserveAfter": [8]},
+    {"name": "Revision for the SSC exam", "lessons": 9, "test": false, "reserveAfter": [2]}
+   ],
+   "religion": [
+    {"name": "Living by faith", "lessons": 11, "reserveAfter": [6]},
+    {"name": "Duty to society", "lessons": 12, "reserveAfter": [2, 10]},
+    {"name": "Morality at work", "lessons": 9, "reserveAfter": [3]},
+    {"name": "Models for young people", "lessons": 13, "reserveAfter": [1, 10]},
+    {"name": "Revision for the SSC exam", "lessons": 2, "test": false}
+   ],
+   "ict": [
+    {"name": "My learning with ICT", "lessons": 10, "reserveAfter": [6, 12]},
+    {"name": "Multimedia and graphics", "lessons": 8, "reserveAfter": [6]},
+    {"name": "Revision for the SSC exam", "lessons": 2, "test": false}
+   ],
+   "career": [
+    {"name": "Planning a career", "lessons": 9, "reserveAfter": [6]},
+    {"name": "Health and teamwork", "lessons": 11, "reserveAfter": [2, 9]},
+    {"name": "Revision for the SSC exam", "lessons": 2, "test": false}
+   ],
+   "group1": [
+    {"names": {"Science": "Light", "Humanities": "Bengal under the British", "Business": "Choosing a place"}, "lessons": 9, "reserveAfter": [7]},
+    {"names": {"Science": "Static electricity", "Humanities": "Movements against British rule", "Business": "Managing people"}, "lessons": 13, "reserveAfter": [5, 14]},
+    {"names": {"Science": "Current electricity", "Humanities": "The language movement", "Business": "Marketing"}, "lessons": 11, "reserveAfter": [8]},
+    {"names": {"Science": "Magnetism", "Humanities": "The road to 1971", "Business": "Small industries"}, "lessons": 13, "reserveAfter": [2, 9]},
+    {"names": {"Science": "Modern electronics", "Humanities": "The Liberation War in detail", "Business": "Successful entrepreneurs"}, "lessons": 12, "reserveAfter": [3, 13]},
+    {"names": {"Science": "Physics in medicine", "Humanities": "Building a new country", "Business": "Business ethics"}, "lessons": 11, "reserveAfter": [9]},
+    {"name": "Revision for the SSC exam", "lessons": 4, "test": false}
+   ],
+   "group2": [
+    {"names": {"Science": "Chemical reactions", "Humanities": "Population and settlements", "Business": "The trial balance"}, "lessons": 9, "reserveAfter": [7]},
+    {"names": {"Science": "Chemistry and energy", "Humanities": "Resources and industry", "Business": "The income statement"}, "lessons": 12, "reserveAfter": [5, 14]},
+    {"names": {"Science": "Acids and bases", "Humanities": "The land of Bangladesh in maps", "Business": "The balance sheet"}, "lessons": 11, "reserveAfter": [9]},
+    {"names": {"Science": "Metals and minerals", "Humanities": "Transport and trade", "Business": "Cost accounts"}, "lessons": 14, "reserveAfter": [4, 11]},
+    {"names": {"Science": "Fossil fuels", "Humanities": "Living with disasters", "Business": "Family accounts"}, "lessons": 11, "reserveAfter": [4]},
+    {"names": {"Science": "Chemistry in daily life", "Humanities": "Environment and balance", "Business": "Accounts of a small shop"}, "lessons": 16, "reserveAfter": [2, 12]},
+    {"name": "Revision for the SSC exam", "lessons": 2, "test": false}
+   ],
+   "group3": [
+    {"names": {"Science": "Gas exchange", "Humanities": "Parliament and government", "Business": "Banks and their work"}, "lessons": 10, "reserveAfter": [7]},
+    {"names": {"Science": "Excretion", "Humanities": "Local government", "Business": "The central bank"}, "lessons": 12, "reserveAfter": [4, 13]},
+    {"names": {"Science": "Movement and support", "Humanities": "Elections", "Business": "Opening an account"}, "lessons": 10, "reserveAfter": [6]},
+    {"names": {"Science": "Coordination", "Humanities": "Production", "Business": "Loans"}, "lessons": 12, "reserveAfter": [1, 8]},
+    {"names": {"Science": "Reproduction", "Humanities": "Money and banks", "Business": "Cheques and cards"}, "lessons": 10, "reserveAfter": [2, 12]},
+    {"names": {"Science": "Heredity", "Humanities": "National income", "Business": "Digital banking"}, "lessons": 12, "reserveAfter": [9]},
+    {"name": "Revision for the SSC exam", "lessons": 3, "test": false}
+   ],
+   "group4": [
+    {"names": {"Science": "Population and progress", "Humanities and Business": "Acids at home"}, "lessons": 9, "reserveAfter": [9]},
+    {"names": {"Science": "The economy of Bangladesh", "Humanities and Business": "Clothes and fibres"}, "lessons": 11, "reserveAfter": [11]},
+    {"names": {"Science": "Social problems and answers", "Humanities and Business": "Science and disasters"}, "lessons": 9, "reserveAfter": [8]},
+    {"names": {"Science": "Women in society", "Humanities and Business": "Force in daily life"}, "lessons": 12, "reserveAfter": [4, 11]},
+    {"names": {"Science": "Bangladesh and its neighbours", "Humanities and Business": "Electricity at home"}, "lessons": 11, "reserveAfter": [5]},
+    {"names": {"Science": "Working with other countries", "Humanities and Business": "Science and technology"}, "lessons": 12, "reserveAfter": [1, 10]},
+    {"name": "Revision for the SSC exam", "lessons": 3, "test": false}
+   ],
+   "optional": [
+    {"names": {"Science": "Angles and radians", "Humanities and Business": "Poultry and cattle"}, "lessons": 11, "reserveAfter": [7]},
+    {"names": {"Science": "Powers and logarithms", "Humanities and Business": "Farm tools"}, "lessons": 12, "reserveAfter": [3, 12]},
+    {"names": {"Science": "Binomial expansion", "Humanities and Business": "Plant diseases"}, "lessons": 10, "reserveAfter": [6]},
+    {"names": {"Science": "Coordinate geometry", "Humanities and Business": "Forests and trees"}, "lessons": 12, "reserveAfter": [1, 8]},
+    {"names": {"Science": "Vectors in a plane", "Humanities and Business": "Farm cooperatives"}, "lessons": 9, "reserveAfter": [2]},
+    {"names": {"Science": "Probability", "Humanities and Business": "Climate and farming"}, "lessons": 14, "reserveAfter": [1, 11]},
+    {"name": "Revision for the SSC exam", "lessons": 3, "test": false}
+   ]
+  }
+ }
+}

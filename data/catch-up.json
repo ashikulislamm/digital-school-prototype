@@ -102,7 +102,7 @@
     }
    ],
    "cost": {
-    "reservePeriods": 0,
+    "reservePeriods": 1,
     "testMovesBySchoolDays": 0,
     "extraLoadToday": 1
    },
@@ -111,7 +111,55 @@
     "Academic coordinator"
    ],
    "note": "Arts gets a Mathematics period back on Wednesday 5 May, period 1.",
-   "backOnPlanBy": "2027-05-05"
+   "backOnPlanBy": "2027-05-05",
+   "changes": [
+    {
+     "id": "L0333",
+     "title": "Mixed numbers",
+     "from": {
+      "date": "2027-04-15",
+      "period": 3
+     },
+     "to": {
+      "date": "2027-04-19",
+      "period": 2
+     }
+    },
+    {
+     "id": "L0340",
+     "title": "Fraction word problems",
+     "from": {
+      "date": "2027-04-18",
+      "period": 4
+     },
+     "to": {
+      "date": "2027-04-19",
+      "period": 5
+     }
+    },
+    {
+     "id": "L0347",
+     "title": "Music and rhythm: lesson 5",
+     "from": {
+      "date": "2027-04-19",
+      "period": 5
+     },
+     "to": {
+      "date": "2027-05-05",
+      "period": 1
+     }
+    }
+   ],
+   "asRecording": [
+    {
+     "id": "L0344",
+     "date": "2027-04-19"
+    }
+   ],
+   "taughtLater": [],
+   "reservePeriodsUsed": [
+    "L0415"
+   ]
   },
   {
    "id": "C",
@@ -142,7 +190,30 @@
     "Academic coordinator",
     "Exam controller"
    ],
-   "backOnPlanBy": "2027-06-02"
+   "backOnPlanBy": "2027-06-02",
+   "changes": [
+    {
+     "id": "L0333",
+     "title": "Mixed numbers",
+     "from": {
+      "date": "2027-04-15",
+      "period": 3
+     },
+     "to": {
+      "date": "2027-04-19",
+      "period": 2
+     }
+    }
+   ],
+   "asRecording": [],
+   "taughtLater": [
+    "L0340",
+    "L0344"
+   ],
+   "reservePeriodsUsed": [
+    "L0415",
+    "L0475"
+   ]
   }
  ]
 }

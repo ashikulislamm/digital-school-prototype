@@ -98,7 +98,8 @@
     "1/8",
     "3/4"
    ],
-   "answer": "3/4"
+   "answer": "3/4",
+   "textBn": "1/2 + 1/4 = কত?"
   },
   {
    "id": "q1b",
@@ -162,7 +163,8 @@
     "9/4",
     "9/12"
    ],
-   "answer": "9/12"
+   "answer": "9/12",
+   "textBn": "কোন ভগ্নাংশটি 3/4-এর সমান?"
   },
   {
    "id": "q2c",
@@ -188,7 +190,8 @@
    "skill": "Fraction of a number",
    "marks": 2,
    "text": "What is 3/4 of 20?",
-   "answer": "15"
+   "answer": "15",
+   "textBn": "20-এর 3/4 অংশ কত?"
   },
   {
    "id": "q3b",
@@ -238,7 +241,8 @@
    "skill": "Comparing fractions",
    "marks": 2,
    "text": "5/8 is greater than 3/4.",
-   "answer": "False"
+   "answer": "False",
+   "textBn": "5/8 ভগ্নাংশটি 3/4-এর চেয়ে বড়।"
   },
   {
    "id": "q5a",
@@ -255,7 +259,8 @@
     "12/18"
    ],
    "answer": "2/3",
-   "note": "Other options may be equal in value; only one is in simplest form."
+   "note": "Other options may be equal in value; only one is in simplest form.",
+   "textBn": "12/18-কে লঘিষ্ঠ আকারে লিখলে কত হয়?"
   },
   {
    "id": "q5b",
@@ -311,7 +316,9 @@
    "marks": 2,
    "text": "Write 3 2/5 as an improper fraction.",
    "answer": "17/5",
-   "hint": "Write it like 7/2"
+   "hint": "Write it like 7/2",
+   "textBn": "3 2/5-কে অপ্রকৃত ভগ্নাংশে লেখো।",
+   "hintBn": "৭/২-এর মতো করে লেখো"
   },
   {
    "id": "q6c",
@@ -336,7 +343,9 @@
    "guide": [
     "Writes the correct subtraction: 2 marks",
     "Gets the correct answer in simplest form: 2 marks"
-   ]
+   ],
+   "textBn": "রিনার কাছে 3/4 মিটার ফিতা আছে। সে 1/4 মিটার ব্যবহার করে। কতটুকু ফিতা বাকি থাকে? হিসাব দেখাও।",
+   "answerBn": "1/2 মিটার"
   },
   {
    "id": "q7b",
@@ -378,7 +387,9 @@
    "guide": [
     "Uses the same-sized whole for both: 2 marks",
     "Explains that the parts cover the same amount: 2 marks"
-   ]
+   ],
+   "textBn": "1/2 ও 2/4 কেন একই পরিমাণ, ব্যাখ্যা করো। চাইলে একটি ছবির বর্ণনা দিতে পারো।",
+   "answerBn": "দেখায় যে দুটিই সমান আকারের একটি পূর্ণ জিনিসের একই পরিমাণ অংশ"
   },
   {
    "id": "q8b",
@@ -413,10 +424,10 @@
   {
    "studentId": "s01",
    "questionIds": [
-    "q1a",
-    "q4c",
+    "q1b",
+    "q4a",
     "q2a",
-    "q5a",
+    "q5b",
     "q6a",
     "q3b",
     "q7c",

@@ -4297,7 +4297,8 @@
    "lesson": 9,
    "title": "Mixed numbers",
    "kind": "lesson",
-   "status": "missed"
+   "status": "missed",
+   "recordingMinutes": 39
   },
   {
    "id": "L0334",
@@ -4387,7 +4388,8 @@
    "lesson": 10,
    "title": "Fraction word problems",
    "kind": "lesson",
-   "status": "missed"
+   "status": "missed",
+   "recordingMinutes": 39
   },
   {
    "id": "L0341",
@@ -4425,7 +4427,8 @@
    "lesson": 12,
    "title": "Water: lesson 12",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 34
   },
   {
    "id": "L0344",
@@ -4437,7 +4440,8 @@
    "lesson": 11,
    "title": "Fractions: revision",
    "kind": "revision",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 37
   },
   {
    "id": "L0345",
@@ -4449,7 +4453,8 @@
    "lesson": 8,
    "title": "Food and health: lesson 8",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 40
   },
   {
    "id": "L0346",
@@ -4461,7 +4466,8 @@
    "lesson": 6,
    "title": "Letters and applications: lesson 6",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 36
   },
   {
    "id": "L0347",
@@ -4473,7 +4479,8 @@
    "lesson": 5,
    "title": "Music and rhythm: lesson 5",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 39
   },
   {
    "id": "L0348",
@@ -4485,7 +4492,8 @@
    "lesson": 12,
    "title": "Reading aloud: lesson 12",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 35
   },
   {
    "id": "L0349",
@@ -4497,7 +4505,8 @@
    "lesson": 13,
    "title": "Water: revision",
    "kind": "revision",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 38
   },
   {
    "id": "L0350",
@@ -4509,7 +4518,8 @@
    "lesson": 11,
    "title": "Prayer and practice: lesson 11",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 34
   },
   {
    "id": "L0351",
@@ -4521,7 +4531,8 @@
    "lesson": 7,
    "title": "Work and economy: lesson 7",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 37
   },
   {
    "id": "L0352",
@@ -4569,7 +4580,8 @@
    "lesson": 1,
    "title": "Decimals: lesson 1",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 35
   },
   {
    "id": "L0356",
@@ -4581,7 +4593,8 @@
    "lesson": 9,
    "title": "Food and health: lesson 9",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 38
   },
   {
    "id": "L0357",
@@ -4593,7 +4606,8 @@
    "lesson": 8,
    "title": "Work and economy: lesson 8",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 34
   },
   {
    "id": "L0358",
@@ -4617,7 +4631,8 @@
    "lesson": 7,
    "title": "Letters and applications: lesson 7",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 40
   },
   {
    "id": "L0360",
@@ -4629,7 +4644,8 @@
    "lesson": 10,
    "title": "Club activities: lesson 10",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 36
   },
   {
    "id": "L0361",
@@ -4641,7 +4657,8 @@
    "lesson": 9,
    "title": "Work and economy: lesson 9",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 39
   },
   {
    "id": "L0362",
@@ -4653,7 +4670,8 @@
    "lesson": 10,
    "title": "Food and health: lesson 10",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 35
   },
   {
    "id": "L0363",
@@ -4665,7 +4683,8 @@
    "lesson": 2,
    "title": "Decimals: lesson 2",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 38
   },
   {
    "id": "L0364",
@@ -4677,7 +4696,8 @@
    "lesson": 8,
    "title": "Letters and applications: lesson 8",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 34
   },
   {
    "id": "L0365",
@@ -4689,7 +4709,8 @@
    "lesson": 2,
    "title": "Clean habits: lesson 2",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 37
   },
   {
    "id": "L0366",
@@ -4701,7 +4722,8 @@
    "lesson": 12,
    "title": "Prayer and practice: lesson 12",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 40
   },
   {
    "id": "L0367",
@@ -4713,7 +4735,8 @@
    "lesson": 6,
    "title": "Music and rhythm: lesson 6",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 36
   },
   {
    "id": "L0368",
@@ -4725,7 +4748,8 @@
    "lesson": 9,
    "title": "Letters and applications: lesson 9",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 39
   },
   {
    "id": "L0369",
@@ -4737,7 +4761,8 @@
    "lesson": 11,
    "title": "Food and health: lesson 11",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 35
   },
   {
    "id": "L0370",
@@ -4785,7 +4810,8 @@
    "lesson": 1,
    "title": "Air: lesson 1",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 40
   },
   {
    "id": "L0374",
@@ -4809,7 +4835,8 @@
    "lesson": 12,
    "title": "Food and health: lesson 12",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 39
   },
   {
    "id": "L0376",
@@ -4821,7 +4848,8 @@
    "lesson": 10,
    "title": "Letters and applications: lesson 10",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 35
   },
   {
    "id": "L0377",
@@ -4833,7 +4861,8 @@
    "lesson": 7,
    "title": "Music and rhythm: lesson 7",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 38
   },
   {
    "id": "L0378",
@@ -4845,7 +4874,8 @@
    "lesson": 13,
    "title": "Reading aloud: lesson 13",
    "kind": "lesson",
-   "status": "planned"
+   "status": "planned",
+   "recordingMinutes": 34
   },
   {
    "id": "L0379",

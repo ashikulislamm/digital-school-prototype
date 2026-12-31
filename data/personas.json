@@ -2,20 +2,26 @@
  {
   "id": "student",
   "role": "Student",
+  "roleBn": "শিক্ষার্থী",
   "name": "Tuli Akter",
+  "nameBn": "তুলি আক্তার",
   "detail": "Class 5, roll 7",
   "studentId": "s07",
   "home": "/student",
-  "device": "phone"
+  "device": "phone",
+  "username": "c5-07"
  },
  {
   "id": "guardian",
   "role": "Guardian",
+  "roleBn": "অভিভাবক",
   "name": "Salma Khatun",
+  "nameBn": "সালমা খাতুন",
   "detail": "Tuli's mother",
   "studentId": "s07",
   "home": "/guardian",
-  "device": "phone"
+  "device": "phone",
+  "username": "salma.khatun"
  },
  {
   "id": "teacher",
@@ -24,7 +30,10 @@
   "detail": "Mathematics, Classes 4 to 6",
   "teacherId": "t01",
   "home": "/teacher",
-  "device": "laptop"
+  "device": "laptop",
+  "username": "farhana.kabir",
+  "nameBn": "ফারহানা কবির",
+  "roleBn": "শিক্ষক"
  },
  {
   "id": "coordinator",
@@ -32,7 +41,10 @@
   "name": "Imtiaz Rahim",
   "detail": "Approves plans and catch-up choices",
   "home": "/office",
-  "device": "laptop"
+  "device": "laptop",
+  "username": "imtiaz.rahim",
+  "nameBn": "ইমতিয়াজ রহিম",
+  "roleBn": "একাডেমিক সমন্বয়কারী"
  },
  {
   "id": "examController",
@@ -40,6 +52,31 @@
   "name": "Shirin Sultana",
   "detail": "Approves papers and results",
   "home": "/exams",
-  "device": "laptop"
+  "device": "laptop",
+  "username": "shirin.sultana",
+  "nameBn": "শিরিন সুলতানা",
+  "roleBn": "পরীক্ষা নিয়ন্ত্রক"
+ },
+ {
+  "id": "admin",
+  "role": "System administrator",
+  "name": "Rashed Mahmud",
+  "detail": "Admission and accounts",
+  "home": "/admin",
+  "device": "laptop",
+  "username": "rashed.mahmud",
+  "nameBn": "রাশেদ মাহমুদ",
+  "roleBn": "সিস্টেম প্রশাসক"
+ },
+ {
+  "id": "safeguarding",
+  "role": "Safeguarding focal person",
+  "name": "Laila Arzu",
+  "detail": "Reads every concern",
+  "home": "/safety",
+  "device": "laptop",
+  "username": "laila.arzu",
+  "nameBn": "লায়লা আরজু",
+  "roleBn": "সুরক্ষা ফোকাল পারসন"
  }
 ]

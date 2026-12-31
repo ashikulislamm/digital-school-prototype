@@ -2,7 +2,9 @@
 
 Eight scenes tell one story. Together they take about 12 minutes to present. Each step names the person, the screen, the action and what must be visible afterwards. The Playwright tests follow these steps.
 
-"Switch to" means using the demo panel. The clock only changes where a scene or action says so.
+The scenes are for the presenter. In the app itself nothing shows that they exist. The panel with the scenes and people opens with the H key. "Switch to" means choosing a person there, or signing out and in again. The clock only changes where a scene or action says so.
+
+Without the panel, the app starts on a normal school day: Monday 12 April, 09:40.
 
 ## Scene 1. Plan the year
 
@@ -59,9 +61,9 @@ Wednesday 21 April, 14:30. Starts as Farhana.
 
 Thursday 22 April, 10:28. Starts as Tuli.
 
-1. `/student`: the test starts at 10:30. Selects **Start the test**. Clock: 10:30.
-2. `/student/exam`: answers questions 1 to 3.
-3. The presenter turns off the internet in the demo panel. *Shows: "No internet. Your answers are safe. Keep going."* Tuli answers question 4. The internet returns. *Shows: "Back online. All answers are saved."*
+1. `/student`: the test starts at 10:30. Selects **Go to the test**.
+2. `/student/exam`: reads the rules and selects **Start the test**. Clock: 10:30. Answers questions 1 to 3.
+3. The presenter turns off the internet in the presenter's panel. *Shows: "No internet. Your answers are safe. Keep going."* Tuli answers question 4. The internet returns. *Shows: "Back online. All answers are saved."*
 4. The presenter can select **Fill in Tuli's answers** to save time.
 5. Selects **Finish the test**. Clock: 10:52. *Shows: "Test finished".*
 
@@ -89,11 +91,27 @@ Monday 26 April, 20:15. Starts as Imtiaz.
 5. Switch to Salma, `/guardian/messages`. *Shows: the closure SMS.*
 6. Switch to Farhana, `/teacher/calendar`. *Shows: her changed periods, with a button to confirm them.*
 
+## On any day
+
+These also run from start to finish. `tests/walkthrough/real-school.spec.ts` follows them.
+
+| Person | What they do | Who sees it |
+|---|---|---|
+| Farhana | Finishes a lesson as "Partly done", and chooses a new date in Catch-up | Imtiaz approves it. The calendars of Tuli and Salma change. |
+| Farhana | Starts the next class and corrects the attendance | Salma sees that Tuli was absent |
+| Farhana | Reports an absence for any school day | Imtiaz gets a message; the classes show the substitute |
+| Tuli | Joins the next class, answers "Did you understand?" and does the homework | Salma |
+| Tuli | Reports a concern in a class | Only Laila, who writes a note and closes it |
+| Shirin | Gives Tuli a date for a missed test | Tuli, in Results and in the calendar |
+| Imtiaz | Moves a lesson and locks its date | Everyone |
+| Rashed | Accepts a child, asks for a missing paper, blocks an account | The new account is in the list. A blocked account cannot sign in. |
+| Everyone with a calendar | Saves the year as a PDF | |
+
 ## Free exploration
 
 People will click outside the script. These must also work at any time:
 
-- Changing person, language or scene in the demo panel
+- Signing out and in as another person, or changing person, language or day in the presenter's panel
 - Opening any item in any menu
 - Browsing any month, class, teacher or lesson
 - Going back with the browser button

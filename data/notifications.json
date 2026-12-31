@@ -17,7 +17,9 @@
   "body": "Today: Adding like fractions",
   "link": "/student/class",
   "channel": "app",
-  "showWhen": null
+  "showWhen": null,
+  "titleBn": "গণিত ক্লাস ০৯:৪৫-এ শুরু",
+  "bodyBn": "আজ: সমহর ভগ্নাংশের যোগ"
  },
  {
   "id": "n3",
@@ -27,7 +29,9 @@
   "body": "She joined Mathematics at 09:44.",
   "link": "/guardian",
   "channel": "app",
-  "showWhen": "mathsClass is live or done"
+  "showWhen": "mathsClass is live or done",
+  "titleBn": "তুলি ক্লাসে আছে",
+  "bodyBn": "০৯:৪৪-এ গণিত ক্লাসে যোগ দিয়েছে।"
  },
  {
   "id": "n4",
@@ -47,7 +51,9 @@
   "body": "Your teacher is away. The new time will show here.",
   "link": "/student",
   "channel": "app",
-  "showWhen": "absenceReported"
+  "showWhen": "absenceReported",
+  "titleBn": "আজ গণিত ক্লাস হবে না",
+  "bodyBn": "শিক্ষক আজ নেই। নতুন সময় এখানে দেখা যাবে।"
  },
  {
   "id": "n6",
@@ -77,7 +83,9 @@
   "body": "It is now on Thursday 22 April at 10:30.",
   "link": "/student/calendar",
   "channel": "app",
-  "showWhen": "catchupStatus is approved and catchupChoice is A"
+  "showWhen": "catchupStatus is approved and catchupChoice is A",
+  "titleBn": "ভগ্নাংশের পরীক্ষার তারিখ বদলেছে",
+  "bodyBn": "নতুন তারিখ বৃহস্পতিবার ২২ এপ্রিল, ১০:৩০।"
  },
  {
   "id": "n9",
@@ -87,7 +95,9 @@
   "body": "Sent by SMS",
   "link": "/guardian/messages",
   "channel": "sms",
-  "showWhen": "catchupStatus is approved and catchupChoice is A"
+  "showWhen": "catchupStatus is approved and catchupChoice is A",
+  "titleBn": "ডিজিটাল স্কুল: তুলির ভগ্নাংশের পরীক্ষা এখন ২২ এপ্রিল, বৃহস্পতিবার, ১০:৩০-এ।",
+  "bodyBn": "এসএমএসে পাঠানো"
  },
  {
   "id": "n10",
@@ -107,7 +117,9 @@
   "body": "30 minutes, 8 questions, 20 marks",
   "link": "/student/exam",
   "channel": "app",
-  "showWhen": null
+  "showWhen": null,
+  "titleBn": "তোমার পরীক্ষা ১০:৩০-এ শুরু",
+  "bodyBn": "৩০ মিনিট, ৮টি প্রশ্ন, ২০ নম্বর"
  },
  {
   "id": "n12",
@@ -137,7 +149,9 @@
   "body": "See your marks and practice.",
   "link": "/student/results",
   "channel": "app",
-  "showWhen": "marksStatus is published"
+  "showWhen": "marksStatus is published",
+  "titleBn": "তোমার ভগ্নাংশ পরীক্ষার ফলাফল এসেছে",
+  "bodyBn": "তোমার নম্বর ও অনুশীলন দেখো।"
  },
  {
   "id": "n15",
@@ -147,7 +161,9 @@
   "body": "See her marks and the teacher's comment.",
   "link": "/guardian/results",
   "channel": "app",
-  "showWhen": "marksStatus is published"
+  "showWhen": "marksStatus is published",
+  "titleBn": "তুলির ভগ্নাংশ পরীক্ষার ফলাফল এসেছে",
+  "bodyBn": "নম্বর ও শিক্ষকের মন্তব্য দেখুন।"
  },
  {
   "id": "n16",
@@ -167,7 +183,9 @@
   "body": "Classes restart on Sunday 2 May. Your routine is updated.",
   "link": "/student/calendar",
   "channel": "app",
-  "showWhen": "closureStatus is published"
+  "showWhen": "closureStatus is published",
+  "titleBn": "২৮ ও ২৯ এপ্রিল স্কুল বন্ধ",
+  "bodyBn": "২ মে রবিবার থেকে আবার ক্লাস শুরু। রুটিন হালনাগাদ হয়েছে।"
  },
  {
   "id": "n18",

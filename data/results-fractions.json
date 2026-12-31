@@ -190,19 +190,30 @@
    {
     "text": "Write 1 1/2 as an improper fraction.",
     "answer": "3/2",
-    "explain": "1 is 2 halves. 2 halves and 1 half make 3 halves."
+    "explain": "1 is 2 halves. 2 halves and 1 half make 3 halves.",
+    "textBn": "1 1/2-কে অপ্রকৃত ভগ্নাংশে লেখো।",
+    "explainBn": "1 মানে 2টি অর্ধেক। 2টি আর 1টি মিলে 3টি অর্ধেক।"
    },
    {
     "text": "Write 2 1/3 as an improper fraction.",
     "answer": "7/3",
-    "explain": "2 is 6 thirds. 6 thirds and 1 third make 7 thirds."
+    "explain": "2 is 6 thirds. 6 thirds and 1 third make 7 thirds.",
+    "textBn": "2 1/3-কে অপ্রকৃত ভগ্নাংশে লেখো।",
+    "explainBn": "2 মানে 6টি এক-তৃতীয়াংশ। 6টি আর 1টি মিলে 7টি এক-তৃতীয়াংশ।"
    },
    {
     "text": "Write 3 3/4 as an improper fraction.",
     "answer": "15/4",
-    "explain": "3 is 12 quarters. 12 quarters and 3 quarters make 15 quarters."
+    "explain": "3 is 12 quarters. 12 quarters and 3 quarters make 15 quarters.",
+    "textBn": "3 3/4-কে অপ্রকৃত ভগ্নাংশে লেখো।",
+    "explainBn": "3 মানে 12টি এক-চতুর্থাংশ। 12টি আর 3টি মিলে 15টি এক-চতুর্থাংশ।"
    }
-  ]
+  ],
+  "teacherCommentBn": "হিসাব পরিষ্কার ও সুন্দর। মিশ্র ভগ্নাংশকে অপ্রকৃত ভগ্নাংশে বদলানো অনুশীলন করো।",
+  "helpAtHome": {
+   "en": "Ask Tuli to turn 1 1/2 into halves.",
+   "bn": "তুলিকে জিজ্ঞেস করুন, 1 1/2-এর মধ্যে কয়টি অর্ধেক আছে।"
+  }
  },
  "termSoFar": [
   {
@@ -236,5 +247,9 @@
    "tests": 61
   }
  ],
- "termNote": "Continuous is out of 30 and tests are out of 70."
+ "termNote": "Continuous is out of 30 and tests are out of 70.",
+ "termOutOf": {
+  "continuous": 30,
+  "tests": 70
+ }
 }

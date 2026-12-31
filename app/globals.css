@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+/* Only the names in design/tokens.css can be used as classes. */
+@theme inline {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-page: var(--page);
+  --color-paper: var(--paper);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-on-dark: var(--on-dark);
+  --color-board: var(--board);
+  --color-board-deep: var(--board-deep);
+  --color-board-tint: var(--board-tint);
+  --color-marigold: var(--marigold);
+  --color-marigold-tint: var(--marigold-tint);
+  --color-marigold-ink: var(--marigold-ink);
+  --color-red: var(--red);
+  --color-red-tint: var(--red-tint);
+  --color-blue: var(--blue);
+  --color-blue-tint: var(--blue-tint);
+  --color-plum: var(--plum);
+  --color-plum-tint: var(--plum-tint);
+
+  --font-*: initial;
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+
+  --text-*: initial;
+  --text-sm: var(--text-sm);
+  --text-base: var(--text-base);
+  --text-lg: var(--text-lg);
+  --text-xl: var(--text-xl);
+  --text-2xl: var(--text-2xl);
+  --text-3xl: var(--text-3xl);
+
+  --radius-*: initial;
+  --radius-cell: var(--r-cell);
+  --radius-control: var(--r-control);
+  --radius-sheet: var(--r-sheet);
+
+  --shadow-*: initial;
+  --shadow-float: var(--shadow-float);
+
+  --spacing: var(--s1);
+  --spacing-tap: var(--tap);
+  /* Student and guardian screens: two columns from tablet, a side bar from laptop. */
+  --breakpoint-tablet: 720px;
+  --breakpoint-desk: 900px;
+  --breakpoint-laptop: 1024px;
+  /* The widest that content gets, on every screen. */
+  --container-page: 1440px;
+}
+
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+  body {
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: var(--leading-body);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: var(--leading-title);
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  /* The year on paper: it is only in the page while it prints. */
+  .print-sheet {
+    display: none;
+    print-color-adjust: exact;
+  }
+  @media print {
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+    body:has(> .print-sheet) {
+      background: var(--paper);
+    }
+    /* Stronger than the layout classes of the screen itself. */
+    body:has(> .print-sheet) > *:not(.print-sheet) {
+      display: none !important;
+    }
+    .print-sheet {
+      display: block;
+    }
+  }
+  /* The plan changed: only the ticks that differ move or change colour. */
+  .ribbon-tick {
+    transition: x var(--move), y var(--move), height var(--move), fill var(--move);
+  }
+}

@@ -1106,7 +1106,7 @@
    "date": "2027-06-03",
    "day": "Thu",
    "type": "holiday",
-   "label": "School holiday (demo)",
+   "label": "School holiday",
    "provisional": false
   },
   {
@@ -1841,7 +1841,7 @@
    "date": "2027-09-16",
    "day": "Thu",
    "type": "holiday",
-   "label": "School holiday (demo)",
+   "label": "School holiday",
    "provisional": false
   },
   {

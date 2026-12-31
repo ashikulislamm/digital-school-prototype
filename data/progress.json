@@ -633,6 +633,16 @@
    "slack": 1,
    "reserveLeft": 1,
    "status": "on-time"
+  },
+  "afterPlanBApproved": {
+   "slack": 2,
+   "reserveLeft": 2,
+   "status": "on-time"
+  },
+  "afterClosure": {
+   "slack": -1,
+   "reserveLeft": 0,
+   "status": "behind"
   }
  }
 }

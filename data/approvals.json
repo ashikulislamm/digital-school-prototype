@@ -1,5 +1,5 @@
 {
- "note": "Items that make the queue look real. Story items (year plan, catch-up plan, exam paper, results, closure) are added by the story state, not listed here.",
+ "note": "Items that make the queue look real. Story items (year plan, catch-up plan, exam paper, results, closure) are added by the story state, not listed here. \"scenes\" lists where an item fits the date.",
  "items": [
   {
    "id": "ap1",
@@ -7,7 +7,10 @@
    "title": "Class 7 Science: extra class on Tuesday 20 April, period 7",
    "waiting": "1 day",
    "forPersona": "coordinator",
-   "from": "Biplob Roy"
+   "from": "Biplob Roy",
+   "scenes": [
+    "catchup"
+   ]
   },
   {
    "id": "ap2",
@@ -15,7 +18,10 @@
    "title": "Class 9: Chemistry and Bangla swap on Wednesday",
    "waiting": "3 hours",
    "forPersona": "coordinator",
-   "from": "Dilruba Yeasmin"
+   "from": "Dilruba Yeasmin",
+   "scenes": [
+    "catchup"
+   ]
   },
   {
    "id": "ap3",
@@ -23,7 +29,16 @@
    "title": "Class 3 Bangla: split \"Village fair\" into two lessons",
    "waiting": "2 days",
    "forPersona": "coordinator",
-   "from": "Sabina Akhter"
+   "from": "Sabina Akhter",
+   "scenes": [
+    "day",
+    "absent",
+    "catchup",
+    "paper",
+    "exam",
+    "results",
+    "closure"
+   ]
   },
   {
    "id": "ap4",
@@ -31,7 +46,16 @@
    "title": "Class 8 English: letter writing test",
    "waiting": "5 hours",
    "forPersona": "examController",
-   "from": "Paul Gomes"
+   "from": "Paul Gomes",
+   "scenes": [
+    "day",
+    "absent",
+    "catchup",
+    "paper",
+    "exam",
+    "results",
+    "closure"
+   ]
   },
   {
    "id": "ap5",
@@ -39,7 +63,16 @@
    "title": "Class 6 Mathematics: one answer to check again",
    "waiting": "1 day",
    "forPersona": "examController",
-   "from": "Guardian request"
+   "from": "Guardian request",
+   "scenes": [
+    "day",
+    "absent",
+    "catchup",
+    "paper",
+    "exam",
+    "results",
+    "closure"
+   ]
   }
  ]
 }

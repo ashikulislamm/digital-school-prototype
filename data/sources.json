@@ -38,7 +38,7 @@
   }
  ],
  "extraction": {
-  "document": "Class 5 Mathematics lesson plan (demo file)",
+  "document": "Class 5 Mathematics lesson plan",
   "lessonsFound": 157,
   "flagged": [
    {
@@ -47,7 +47,40 @@
     "read": "Fractions, lesson 4: Equivalent fractons",
     "suggested": "Fractions, lesson 4: Equivalent fractions",
     "reason": "Spelling looks wrong",
-    "confidence": 71
+    "confidence": 71,
+    "scan": {
+     "heading": "Topic 5. Fractions",
+     "lines": [
+      {
+       "text": "Lesson 1: What a fraction means",
+       "periods": "1"
+      },
+      {
+       "text": "Lesson 2: Equal parts of a whole",
+       "periods": "1"
+      },
+      {
+       "text": "Lesson 3: Fractions on a number line",
+       "periods": "1"
+      },
+      {
+       "text": "Lesson 4: Equivalent fract[i]ons",
+       "periods": "1"
+      },
+      {
+       "text": "Lesson 5: Simplest form",
+       "periods": "1"
+      },
+      {
+       "text": "Lesson 6: Comparing fractions",
+       "periods": "1"
+      },
+      {
+       "text": "Lesson 7: Adding like fractions",
+       "periods": "1"
+      }
+     ]
+    }
    },
    {
     "id": "x2",
@@ -55,7 +88,40 @@
     "read": "Decimals: 1 period",
     "suggested": "Decimals, lesson 1: 1 period",
     "reason": "Lesson number is missing",
-    "confidence": 64
+    "confidence": 64,
+    "scan": {
+     "heading": "Topic 6. Decimals",
+     "lines": [
+      {
+       "text": "Decimals[, lesson 1]",
+       "periods": "1"
+      },
+      {
+       "text": "Decimals, lesson 2",
+       "periods": "1"
+      },
+      {
+       "text": "Decimals, lesson 3",
+       "periods": "1"
+      },
+      {
+       "text": "Decimals, lesson 4",
+       "periods": "1"
+      },
+      {
+       "text": "Decimals, lesson 5",
+       "periods": "1"
+      },
+      {
+       "text": "Decimals, lesson 6",
+       "periods": "1"
+      },
+      {
+       "text": "Decimals, lesson 7",
+       "periods": "1"
+      }
+     ]
+    }
    },
    {
     "id": "x3",
@@ -63,8 +129,71 @@
     "read": "Area: ? periods",
     "suggested": "Area: 13 periods",
     "reason": "The number is not readable on the scan",
-    "confidence": 38
+    "confidence": 38,
+    "scan": {
+     "heading": "Periods for each topic",
+     "lines": [
+      {
+       "text": "Large numbers",
+       "periods": "8"
+      },
+      {
+       "text": "Addition and subtraction",
+       "periods": "9"
+      },
+      {
+       "text": "Multiplication",
+       "periods": "11"
+      },
+      {
+       "text": "Division",
+       "periods": "12"
+      },
+      {
+       "text": "Fractions",
+       "periods": "12"
+      },
+      {
+       "text": "Decimals",
+       "periods": "13"
+      },
+      {
+       "text": "Measurement",
+       "periods": "13"
+      },
+      {
+       "text": "Shapes",
+       "periods": "13"
+      },
+      {
+       "text": "Percentages",
+       "periods": "11"
+      },
+      {
+       "text": "Average",
+       "periods": "9"
+      },
+      {
+       "text": "Area",
+       "periods": "[13]"
+      },
+      {
+       "text": "Time and calendars",
+       "periods": "9"
+      },
+      {
+       "text": "Reading graphs",
+       "periods": "11"
+      },
+      {
+       "text": "Problem solving",
+       "periods": "13"
+      }
+     ],
+     "total": "157"
+    }
    }
-  ]
+  ],
+  "note": "\"scan\" is the drawn page. Square brackets mark what is hard to read on it."
  }
 }

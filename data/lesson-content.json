@@ -1,0 +1,191 @@
+{
+ "note": "Slides, the quick check and homework for the Mathematics class on 12 April. Every lesson in the Fractions topic uses the same three slides. In texts, 2/5 is drawn as a stacked fraction. \"homeworkBySubject\" is used for every lesson without its own sums. \"otherSlides\" and \"selfCheck\" are used in classes without drawn slides. \"usuallyAbsent\" is who is away when a class starts; the teacher can correct it.",
+ "topicSlides": [
+  {
+   "unitName": "Fractions",
+   "slides": [
+    {
+     "title": {
+      "en": "Equal parts",
+      "bn": "সমান ভাগ"
+     },
+     "parts": 5,
+     "shaded": [
+      2
+     ],
+     "sum": "2/5",
+     "text": {
+      "en": "The bar has 5 equal parts. 2 of them are dark.",
+      "bn": "ফালিটিতে ৫টি সমান ভাগ আছে। তার ২টি গাঢ়।"
+     }
+    },
+    {
+     "title": {
+      "en": "Add the parts",
+      "bn": "ভাগগুলো যোগ করো"
+     },
+     "parts": 5,
+     "shaded": [
+      2,
+      1
+     ],
+     "sum": "2/5 + 1/5 = 3/5",
+     "text": {
+      "en": "The parts are the same size. Add only the top numbers.",
+      "bn": "ভাগগুলো সমান। শুধু উপরের সংখ্যা যোগ করো।"
+     }
+    },
+    {
+     "title": {
+      "en": "Your turn",
+      "bn": "এবার তুমি করো"
+     },
+     "parts": 8,
+     "shaded": [
+      3,
+      2
+     ],
+     "sum": "3/8 + 2/8 = ?",
+     "text": {
+      "en": "Count the dark and the grey parts.",
+      "bn": "গাঢ় ও ধূসর ভাগগুলো গোনো।"
+     }
+    }
+   ]
+  }
+ ],
+ "attendance": {
+  "lessonId": "L0320",
+  "absentRolls": [
+   14,
+   19
+  ]
+ },
+ "quickCheck": {
+  "lessonId": "L0320",
+  "question": "3/8 + 2/8 = ?",
+  "options": [
+   "5/16",
+   "5/8",
+   "6/8"
+  ],
+  "answer": "5/8",
+  "explain": {
+   "en": "The parts stay the same size, so the bottom number stays 8.",
+   "bn": "ভাগগুলোর মাপ একই থাকে, তাই নিচের সংখ্যা ৮-ই থাকে।"
+  }
+ },
+ "homework": [
+  {
+   "lessonId": "L0320",
+   "title": {
+    "en": "3 sums",
+    "bn": "৩টি অঙ্ক"
+   },
+   "sums": [
+    "1/5 + 3/5",
+    "2/7 + 4/7",
+    "3/10 + 4/10"
+   ]
+  }
+ ],
+ "homeworkBySubject": {
+  "maths": {
+   "en": "Do the first five sums of this lesson in your textbook.",
+   "bn": "পাঠ্যবইয়ের এই পাঠের প্রথম পাঁচটি অঙ্ক করো।"
+  },
+  "bangla": {
+   "en": "Read the lesson aloud once, and write five new words.",
+   "bn": "পাঠটি একবার জোরে পড়ো, আর পাঁচটি নতুন শব্দ লেখো।"
+  },
+  "english": {
+   "en": "Read the lesson aloud once, and write five new sentences.",
+   "bn": "পাঠটি একবার জোরে পড়ো, আর পাঁচটি নতুন বাক্য লেখো।"
+  },
+  "science": {
+   "en": "Draw what you learned today, and write one sentence about it.",
+   "bn": "আজ যা শিখেছ তা আঁকো, আর এক বাক্যে লেখো।"
+  },
+  "bgs": {
+   "en": "Answer the first two questions at the end of the lesson.",
+   "bn": "পাঠের শেষের প্রথম দুটি প্রশ্নের উত্তর লেখো।"
+  },
+  "religion": {
+   "en": "Read the lesson again, and tell someone at home about it.",
+   "bn": "পাঠটি আবার পড়ো, আর বাড়ির কাউকে বলো।"
+  }
+ },
+ "otherSlides": [
+  {
+   "title": {
+    "en": "What we learn today",
+    "bn": "আজ যা শিখব"
+   },
+   "text": {
+    "en": "Open your textbook at this lesson.",
+    "bn": "পাঠ্যবইয়ের এই পাঠটি খোলো।"
+   }
+  },
+  {
+   "title": {
+    "en": "Let us look at an example",
+    "bn": "একটি উদাহরণ দেখি"
+   },
+   "text": {
+    "en": "Your teacher explains the example in the textbook.",
+    "bn": "শিক্ষক পাঠ্যবইয়ের উদাহরণটি বুঝিয়ে দেবেন।"
+   }
+  },
+  {
+   "title": {
+    "en": "Your turn",
+    "bn": "এবার তুমি করো"
+   },
+   "text": {
+    "en": "Try the first question in your exercise book.",
+    "bn": "খাতায় প্রথম প্রশ্নটির উত্তর লেখার চেষ্টা করো।"
+   }
+  }
+ ],
+ "selfCheck": {
+  "question": {
+   "en": "Did you understand this lesson?",
+   "bn": "এই পাঠ বুঝতে পেরেছ?"
+  },
+  "options": [
+   {
+    "id": "yes",
+    "en": "Yes",
+    "bn": "হ্যাঁ"
+   },
+   {
+    "id": "little",
+    "en": "A little",
+    "bn": "কিছুটা"
+   },
+   {
+    "id": "no",
+    "en": "Not yet",
+    "bn": "এখনো না"
+   }
+  ],
+  "thanks": {
+   "en": "Thank you. Your teacher can see your answer.",
+   "bn": "ধন্যবাদ। শিক্ষক তোমার উত্তর দেখতে পাচ্ছেন।"
+  }
+ },
+ "usuallyAbsent": {
+  "c4": [
+   9,
+   22
+  ],
+  "c5": [
+   14
+  ],
+  "c6": [
+   3,
+   17,
+   26
+  ]
+ }
+}

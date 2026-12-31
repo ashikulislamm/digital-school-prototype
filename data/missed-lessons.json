@@ -1,0 +1,90 @@
+{
+ "note": "Lessons of all classes that were not held before the story starts, and when they were taught instead. \"newDate\" shows from \"plannedOn\". Class 5 Mathematics follows the story and is not listed here. The deadline is counted in school days after the missed class.",
+ "deadlineSchoolDays": 10,
+ "items": [
+  {
+   "id": "ml1",
+   "classId": "c4",
+   "subjectId": "maths",
+   "title": "Multiplication: lesson 6",
+   "missed": {
+    "date": "2027-03-16",
+    "period": 6
+   },
+   "reason": "Teacher away",
+   "teacherId": "t01",
+   "way": "Use a reserve period",
+   "plannedOn": "2027-03-17",
+   "newDate": {
+    "date": "2027-03-23",
+    "period": 6
+   }
+  },
+  {
+   "id": "ml2",
+   "classId": "c6",
+   "subjectId": "maths",
+   "title": "Ratio: lesson 3",
+   "missed": {
+    "date": "2027-03-29",
+    "period": 1
+   },
+   "reason": "No internet at school",
+   "teacherId": "t01",
+   "way": "Move the next lessons along",
+   "plannedOn": "2027-03-30",
+   "newDate": {
+    "date": "2027-04-05",
+    "period": 1
+   }
+  },
+  {
+   "id": "ml3",
+   "classId": "c3",
+   "subjectId": "bangla",
+   "title": "Village fair: lesson 2",
+   "missed": {
+    "date": "2027-03-30",
+    "period": 2
+   },
+   "reason": "Teacher away",
+   "teacherId": "t04",
+   "way": "Use a reserve period",
+   "plannedOn": "2027-04-01",
+   "newDate": {
+    "date": "2027-04-05",
+    "period": 3
+   }
+  },
+  {
+   "id": "ml4",
+   "classId": "c7",
+   "subjectId": "science",
+   "title": "Heat: lesson 4",
+   "missed": {
+    "date": "2027-04-06",
+    "period": 3
+   },
+   "reason": "Teacher away",
+   "teacherId": "t11",
+   "way": null,
+   "plannedOn": null,
+   "newDate": null
+  },
+  {
+   "id": "ml5",
+   "classId": "c7",
+   "subjectId": "science",
+   "title": "Heat: lesson 5",
+   "missed": {
+    "date": "2027-04-08",
+    "period": 5
+   },
+   "reason": "Teacher away",
+   "teacherId": "t11",
+   "way": null,
+   "plannedOn": null,
+   "newDate": null
+  }
+ ]
+}

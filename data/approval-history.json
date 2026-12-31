@@ -1,0 +1,123 @@
+{
+ "note": "Decisions made before each day of the story. A row shows when its time is before the demo clock. Decisions made on screen are added by the app.",
+ "items": [
+  {
+   "id": "h1",
+   "person": "coordinator",
+   "at": "2026-12-22T11:20",
+   "type": "Weekly routine",
+   "title": "Routine for all ten classes, 2027",
+   "from": "Digital School",
+   "status": "approved"
+  },
+  {
+   "id": "h2",
+   "person": "coordinator",
+   "at": "2026-12-27T15:30",
+   "type": "Year plan",
+   "title": "Plan for all ten classes, 2027",
+   "from": "Digital School",
+   "status": "approved"
+  },
+  {
+   "id": "h3",
+   "person": "coordinator",
+   "at": "2027-03-17T09:10",
+   "type": "Catch-up plan",
+   "title": "Class 4 Mathematics: Multiplication",
+   "from": "Farhana Kabir",
+   "status": "approved"
+  },
+  {
+   "id": "h4",
+   "person": "coordinator",
+   "at": "2027-03-30T13:45",
+   "type": "Catch-up plan",
+   "title": "Class 6 Mathematics: Ratio",
+   "from": "Farhana Kabir",
+   "status": "approved"
+  },
+  {
+   "id": "h5",
+   "person": "coordinator",
+   "at": "2027-04-01T10:05",
+   "type": "Catch-up plan",
+   "title": "Class 3 Bangla: Village fair",
+   "from": "Sabina Akhter",
+   "status": "approved"
+  },
+  {
+   "id": "h6",
+   "person": "coordinator",
+   "at": "2027-04-07T14:20",
+   "type": "Extra class",
+   "title": "Class 7 Science: extra class on Saturday",
+   "from": "Biplob Roy",
+   "status": "sentBack",
+   "comment": "Saturday is a holiday. Please choose a school day."
+  },
+  {
+   "id": "h7",
+   "person": "coordinator",
+   "at": "2027-04-19T12:40",
+   "type": "Catch-up plan",
+   "title": "Class 5 Mathematics: Fractions",
+   "from": "Farhana Kabir",
+   "status": "approved"
+  },
+  {
+   "id": "h11",
+   "person": "examController",
+   "at": "2027-03-31T12:15",
+   "type": "Exam paper",
+   "title": "Class 5, Division: topic test",
+   "from": "Farhana Kabir",
+   "status": "approved"
+  },
+  {
+   "id": "h12",
+   "person": "examController",
+   "at": "2027-04-06T11:30",
+   "type": "Results",
+   "title": "Class 5, Division: topic test",
+   "from": "Farhana Kabir",
+   "status": "approved"
+  },
+  {
+   "id": "h13",
+   "person": "examController",
+   "at": "2027-04-07T10:20",
+   "type": "Exam paper",
+   "title": "Class 5, Rivers and seasons: topic test",
+   "from": "Jamal Uddin",
+   "status": "approved"
+  },
+  {
+   "id": "h14",
+   "person": "examController",
+   "at": "2027-04-08T15:10",
+   "type": "Re-marking",
+   "title": "Class 6 English: one answer to check again",
+   "from": "Guardian request",
+   "status": "approved"
+  },
+  {
+   "id": "h15",
+   "person": "examController",
+   "at": "2027-04-21T16:05",
+   "type": "Exam paper",
+   "title": "Class 5, Fractions: topic test",
+   "from": "Farhana Kabir",
+   "status": "approved"
+  },
+  {
+   "id": "h16",
+   "person": "examController",
+   "at": "2027-04-25T17:10",
+   "type": "Results",
+   "title": "Class 5, Fractions: topic test",
+   "from": "Farhana Kabir",
+   "status": "approved"
+  }
+ ]
+}

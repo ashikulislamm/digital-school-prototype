@@ -1,28 +1,29 @@
 /* Digital School prototype: design tokens.
    Use these names everywhere. Never write a hex value in a component.
-   To apply JAAGO's official brand colours later, change this file only. */
+   Yellow and black come from the public JAAGO website, December 2026.
+   To change brand colours, change this file only. */
 
 :root {
   /* Surfaces */
-  --page: #eaf0f1;
+  --page: #fbf7ee;
   --paper: #ffffff;
-  --line: #c3ced3;          /* dividers and table lines only */
-  --line-strong: #74838f;   /* borders of inputs and buttons */
+  --line: #d9d3c4;          /* dividers and table lines only */
+  --line-strong: #7a7567;   /* borders of inputs and buttons */
 
   /* Text */
-  --ink: #17233d;
-  --ink-2: #4b5871;
+  --ink: #1b212d;
+  --ink-2: #505665;
   --on-dark: #ffffff;
 
-  /* Blackboard green: main actions, navigation, "done" */
-  --board: #0e5148;
-  --board-deep: #093a34;
-  --board-tint: #d6e8e4;
+  /* Blackboard black: main actions, navigation, "done" */
+  --board: #1b212d;
+  --board-deep: #10141c;
+  --board-tint: #e4e5e8;
 
-  /* Marigold: only for "today", "now" and the current step */
-  --marigold: #ffc21a;
-  --marigold-tint: #fff0c4;
-  --marigold-ink: #6b4700;
+  /* JAAGO yellow: only for "today", "now" and the current step */
+  --marigold: #ffcd05;
+  --marigold-tint: #ffe799;
+  --marigold-ink: #654600;
 
   /* Meaning colours */
   --red: #b0261c;           /* missed, behind, closed */
@@ -33,8 +34,8 @@
   --plum-tint: #ebe3f5;
 
   /* Type */
-  --font-display: "Anek Bangla", "Hind Siliguri", sans-serif;
-  --font-body: "Hind Siliguri", "Noto Sans Bengali", sans-serif;
+  --font-display: var(--font-anek), "Anek Bangla", "Hind Siliguri", sans-serif;
+  --font-body: var(--font-hind), "Hind Siliguri", "Noto Sans Bengali", sans-serif;
   --text-sm: 0.875rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
@@ -59,23 +60,28 @@
   --r-sheet: 14px;          /* dialogs and phone sheets only */
 
   /* Only things that float get a shadow */
-  --shadow-float: 0 12px 32px rgb(9 58 52 / 0.22);
+  --shadow-float: 0 12px 32px rgb(16 20 28 / 0.22);
 
   --focus: 3px solid var(--blue);
+  --focus-on-dark: 3px solid var(--on-dark);
   --tap: 48px;
   --move: 240ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
   outline: var(--focus);
   outline-offset: 2px;
+}
+
+.on-dark :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: var(--focus-on-dark);
 }
 
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+    animation: none !important;
+    transition: none !important;
   }
 }

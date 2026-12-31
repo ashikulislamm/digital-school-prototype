@@ -48,7 +48,8 @@
    "suggestionReason": "The working does not match the expected method.",
    "confidence": 52,
    "expectedFinalMark": 4,
-   "teacherNote": "The method is different but correct. The demo expects the teacher to raise this to 4."
+   "teacherNote": "The method is different but correct. The demo expects the teacher to raise this to 4.",
+   "expectedReason": "Different method, correct"
   },
   {
    "id": "m5",
